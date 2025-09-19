@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bj4st2oq4q75a"]
+
+[ext_resource type="Script" path="res://Environment/sandbox.gd" id="1_5xi6r"]
+
+[node name="Sandbox" type="Node2D"]
+script = ExtResource("1_5xi6r")

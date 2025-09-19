@@ -1,0 +1,219 @@
+[gd_scene load_steps=7 format=3 uid="uid://bshrb615n4rx8"]
+
+[ext_resource type="Script" path="res://camera.gd" id="1_cvghe"]
+[ext_resource type="Script" path="res://obj.gd" id="2_bu1ja"]
+[ext_resource type="Script" path="res://start.gd" id="3_toa30"]
+[ext_resource type="Script" path="res://end.gd" id="4_ihchv"]
+[ext_resource type="Script" path="res://map_col.gd" id="5_tscie"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ght6h"]
+radius = 40.0
+
+[node name="Map Scene" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(501, 500)
+script = ExtResource("1_cvghe")
+metadata/_edit_lock_ = true
+
+[node name="MapBounds" type="ColorRect" parent="."]
+offset_right = 1000.0
+offset_bottom = 1000.0
+color = Color(0.460995, 0.460995, 0.460995, 1)
+
+[node name="Node2D2" type="Node2D" parent="MapBounds"]
+position = Vector2(329, 90)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D2"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D2/staticbody obj 1"]
+position = Vector2(2, -2)
+shape = SubResource("CircleShape2D_ght6h")
+metadata/_edit_lock_ = true
+
+[node name="Node2D" type="Node2D" parent="MapBounds"]
+position = Vector2(143, 250)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D3" type="Node2D" parent="MapBounds"]
+position = Vector2(394, 158)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D3"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D3/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D4" type="Node2D" parent="MapBounds"]
+position = Vector2(230, 302)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D4"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D4/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D5" type="Node2D" parent="MapBounds"]
+position = Vector2(301, 375)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D5"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D5/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D6" type="Node2D" parent="MapBounds"]
+position = Vector2(660, 448)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D6"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D6/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D7" type="Node2D" parent="MapBounds"]
+position = Vector2(486, 228)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D7"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D7/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D10" type="Node2D" parent="MapBounds"]
+position = Vector2(379, 447)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D10"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D10/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D11" type="Node2D" parent="MapBounds"]
+position = Vector2(583, 334)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D11"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D11/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D8" type="Node2D" parent="MapBounds"]
+position = Vector2(46, 206)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D8"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D8/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D9" type="Node2D" parent="MapBounds"]
+position = Vector2(256, 38)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D9"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D9/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D12" type="Node2D" parent="MapBounds"]
+position = Vector2(453, 537)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D12"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D12/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D13" type="Node2D" parent="MapBounds"]
+position = Vector2(546, 662)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D13"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D13/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D14" type="Node2D" parent="MapBounds"]
+position = Vector2(700, 556)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D14"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D14/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D15" type="Node2D" parent="MapBounds"]
+position = Vector2(603, 829)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D15"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D15/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D16" type="Node2D" parent="MapBounds"]
+position = Vector2(797, 662)
+script = ExtResource("2_bu1ja")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D16"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D16/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="B_Top" type="Line2D" parent="."]
+points = PackedVector2Array(0, 0, 1000, 0)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="B_L" type="Line2D" parent="."]
+points = PackedVector2Array(0, 0, 0, 1000)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="B_R" type="Line2D" parent="."]
+points = PackedVector2Array(1000, 0, 1000, 1000)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="B_Bot" type="Line2D" parent="."]
+points = PackedVector2Array(0, 1000, 1000, 1000)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="start" type="Node2D" parent="."]
+position = Vector2(50, 50)
+script = ExtResource("3_toa30")
+
+[node name="end" type="Node2D" parent="."]
+position = Vector2(950, 900)
+script = ExtResource("4_ihchv")
+
+[node name="MapCollision" type="StaticBody2D" parent="."]
+script = ExtResource("5_tscie")

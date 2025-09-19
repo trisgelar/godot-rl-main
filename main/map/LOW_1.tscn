@@ -1,0 +1,107 @@
+[gd_scene load_steps=7 format=3 uid="uid://dd5fyf4g2egc"]
+
+[ext_resource type="Script" path="res://camera/camera.gd" id="2_fhctm"]
+[ext_resource type="Script" path="res://map/obj.gd" id="2_jtogt"]
+[ext_resource type="Script" path="res://map/start.gd" id="2_kehcb"]
+[ext_resource type="Script" path="res://map/end.gd" id="2_y3yj3"]
+[ext_resource type="PackedScene" uid="uid://dtcenundes5e6" path="res://Swarm/Swarm.tscn" id="5_oqfgu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ght6h"]
+radius = 40.0
+
+[node name="Map Scene" type="Node2D"]
+metadata/_edit_vertical_guides_ = [-684.0]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(501, 500)
+script = ExtResource("2_fhctm")
+metadata/_edit_lock_ = true
+
+[node name="MapBounds" type="ColorRect" parent="."]
+offset_right = 1000.0
+offset_bottom = 1000.0
+color = Color(0.460995, 0.460995, 0.460995, 1)
+
+[node name="B_Top" type="Line2D" parent="MapBounds"]
+points = PackedVector2Array(0, 0, 1000, 0)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="B_L" type="Line2D" parent="MapBounds"]
+points = PackedVector2Array(0, 0, 0, 1000)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="B_R" type="Line2D" parent="MapBounds"]
+points = PackedVector2Array(1000, 0, 1000, 1000)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="B_Bot" type="Line2D" parent="MapBounds"]
+points = PackedVector2Array(0, 1000, 1000, 1000)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="start" type="Node2D" parent="MapBounds"]
+position = Vector2(50, 50)
+script = ExtResource("2_kehcb")
+
+[node name="end" type="Node2D" parent="MapBounds"]
+position = Vector2(950, 900)
+script = ExtResource("2_y3yj3")
+
+[node name="Node2D2" type="Node2D" parent="MapBounds"]
+position = Vector2(293, 140)
+script = ExtResource("2_jtogt")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D2"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D2/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D" type="Node2D" parent="MapBounds"]
+position = Vector2(176, 229)
+script = ExtResource("2_jtogt")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D3" type="Node2D" parent="MapBounds"]
+position = Vector2(701, 132)
+script = ExtResource("2_jtogt")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D3"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D3/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D4" type="Node2D" parent="MapBounds"]
+position = Vector2(167, 658)
+script = ExtResource("2_jtogt")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D4"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D4/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Node2D5" type="Node2D" parent="MapBounds"]
+position = Vector2(679, 644)
+script = ExtResource("2_jtogt")
+
+[node name="staticbody obj 1" type="StaticBody2D" parent="MapBounds/Node2D5"]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/Node2D5/staticbody obj 1"]
+shape = SubResource("CircleShape2D_ght6h")
+
+[node name="Swarm" parent="MapBounds" instance=ExtResource("5_oqfgu")]

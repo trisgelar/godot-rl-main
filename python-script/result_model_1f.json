@@ -1,0 +1,182 @@
+[
+  {
+    "swarm_size": 5,
+    "map": "L_7",
+    "mean_convergen_speed": 5.84064,
+    "mean_diversity_value": 7.639995528955114
+  },
+  {
+    "swarm_size": 5,
+    "map": "L_8",
+    "mean_convergen_speed": 5.622599999999994,
+    "mean_diversity_value": 7.211067472057549
+  },
+  {
+    "swarm_size": 5,
+    "map": "L_9",
+    "mean_convergen_speed": 5.675320000000002,
+    "mean_diversity_value": 7.3399274085787685
+  },
+  {
+    "swarm_size": 5,
+    "map": "L_10",
+    "mean_convergen_speed": 7.154720000000018,
+    "mean_diversity_value": 8.383207021334075
+  },
+  {
+    "swarm_size": 5,
+    "map": "M_7",
+    "mean_convergen_speed": 9.809979999999978,
+    "mean_diversity_value": 9.703395205738119
+  },
+  {
+    "swarm_size": 5,
+    "map": "M_8",
+    "mean_convergen_speed": 6.19846,
+    "mean_diversity_value": 7.692827690506075
+  },
+  {
+    "swarm_size": 5,
+    "map": "M_9",
+    "mean_convergen_speed": 5.8722799999999555,
+    "mean_diversity_value": 7.411972974472246
+  },
+  {
+    "swarm_size": 5,
+    "map": "M_10",
+    "mean_convergen_speed": 7.019579999999987,
+    "mean_diversity_value": 8.232477592476387
+  },
+  {
+    "swarm_size": 5,
+    "map": "H_5",
+    "mean_convergen_speed": 14.087979999999998,
+    "mean_diversity_value": 10.528234368264759
+  },
+  {
+    "swarm_size": 5,
+    "map": "H_6",
+    "mean_convergen_speed": 7.791939999999994,
+    "mean_diversity_value": 8.254547341712634
+  },
+  {
+    "swarm_size": 15,
+    "map": "L_7",
+    "mean_convergen_speed": 5.933959999999997,
+    "mean_diversity_value": 8.951262410315607
+  },
+  {
+    "swarm_size": 15,
+    "map": "L_8",
+    "mean_convergen_speed": 6.002879999999914,
+    "mean_diversity_value": 8.53900360569643
+  },
+  {
+    "swarm_size": 15,
+    "map": "L_9",
+    "mean_convergen_speed": 6.405039999999997,
+    "mean_diversity_value": 9.242842430423295
+  },
+  {
+    "swarm_size": 15,
+    "map": "L_10",
+    "mean_convergen_speed": 7.339520000000029,
+    "mean_diversity_value": 8.732514355733684
+  },
+  {
+    "swarm_size": 15,
+    "map": "M_7",
+    "mean_convergen_speed": 10.071059999999942,
+    "mean_diversity_value": 10.502447315429844
+  },
+  {
+    "swarm_size": 15,
+    "map": "M_8",
+    "mean_convergen_speed": 5.970399999999954,
+    "mean_diversity_value": 9.10115895157709
+  },
+  {
+    "swarm_size": 15,
+    "map": "M_9",
+    "mean_convergen_speed": 6.270980000000127,
+    "mean_diversity_value": 8.884203047971196
+  },
+  {
+    "swarm_size": 15,
+    "map": "M_10",
+    "mean_convergen_speed": 6.706100000000005,
+    "mean_diversity_value": 9.410484307144962
+  },
+  {
+    "swarm_size": 15,
+    "map": "H_5",
+    "mean_convergen_speed": 15.00062,
+    "mean_diversity_value": 12.576018310572847
+  },
+  {
+    "swarm_size": 15,
+    "map": "H_6",
+    "mean_convergen_speed": 10.703939999999982,
+    "mean_diversity_value": 12.24598801662766
+  },
+  {
+    "swarm_size": 25,
+    "map": "L_7",
+    "mean_convergen_speed": 6.573759999999783,
+    "mean_diversity_value": 9.760975748977522
+  },
+  {
+    "swarm_size": 25,
+    "map": "L_8",
+    "mean_convergen_speed": 6.0972000000000115,
+    "mean_diversity_value": 9.342247381855797
+  },
+  {
+    "swarm_size": 25,
+    "map": "L_9",
+    "mean_convergen_speed": 7.546439999999993,
+    "mean_diversity_value": 10.199112798332328
+  },
+  {
+    "swarm_size": 25,
+    "map": "L_10",
+    "mean_convergen_speed": 7.718220000000111,
+    "mean_diversity_value": 9.350109070809552
+  },
+  {
+    "swarm_size": 25,
+    "map": "M_7",
+    "mean_convergen_speed": 14.195519999999997,
+    "mean_diversity_value": 12.2842440713748
+  },
+  {
+    "swarm_size": 25,
+    "map": "M_8",
+    "mean_convergen_speed": 6.546100000000006,
+    "mean_diversity_value": 9.885375862610807
+  },
+  {
+    "swarm_size": 25,
+    "map": "M_9",
+    "mean_convergen_speed": 6.632180000000008,
+    "mean_diversity_value": 10.018148116337315
+  },
+  {
+    "swarm_size": 25,
+    "map": "M_10",
+    "mean_convergen_speed": 6.775679999999775,
+    "mean_diversity_value": 10.352962383511237
+  },
+  {
+    "swarm_size": 25,
+    "map": "H_5",
+    "mean_convergen_speed": 15.000299999999998,
+    "mean_diversity_value": 14.498374361294825
+  },
+  {
+    "swarm_size": 25,
+    "map": "H_6",
+    "mean_convergen_speed": 13.62544,
+    "mean_diversity_value": 14.384113426243749
+  }
+]

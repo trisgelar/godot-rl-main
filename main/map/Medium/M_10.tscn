@@ -1,0 +1,503 @@
+[gd_scene load_steps=10 format=3 uid="uid://c5a87g3n6848j"]
+
+[ext_resource type="Script" path="res://map/obstacle_placer_M.gd" id="1_vmv74"]
+[ext_resource type="PackedScene" uid="uid://ckap06dyddahf" path="res://map/SquareObstacle.tscn" id="2_vuqfu"]
+[ext_resource type="PackedScene" uid="uid://bwm5rd64vcof3" path="res://map/CircleObstacle.tscn" id="3_3ovsn"]
+[ext_resource type="Script" path="res://map/start.gd" id="4_wgloe"]
+[ext_resource type="Script" path="res://map/end.gd" id="5_6uc34"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_mvyv2"]
+b = Vector2(1000, 0)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_txwjb"]
+b = Vector2(0, 1000)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_n2kyg"]
+a = Vector2(1000, 0)
+b = Vector2(1000, 1000)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_gmiac"]
+a = Vector2(0, 1000)
+b = Vector2(1000, 1000)
+
+[node name="ObstaclePlacer2" type="Node2D"]
+script = ExtResource("1_vmv74")
+square_obstacle_scene = ExtResource("2_vuqfu")
+circle_obstacle_scene = ExtResource("3_3ovsn")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(502, 496)
+scale = Vector2(2, 2)
+zoom = Vector2(0.71, 0.71)
+
+[node name="MapBounds" type="ColorRect" parent="."]
+offset_right = 1000.0
+offset_bottom = 1000.0
+color = Color(0.460995, 0.460995, 0.460995, 1)
+metadata/_edit_lock_ = true
+
+[node name="B_Top" type="Line2D" parent="MapBounds"]
+points = PackedVector2Array(0, 0, 1000, 0)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="B_TOP_COLLISION" type="StaticBody2D" parent="MapBounds"]
+
+[node name="B_TOP_COLLISION" type="CollisionShape2D" parent="MapBounds/B_TOP_COLLISION"]
+shape = SubResource("SegmentShape2D_mvyv2")
+
+[node name="B_L" type="Line2D" parent="MapBounds"]
+points = PackedVector2Array(0, 0, 0, 1000)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="B_L_COLLISION" type="StaticBody2D" parent="MapBounds"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/B_L_COLLISION"]
+shape = SubResource("SegmentShape2D_txwjb")
+
+[node name="B_R" type="Line2D" parent="MapBounds"]
+points = PackedVector2Array(1000, 0, 1000, 1000)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="B_R_COLLISION" type="StaticBody2D" parent="MapBounds"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/B_R_COLLISION"]
+shape = SubResource("SegmentShape2D_n2kyg")
+
+[node name="B_Bot" type="Line2D" parent="MapBounds"]
+points = PackedVector2Array(0, 1000, 1000, 1000)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="B_BOT_COLLISION" type="StaticBody2D" parent="MapBounds"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapBounds/B_BOT_COLLISION"]
+shape = SubResource("SegmentShape2D_gmiac")
+
+[node name="start" type="Node2D" parent="MapBounds"]
+position = Vector2(80, 80)
+script = ExtResource("4_wgloe")
+
+[node name="end" type="Node2D" parent="MapBounds"]
+position = Vector2(960, 960)
+script = ExtResource("5_6uc34")
+
+[node name="UI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -371.0
+offset_top = -4.0
+offset_right = -331.0
+offset_bottom = 36.0
+
+[node name="Panel" type="Panel" parent="UI"]
+self_modulate = Color(0.490196, 0.227451, 1, 0.309804)
+layout_mode = 0
+offset_left = -11.0
+offset_right = 365.0
+offset_bottom = 1006.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/Panel"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Wave1Container" type="VBoxContainer" parent="UI/Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="CountLabel" type="Label" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="HCountContainer" type="HBoxContainer" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="CountSlider" type="HSlider" parent="UI/Panel/VBoxContainer/Wave1Container/HCountContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+max_value = 50.0
+
+[node name="CountInput" type="SpinBox" parent="UI/Panel/VBoxContainer/Wave1Container/HCountContainer"]
+layout_mode = 2
+
+[node name="RadiusLabel" type="Label" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="HRadiusContainer" type="HBoxContainer" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="RadiusSlider" type="HSlider" parent="UI/Panel/VBoxContainer/Wave1Container/HRadiusContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+min_value = 1.0
+max_value = 25.0
+value = 11.0
+
+[node name="RadiusInput" type="SpinBox" parent="UI/Panel/VBoxContainer/Wave1Container/HRadiusContainer"]
+layout_mode = 2
+
+[node name="SpacingLabel" type="Label" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="HSpacingContainer" type="HBoxContainer" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="SpacingSlider" type="HSlider" parent="UI/Panel/VBoxContainer/Wave1Container/HSpacingContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+min_value = 1.0
+value = 59.0
+
+[node name="SpacingInput" type="SpinBox" parent="UI/Panel/VBoxContainer/Wave1Container/HSpacingContainer"]
+layout_mode = 2
+
+[node name="AmplitudeLabel" type="Label" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="HAmplitudeContainer" type="HBoxContainer" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="AmplitudeSlider" type="HSlider" parent="UI/Panel/VBoxContainer/Wave1Container/HAmplitudeContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+min_value = 1.0
+max_value = 200.0
+value = 1.0
+
+[node name="AmplitudeInput" type="SpinBox" parent="UI/Panel/VBoxContainer/Wave1Container/HAmplitudeContainer"]
+layout_mode = 2
+max_value = 200.0
+
+[node name="FrequencyLabel" type="Label" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="HFrequencyContainer" type="HBoxContainer" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="FrequencySlider" type="HSlider" parent="UI/Panel/VBoxContainer/Wave1Container/HFrequencyContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+min_value = 1.0
+value = 48.0
+
+[node name="FrequencyInput" type="SpinBox" parent="UI/Panel/VBoxContainer/Wave1Container/HFrequencyContainer"]
+layout_mode = 2
+
+[node name="OffsetXLabel" type="Label" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="HOffsetXContainer" type="HBoxContainer" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="OffsetXSlider" type="HSlider" parent="UI/Panel/VBoxContainer/Wave1Container/HOffsetXContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+min_value = 1.0
+max_value = 360.0
+value = 139.0
+
+[node name="OffsetXInput" type="SpinBox" parent="UI/Panel/VBoxContainer/Wave1Container/HOffsetXContainer"]
+layout_mode = 2
+max_value = 360.0
+
+[node name="OffsetYLabel" type="Label" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="HOffsetYContainer" type="HBoxContainer" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="OffsetYSlider" type="HSlider" parent="UI/Panel/VBoxContainer/Wave1Container/HOffsetYContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+min_value = 1.0
+max_value = 360.0
+value = 206.0
+
+[node name="OffsetYInput" type="SpinBox" parent="UI/Panel/VBoxContainer/Wave1Container/HOffsetYContainer"]
+layout_mode = 2
+max_value = 360.0
+
+[node name="WaveTypeLabel" type="Label" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="WaveTypeDropdown" type="OptionButton" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="ShapeTypeLabel" type="Label" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="ShapeTypeDropdown" type="OptionButton" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+
+[node name="MirrorCheckBox" type="CheckBox" parent="UI/Panel/VBoxContainer/Wave1Container"]
+layout_mode = 2
+text = "Mirror"
+
+[node name="Spacer" type="Control" parent="UI/Panel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+
+[node name="Panel2" type="Panel" parent="UI"]
+layout_mode = 0
+offset_left = 1379.0
+offset_top = 7.0
+offset_right = 1779.0
+offset_bottom = 1013.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/Panel2"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Wave2Container" type="VBoxContainer" parent="UI/Panel2/VBoxContainer"]
+layout_mode = 2
+
+[node name="CountLabel" type="Label" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="HCountContainer" type="HBoxContainer" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="CountSlider" type="HSlider" parent="UI/Panel2/VBoxContainer/Wave2Container/HCountContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+max_value = 50.0
+value = 24.0
+
+[node name="CountInput" type="SpinBox" parent="UI/Panel2/VBoxContainer/Wave2Container/HCountContainer"]
+layout_mode = 2
+value = 18.0
+
+[node name="RadiusLabel" type="Label" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="HRadiusContainer" type="HBoxContainer" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="RadiusSlider" type="HSlider" parent="UI/Panel2/VBoxContainer/Wave2Container/HRadiusContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+min_value = 1.0
+max_value = 25.0
+value = 25.0
+
+[node name="RadiusInput" type="SpinBox" parent="UI/Panel2/VBoxContainer/Wave2Container/HRadiusContainer"]
+layout_mode = 2
+
+[node name="SpacingLabel" type="Label" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="HSpacingContainer" type="HBoxContainer" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="SpacingSlider" type="HSlider" parent="UI/Panel2/VBoxContainer/Wave2Container/HSpacingContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+min_value = 1.0
+value = 50.0
+
+[node name="SpacingInput" type="SpinBox" parent="UI/Panel2/VBoxContainer/Wave2Container/HSpacingContainer"]
+layout_mode = 2
+
+[node name="AmplitudeLabel" type="Label" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="HAmplitudeContainer" type="HBoxContainer" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="AmplitudeSlider" type="HSlider" parent="UI/Panel2/VBoxContainer/Wave2Container/HAmplitudeContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+min_value = 1.0
+max_value = 200.0
+value = 200.0
+
+[node name="AmplitudeInput" type="SpinBox" parent="UI/Panel2/VBoxContainer/Wave2Container/HAmplitudeContainer"]
+layout_mode = 2
+max_value = 200.0
+
+[node name="FrequencyLabel" type="Label" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="HFrequencyContainer" type="HBoxContainer" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="FrequencySlider" type="HSlider" parent="UI/Panel2/VBoxContainer/Wave2Container/HFrequencyContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+min_value = 1.0
+value = 1.0
+
+[node name="FrequencyInput" type="SpinBox" parent="UI/Panel2/VBoxContainer/Wave2Container/HFrequencyContainer"]
+layout_mode = 2
+
+[node name="OffsetXLabel" type="Label" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="HOffsetXContainer" type="HBoxContainer" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="OffsetXSlider" type="HSlider" parent="UI/Panel2/VBoxContainer/Wave2Container/HOffsetXContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+min_value = 1.0
+max_value = 360.0
+value = 245.0
+
+[node name="OffsetXInput" type="SpinBox" parent="UI/Panel2/VBoxContainer/Wave2Container/HOffsetXContainer"]
+layout_mode = 2
+max_value = 360.0
+
+[node name="OffsetYLabel" type="Label" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="HOffsetYContainer" type="HBoxContainer" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="OffsetYSlider" type="HSlider" parent="UI/Panel2/VBoxContainer/Wave2Container/HOffsetYContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+min_value = 1.0
+max_value = 360.0
+value = 1.0
+
+[node name="OffsetYInput" type="SpinBox" parent="UI/Panel2/VBoxContainer/Wave2Container/HOffsetYContainer"]
+layout_mode = 2
+max_value = 360.0
+
+[node name="WaveTypeLabel" type="Label" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="WaveTypeDropdown" type="OptionButton" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="ShapeTypeLabel" type="Label" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="ShapeTypeDropdown" type="OptionButton" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+
+[node name="MirrorCheckBox" type="CheckBox" parent="UI/Panel2/VBoxContainer/Wave2Container"]
+layout_mode = 2
+button_pressed = true
+text = "Mirror"
+
+[node name="ResetSwarm" type="Button" parent="UI/Panel2/VBoxContainer"]
+layout_mode = 2
+text = "Reset Swarm"
+
+[node name="Wave1Container" type="Node2D" parent="."]
+
+[node name="Wave2Container" type="Node2D" parent="."]
+
+[node name="Node2D6" type="Node2D" parent="."]
+position = Vector2(57, 106)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D6"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Node2D6/StaticBody2D"]
+position = Vector2(-131, 3)
+polygon = PackedVector2Array(1012, 437, 755, 267, 784, 246)
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D6/StaticBody2D"]
+position = Vector2(-130, 1)
+polygon = PackedVector2Array(1012, 437, 755, 267, 784, 246)
+
+[node name="Node2D7" type="Node2D" parent="."]
+position = Vector2(-57, 203)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D7"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Node2D7/StaticBody2D"]
+position = Vector2(-131, 3)
+polygon = PackedVector2Array(1012, 437, 755, 267, 784, 246)
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D7/StaticBody2D"]
+position = Vector2(-130, 1)
+polygon = PackedVector2Array(1012, 437, 755, 267, 784, 246)
+
+[node name="Node2D8" type="Node2D" parent="."]
+position = Vector2(-219, 326)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D8"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Node2D8/StaticBody2D"]
+position = Vector2(-131, 3)
+polygon = PackedVector2Array(1012, 437, 755, 267, 784, 246)
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D8/StaticBody2D"]
+position = Vector2(-130, 1)
+polygon = PackedVector2Array(1012, 437, 755, 267, 784, 246)
+
+[node name="Node2D9" type="Node2D" parent="."]
+position = Vector2(-405, 404)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D9"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Node2D9/StaticBody2D"]
+position = Vector2(-131, 3)
+polygon = PackedVector2Array(1012, 437, 755, 267, 784, 246)
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D9/StaticBody2D"]
+position = Vector2(-130, 1)
+polygon = PackedVector2Array(1012, 437, 755, 267, 784, 246)
+
+[node name="Node2D10" type="Node2D" parent="."]
+position = Vector2(-571, 514)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D10"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Node2D10/StaticBody2D"]
+position = Vector2(-131, 3)
+polygon = PackedVector2Array(1012, 437, 755, 267, 784, 246)
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D10/StaticBody2D"]
+position = Vector2(-130, 1)
+polygon = PackedVector2Array(1012, 437, 755, 267, 784, 246)
+
+[node name="Node2D11" type="Node2D" parent="."]
+position = Vector2(1392, 816)
+rotation = -2.18123
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D11"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Node2D11/StaticBody2D"]
+position = Vector2(-131, 3)
+polygon = PackedVector2Array(991, -372, 1100, -283, 1211, -253, 1249, -276, 1269, -372, 1252, -414, 1252, -366, 1224, -291, 1169, -294)
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D11/StaticBody2D"]
+position = Vector2(-133, 1)
+polygon = PackedVector2Array(991, -372, 1100, -283, 1211, -253, 1249, -276, 1269, -372, 1252, -414, 1252, -366, 1224, -291, 1169, -294)
+
+[node name="Node2D12" type="Node2D" parent="."]
+position = Vector2(1202, 932)
+rotation = -2.18123
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D12"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Node2D12/StaticBody2D"]
+position = Vector2(-131, 3)
+polygon = PackedVector2Array(991, -372, 1100, -283, 1211, -253, 1249, -276, 1269, -372, 1252, -414, 1252, -366, 1224, -291, 1169, -294)
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D12/StaticBody2D"]
+position = Vector2(-133, 1)
+polygon = PackedVector2Array(991, -372, 1100, -283, 1211, -253, 1249, -276, 1269, -372, 1252, -414, 1252, -366, 1224, -291, 1169, -294)
+
+[node name="Node2D13" type="Node2D" parent="."]
+position = Vector2(1004, 1046)
+rotation = -2.18123
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D13"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Node2D13/StaticBody2D"]
+position = Vector2(-131, 3)
+polygon = PackedVector2Array(991, -372, 1100, -283, 1211, -253, 1249, -276, 1269, -372, 1252, -414, 1252, -366, 1224, -291, 1169, -294)
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D13/StaticBody2D"]
+position = Vector2(-133, 1)
+polygon = PackedVector2Array(991, -372, 1100, -283, 1211, -253, 1249, -276, 1269, -372, 1252, -414, 1252, -366, 1224, -291, 1169, -294)

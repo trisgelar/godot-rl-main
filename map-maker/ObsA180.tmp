@@ -1,0 +1,39 @@
+[gd_scene load_steps=3 format=3 uid="uid://dyq5crq1rflg"]
+
+[ext_resource type="Script" path="res://obstacle_placer.gd" id="1_qc3i7"]
+[ext_resource type="PackedScene" uid="uid://bwm5rd64vcof3" path="res://CircleObstacle.tscn" id="2_x7qmn"]
+
+[node name="ObstaclePlacer" type="Node2D"]
+script = ExtResource("1_qc3i7")
+obstacle_scene = ExtResource("2_x7qmn")
+
+[node name="UI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Panel" type="Panel" parent="UI"]
+layout_mode = 0
+offset_right = 148.0
+offset_bottom = 184.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/Panel"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CountSlider" type="HSlider" parent="UI/Panel/VBoxContainer"]
+layout_mode = 2
+min_value = 1.0
+max_value = 15.0
+value = 1.0
+
+[node name="CountLabel" type="Label" parent="UI/Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="GenerateButton" type="Button" parent="UI/Panel/VBoxContainer"]
+layout_mode = 2
+text = "Generate Objects"
+
+[connection signal="pressed" from="UI/Panel/VBoxContainer/GenerateButton" to="." method="generate_obstacles"]

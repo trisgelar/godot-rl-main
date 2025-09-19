@@ -1,0 +1,252 @@
+[
+	{
+		"convergen_speed": -1,
+		"diversity_values_mean": 0,
+		"final_objective_val": 10000
+	},
+	{
+		"convergen_speed": 5.35500000000002,
+		"diversity_values_mean": 8.28852747980391,
+		"final_objective_val": 36.8353118896484
+	},
+	{
+		"convergen_speed": 4.43299999999999,
+		"diversity_values_mean": 8.11664995809982,
+		"final_objective_val": 31.6466178894043
+	},
+	{
+		"convergen_speed": 4.43299999999999,
+		"diversity_values_mean": 8.47142980102497,
+		"final_objective_val": 29.0070495605469
+	},
+	{
+		"convergen_speed": 4.55000000000001,
+		"diversity_values_mean": 8.4671174663559,
+		"final_objective_val": 29.0070495605469
+	},
+	{
+		"convergen_speed": 4.83299999999997,
+		"diversity_values_mean": 8.61475383991275,
+		"final_objective_val": 29.0070495605469
+	},
+	{
+		"convergen_speed": 4.68199999999996,
+		"diversity_values_mean": 8.29595691146485,
+		"final_objective_val": 28.9457492828369
+	},
+	{
+		"convergen_speed": 4.59900000000005,
+		"diversity_values_mean": 8.6763270150173,
+		"final_objective_val": 28.2931022644043
+	},
+	{
+		"convergen_speed": 4.43299999999999,
+		"diversity_values_mean": 8.18941072815998,
+		"final_objective_val": 28.2931022644043
+	},
+	{
+		"convergen_speed": 4.60000000000002,
+		"diversity_values_mean": 8.15038781822747,
+		"final_objective_val": 27.7934589385986
+	},
+	{
+		"convergen_speed": 4.64999999999998,
+		"diversity_values_mean": 8.39067639496862,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.29900000000004,
+		"diversity_values_mean": 8.02073993512619,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.53300000000002,
+		"diversity_values_mean": 8.24746870710632,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.416,
+		"diversity_values_mean": 8.27828865931636,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.34999999999997,
+		"diversity_values_mean": 8.25479809199277,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.78300000000002,
+		"diversity_values_mean": 8.85947177632256,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.33300000000003,
+		"diversity_values_mean": 8.05518795577638,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.81699999999995,
+		"diversity_values_mean": 8.43857898278428,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.44900000000001,
+		"diversity_values_mean": 8.3343987422139,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.44999999999999,
+		"diversity_values_mean": 8.75757647100875,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.56700000000001,
+		"diversity_values_mean": 8.3603527907581,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.483,
+		"diversity_values_mean": 8.36552654804979,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.60000000000002,
+		"diversity_values_mean": 8.43403055955743,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.91699999999997,
+		"diversity_values_mean": 8.4405397124892,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.58300000000003,
+		"diversity_values_mean": 8.39544118036079,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.71600000000001,
+		"diversity_values_mean": 8.38061442829204,
+		"final_objective_val": 22.0895595550537
+	},
+	{
+		"convergen_speed": 4.5,
+		"diversity_values_mean": 8.47236819961227,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.733,
+		"diversity_values_mean": 8.07513961489773,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.34899999999999,
+		"diversity_values_mean": 8.17123260514809,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.91699999999997,
+		"diversity_values_mean": 8.61095289157845,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.44999999999999,
+		"diversity_values_mean": 8.11386710648434,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.43300000000005,
+		"diversity_values_mean": 8.11536734159093,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.53299999999996,
+		"diversity_values_mean": 8.23890417070472,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.41700000000003,
+		"diversity_values_mean": 8.37662574100099,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.54899999999998,
+		"diversity_values_mean": 8.38161383823636,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.30000000000001,
+		"diversity_values_mean": 8.06743847126443,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.39999999999998,
+		"diversity_values_mean": 8.22765308220429,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.40000000000003,
+		"diversity_values_mean": 8.30661138504357,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.767,
+		"diversity_values_mean": 8.45971836439511,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.38299999999998,
+		"diversity_values_mean": 8.10651858020776,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.83300000000003,
+		"diversity_values_mean": 8.45190717775073,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.55000000000001,
+		"diversity_values_mean": 8.4702035188784,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.298,
+		"diversity_values_mean": 8.02160196039121,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.38200000000001,
+		"diversity_values_mean": 8.10095565872265,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.69999999999999,
+		"diversity_values_mean": 8.38437227975681,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.51700000000005,
+		"diversity_values_mean": 8.19258561906246,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.43299999999999,
+		"diversity_values_mean": 8.51558579633579,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.73399999999998,
+		"diversity_values_mean": 8.01248352830757,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.416,
+		"diversity_values_mean": 8.29956827777192,
+		"final_objective_val": 20.6260223388672
+	},
+	{
+		"convergen_speed": 4.68299999999999,
+		"diversity_values_mean": 8.76749453455434,
+		"final_objective_val": 20.6260223388672
+	}
+]

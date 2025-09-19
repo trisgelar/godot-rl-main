@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bjvogt45ocdkk"]
+
+[ext_resource type="PackedScene" uid="uid://dtcenundes5e6" path="res://Swarm.tscn" id="1"]
+
+[node name="Root" type="Node2D"]
+
+[node name="Swarm" parent="." instance=ExtResource("1")]
+number_of_particles = 3

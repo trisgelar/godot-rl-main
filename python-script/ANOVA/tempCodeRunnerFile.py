@@ -1,0 +1,1 @@
+formula = 'mean_convergen_speed ~ C(rl_condition) * C(swarm_size) * C(map_size)'

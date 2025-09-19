@@ -1,0 +1,109 @@
+episode started
+episode 0 reward : -391.0
+Episode 0: Total Reward: -391.00
+episode started
+episode 1 reward : -426.0
+Episode 1: Total Reward: -426.00
+episode started
+episode 2 reward : -370.0
+Episode 2: Total Reward: -370.00
+episode started
+episode 3 reward : -378.0
+Episode 3: Total Reward: -378.00
+episode started
+episode 4 reward : -902.0
+Episode 4: Total Reward: -902.00
+episode started
+episode 5 reward : -339.0
+Episode 5: Total Reward: -339.00
+episode started
+episode 6 reward : -902.0
+Episode 6: Total Reward: -902.00
+episode started
+episode 7 reward : -511.0
+Episode 7: Total Reward: -511.00
+episode started
+episode 8 reward : -571.0
+Episode 8: Total Reward: -571.00
+episode started
+episode 9 reward : -902.0
+Episode 9: Total Reward: -902.00
+episode started
+episode 10 reward : -323.0
+Episode 10: Total Reward: -323.00
+episode started
+episode 11 reward : -320.0
+Episode 11: Total Reward: -320.00
+episode started
+episode 12 reward : -584.0
+Episode 12: Total Reward: -584.00
+episode started
+episode 13 reward : -321.0
+Episode 13: Total Reward: -321.00
+episode started
+episode 14 reward : -382.0
+Episode 14: Total Reward: -382.00
+episode started
+episode 15 reward : -489.0
+Episode 15: Total Reward: -489.00
+episode started
+episode 16 reward : -422.0
+Episode 16: Total Reward: -422.00
+episode started
+episode 17 reward : -902.0
+Episode 17: Total Reward: -902.00
+episode started
+episode 18 reward : -902.0
+Episode 18: Total Reward: -902.00
+episode started
+episode 19 reward : -367.0
+Episode 19: Total Reward: -367.00
+episode started
+episode 20 reward : -492.0
+Episode 20: Total Reward: -492.00
+episode started
+episode 21 reward : -898.0
+Episode 21: Total Reward: -898.00
+episode started
+episode 22 reward : -332.0
+Episode 22: Total Reward: -332.00
+episode started
+episode 23 reward : -896.0
+Episode 23: Total Reward: -896.00
+episode started
+episode 24 reward : -388.0
+Episode 24: Total Reward: -388.00
+episode started
+episode 25 reward : -365.0
+Episode 25: Total Reward: -365.00
+episode started
+episode 26 reward : -522.0
+Episode 26: Total Reward: -522.00
+episode started
+episode 27 reward : -444.0
+Episode 27: Total Reward: -444.00
+episode started
+episode 28 reward : -902.0
+Episode 28: Total Reward: -902.00
+episode started
+episode 29 reward : -901.0
+Episode 29: Total Reward: -901.00
+episode started
+episode 30 reward : -436.0
+Episode 30: Total Reward: -436.00
+episode started
+episode 31 reward : -884.0
+Episode 31: Total Reward: -884.00
+episode started
+episode 32 reward : -342.0
+Episode 32: Total Reward: -342.00
+episode started
+episode 33 reward : -346.0
+Episode 33: Total Reward: -346.00
+episode started
+episode 34 reward : -517.0
+Episode 34: Total Reward: -517.00
+episode started
+episode 35 reward : -325.0
+Episode 35: Total Reward: -325.00
+episode started

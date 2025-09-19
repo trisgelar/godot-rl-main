@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://ccy2l4005r2pf"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LabelFPS" type="Label" parent="."]
+
+[node name="LabelDV" type="Label" parent="."]
+
+[node name="LabelTime" type="Label" parent="."]
+
+[node name="LabelParamIW" type="Label" parent="."]
+
+[node name="LabelParamCC" type="Label" parent="."]
+
+[node name="LabelParamCS" type="Label" parent="."]
+
+[node name="LabelParamMV" type="Label" parent="."]
+
+[node name="LabelParamFR" type="Label" parent="."]

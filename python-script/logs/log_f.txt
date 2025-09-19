@@ -1,0 +1,3022 @@
+episode started
+episode 0 reward : -393.0
+Episode 0: Total Reward: -393.00
+episode started
+episode 1 reward : -400.0
+Episode 1: Total Reward: -400.00
+episode started
+episode 2 reward : -901.0
+Episode 2: Total Reward: -901.00
+episode started
+episode 3 reward : -506.0
+Episode 3: Total Reward: -506.00
+episode started
+episode 4 reward : -464.0
+Episode 4: Total Reward: -464.00
+episode started
+episode 5 reward : -902.0
+Episode 5: Total Reward: -902.00
+episode started
+episode 6 reward : -592.0
+Episode 6: Total Reward: -592.00
+episode started
+episode 7 reward : -902.0
+Episode 7: Total Reward: -902.00
+episode started
+episode 8 reward : -429.0
+Episode 8: Total Reward: -429.00
+episode started
+episode 9 reward : -902.0
+Episode 9: Total Reward: -902.00
+episode started
+episode 10 reward : -421.0
+Episode 10: Total Reward: -421.00
+episode started
+episode 11 reward : -662.0
+Episode 11: Total Reward: -662.00
+episode started
+episode 12 reward : -621.0
+Episode 12: Total Reward: -621.00
+episode started
+episode 13 reward : -902.0
+Episode 13: Total Reward: -902.00
+episode started
+episode 14 reward : -469.0
+Episode 14: Total Reward: -469.00
+episode started
+episode 15 reward : -398.0
+Episode 15: Total Reward: -398.00
+episode started
+episode 16 reward : -418.0
+Episode 16: Total Reward: -418.00
+episode started
+episode 17 reward : -385.0
+Episode 17: Total Reward: -385.00
+episode started
+episode 18 reward : -539.0
+Episode 18: Total Reward: -539.00
+episode started
+episode 19 reward : -399.0
+Episode 19: Total Reward: -399.00
+episode started
+episode 20 reward : -902.0
+Episode 20: Total Reward: -902.00
+episode started
+episode 21 reward : -484.0
+Episode 21: Total Reward: -484.00
+episode started
+episode 22 reward : -415.0
+Episode 22: Total Reward: -415.00
+episode started
+episode 23 reward : -437.0
+Episode 23: Total Reward: -437.00
+episode started
+episode 24 reward : -902.0
+Episode 24: Total Reward: -902.00
+episode started
+episode 25 reward : -463.0
+Episode 25: Total Reward: -463.00
+episode started
+episode 26 reward : -902.0
+Episode 26: Total Reward: -902.00
+episode started
+episode 27 reward : -584.0
+Episode 27: Total Reward: -584.00
+episode started
+episode 28 reward : -439.0
+Episode 28: Total Reward: -439.00
+episode started
+episode 29 reward : -454.0
+Episode 29: Total Reward: -454.00
+episode started
+episode 30 reward : -902.0
+Episode 30: Total Reward: -902.00
+episode started
+episode 31 reward : -544.0
+Episode 31: Total Reward: -544.00
+episode started
+episode 32 reward : -381.0
+Episode 32: Total Reward: -381.00
+episode started
+episode 33 reward : -500.0
+Episode 33: Total Reward: -500.00
+episode started
+episode 34 reward : -504.0
+Episode 34: Total Reward: -504.00
+episode started
+episode 35 reward : -501.0
+Episode 35: Total Reward: -501.00
+episode started
+episode 36 reward : -651.0
+Episode 36: Total Reward: -651.00
+episode started
+episode 37 reward : -474.0
+Episode 37: Total Reward: -474.00
+episode started
+episode 38 reward : -411.0
+Episode 38: Total Reward: -411.00
+episode started
+episode 39 reward : -902.0
+Episode 39: Total Reward: -902.00
+episode started
+episode 40 reward : -902.0
+Episode 40: Total Reward: -902.00
+episode started
+episode 41 reward : -454.0
+Episode 41: Total Reward: -454.00
+episode started
+episode 42 reward : -902.0
+Episode 42: Total Reward: -902.00
+episode started
+episode 43 reward : -389.0
+Episode 43: Total Reward: -389.00
+episode started
+episode 44 reward : -902.0
+Episode 44: Total Reward: -902.00
+episode started
+episode 45 reward : -583.0
+Episode 45: Total Reward: -583.00
+episode started
+episode 46 reward : -569.0
+Episode 46: Total Reward: -569.00
+episode started
+episode 47 reward : -361.0
+Episode 47: Total Reward: -361.00
+episode started
+episode 48 reward : -836.0
+Episode 48: Total Reward: -836.00
+episode started
+episode 49 reward : -385.0
+Episode 49: Total Reward: -385.00
+episode started
+episode 50 reward : -902.0
+Episode 50: Total Reward: -902.00
+episode started
+episode 51 reward : -902.0
+Episode 51: Total Reward: -902.00
+episode started
+episode 52 reward : -429.0
+Episode 52: Total Reward: -429.00
+episode started
+episode 53 reward : -902.0
+Episode 53: Total Reward: -902.00
+episode started
+episode 54 reward : -596.0
+Episode 54: Total Reward: -596.00
+episode started
+episode 55 reward : -396.0
+Episode 55: Total Reward: -396.00
+episode started
+episode 56 reward : -524.0
+Episode 56: Total Reward: -524.00
+episode started
+episode 57 reward : -767.0
+Episode 57: Total Reward: -767.00
+episode started
+episode 58 reward : -902.0
+Episode 58: Total Reward: -902.00
+episode started
+episode 59 reward : -487.0
+Episode 59: Total Reward: -487.00
+episode started
+episode 60 reward : -902.0
+Episode 60: Total Reward: -902.00
+episode started
+episode 61 reward : -566.0
+Episode 61: Total Reward: -566.00
+episode started
+episode 62 reward : -494.0
+Episode 62: Total Reward: -494.00
+episode started
+episode 63 reward : -902.0
+Episode 63: Total Reward: -902.00
+episode started
+episode 64 reward : -902.0
+Episode 64: Total Reward: -902.00
+episode started
+episode 65 reward : -631.0
+Episode 65: Total Reward: -631.00
+episode started
+episode 66 reward : -408.0
+Episode 66: Total Reward: -408.00
+episode started
+episode 67 reward : -902.0
+Episode 67: Total Reward: -902.00
+episode started
+episode 68 reward : -532.0
+Episode 68: Total Reward: -532.00
+episode started
+episode 69 reward : -452.0
+Episode 69: Total Reward: -452.00
+episode started
+episode 70 reward : -475.0
+Episode 70: Total Reward: -475.00
+episode started
+episode 71 reward : -372.0
+Episode 71: Total Reward: -372.00
+episode started
+episode 72 reward : -376.0
+Episode 72: Total Reward: -376.00
+episode started
+episode 73 reward : -902.0
+Episode 73: Total Reward: -902.00
+episode started
+episode 74 reward : -539.0
+Episode 74: Total Reward: -539.00
+episode started
+episode 75 reward : -533.0
+Episode 75: Total Reward: -533.00
+episode started
+episode 76 reward : -372.0
+Episode 76: Total Reward: -372.00
+episode started
+episode 77 reward : -431.0
+Episode 77: Total Reward: -431.00
+episode started
+episode 78 reward : -418.0
+Episode 78: Total Reward: -418.00
+episode started
+episode 79 reward : -456.0
+Episode 79: Total Reward: -456.00
+episode started
+episode 80 reward : -637.0
+Episode 80: Total Reward: -637.00
+episode started
+episode 81 reward : -389.0
+Episode 81: Total Reward: -389.00
+episode started
+episode 82 reward : -570.0
+Episode 82: Total Reward: -570.00
+episode started
+episode 83 reward : -375.0
+Episode 83: Total Reward: -375.00
+episode started
+episode 84 reward : -902.0
+Episode 84: Total Reward: -902.00
+episode started
+episode 85 reward : -902.0
+Episode 85: Total Reward: -902.00
+episode started
+episode 86 reward : -543.0
+Episode 86: Total Reward: -543.00
+episode started
+episode 87 reward : -388.0
+Episode 87: Total Reward: -388.00
+episode started
+episode 88 reward : -406.0
+Episode 88: Total Reward: -406.00
+episode started
+episode 89 reward : -590.0
+Episode 89: Total Reward: -590.00
+episode started
+episode 90 reward : -554.0
+Episode 90: Total Reward: -554.00
+episode started
+episode 91 reward : -500.0
+Episode 91: Total Reward: -500.00
+episode started
+episode 92 reward : -475.0
+Episode 92: Total Reward: -475.00
+episode started
+episode 93 reward : -511.0
+Episode 93: Total Reward: -511.00
+episode started
+episode 94 reward : -603.0
+Episode 94: Total Reward: -603.00
+episode started
+episode 95 reward : -418.0
+Episode 95: Total Reward: -418.00
+episode started
+episode 96 reward : -521.0
+Episode 96: Total Reward: -521.00
+episode started
+episode 97 reward : -568.0
+Episode 97: Total Reward: -568.00
+episode started
+episode 98 reward : -653.0
+Episode 98: Total Reward: -653.00
+episode started
+episode 99 reward : -902.0
+Saving model as '64_100'...
+Model saved to 'model/64_100'
+Episode 99: Total Reward: -902.00
+episode started
+episode 100 reward : -412.0
+Episode 100: Total Reward: -412.00
+episode started
+episode 101 reward : -541.0
+Episode 101: Total Reward: -541.00
+episode started
+episode 102 reward : -807.0
+Episode 102: Total Reward: -807.00
+episode started
+episode 103 reward : -419.0
+Episode 103: Total Reward: -419.00
+episode started
+episode 104 reward : -435.0
+Episode 104: Total Reward: -435.00
+episode started
+episode 105 reward : -902.0
+Episode 105: Total Reward: -902.00
+episode started
+episode 106 reward : -902.0
+Episode 106: Total Reward: -902.00
+episode started
+episode 107 reward : -590.0
+Episode 107: Total Reward: -590.00
+episode started
+episode 108 reward : -423.0
+Episode 108: Total Reward: -423.00
+episode started
+episode 109 reward : -902.0
+Episode 109: Total Reward: -902.00
+episode started
+episode 110 reward : -560.0
+Episode 110: Total Reward: -560.00
+episode started
+episode 111 reward : -384.0
+Episode 111: Total Reward: -384.00
+episode started
+episode 112 reward : -902.0
+Episode 112: Total Reward: -902.00
+episode started
+episode 113 reward : -435.0
+Episode 113: Total Reward: -435.00
+episode started
+episode 114 reward : -726.0
+Episode 114: Total Reward: -726.00
+episode started
+episode 115 reward : -339.0
+Episode 115: Total Reward: -339.00
+episode started
+episode 116 reward : -902.0
+Episode 116: Total Reward: -902.00
+episode started
+episode 117 reward : -902.0
+Episode 117: Total Reward: -902.00
+episode started
+episode 118 reward : -477.0
+Episode 118: Total Reward: -477.00
+episode started
+episode 119 reward : -547.0
+Episode 119: Total Reward: -547.00
+episode started
+episode 120 reward : -544.0
+Episode 120: Total Reward: -544.00
+episode started
+episode 121 reward : -505.0
+Episode 121: Total Reward: -505.00
+episode started
+episode 122 reward : -296.0
+Episode 122: Total Reward: -296.00
+episode started
+episode 123 reward : -459.0
+Episode 123: Total Reward: -459.00
+episode started
+episode 124 reward : -495.0
+Episode 124: Total Reward: -495.00
+episode started
+episode 125 reward : -422.0
+Episode 125: Total Reward: -422.00
+episode started
+episode 126 reward : -902.0
+Episode 126: Total Reward: -902.00
+episode started
+episode 127 reward : -902.0
+Episode 127: Total Reward: -902.00
+episode started
+episode 128 reward : -361.0
+Episode 128: Total Reward: -361.00
+episode started
+episode 129 reward : -902.0
+Episode 129: Total Reward: -902.00
+episode started
+episode 130 reward : -400.0
+Episode 130: Total Reward: -400.00
+episode started
+episode 131 reward : -902.0
+Episode 131: Total Reward: -902.00
+episode started
+episode 132 reward : -902.0
+Episode 132: Total Reward: -902.00
+episode started
+episode 133 reward : -902.0
+Episode 133: Total Reward: -902.00
+episode started
+episode 134 reward : -902.0
+Episode 134: Total Reward: -902.00
+episode started
+episode 135 reward : -642.0
+Episode 135: Total Reward: -642.00
+episode started
+episode 136 reward : -318.0
+Episode 136: Total Reward: -318.00
+episode started
+episode 137 reward : -902.0
+Episode 137: Total Reward: -902.00
+episode started
+episode 138 reward : -902.0
+Episode 138: Total Reward: -902.00
+episode started
+episode 139 reward : -739.0
+Episode 139: Total Reward: -739.00
+episode started
+episode 140 reward : -333.0
+Episode 140: Total Reward: -333.00
+episode started
+episode 141 reward : -902.0
+Episode 141: Total Reward: -902.00
+episode started
+episode 142 reward : -402.0
+Episode 142: Total Reward: -402.00
+episode started
+episode 143 reward : -346.0
+Episode 143: Total Reward: -346.00
+episode started
+episode 144 reward : -519.0
+Episode 144: Total Reward: -519.00
+episode started
+episode 145 reward : -461.0
+Episode 145: Total Reward: -461.00
+episode started
+episode 146 reward : -463.0
+Episode 146: Total Reward: -463.00
+episode started
+episode 147 reward : -785.0
+Episode 147: Total Reward: -785.00
+episode started
+episode 148 reward : -902.0
+Episode 148: Total Reward: -902.00
+episode started
+episode 149 reward : -902.0
+Episode 149: Total Reward: -902.00
+episode started
+episode 150 reward : -435.0
+Episode 150: Total Reward: -435.00
+episode started
+episode 151 reward : -902.0
+Episode 151: Total Reward: -902.00
+episode started
+episode 152 reward : -560.0
+Episode 152: Total Reward: -560.00
+episode started
+episode 153 reward : -457.0
+Episode 153: Total Reward: -457.00
+episode started
+episode 154 reward : -459.0
+Episode 154: Total Reward: -459.00
+episode started
+episode 155 reward : -445.0
+Episode 155: Total Reward: -445.00
+episode started
+episode 156 reward : -902.0
+Episode 156: Total Reward: -902.00
+episode started
+episode 157 reward : -508.0
+Episode 157: Total Reward: -508.00
+episode started
+episode 158 reward : -902.0
+Episode 158: Total Reward: -902.00
+episode started
+episode 159 reward : -343.0
+Episode 159: Total Reward: -343.00
+episode started
+episode 160 reward : -392.0
+Episode 160: Total Reward: -392.00
+episode started
+episode 161 reward : -451.0
+Episode 161: Total Reward: -451.00
+episode started
+episode 162 reward : -902.0
+Episode 162: Total Reward: -902.00
+episode started
+episode 163 reward : -693.0
+Episode 163: Total Reward: -693.00
+episode started
+episode 164 reward : -645.0
+Episode 164: Total Reward: -645.00
+episode started
+episode 165 reward : -355.0
+Episode 165: Total Reward: -355.00
+episode started
+episode 166 reward : -446.0
+Episode 166: Total Reward: -446.00
+episode started
+episode 167 reward : -439.0
+Episode 167: Total Reward: -439.00
+episode started
+episode 168 reward : -488.0
+Episode 168: Total Reward: -488.00
+episode started
+episode 169 reward : -902.0
+Episode 169: Total Reward: -902.00
+episode started
+episode 170 reward : -447.0
+Episode 170: Total Reward: -447.00
+episode started
+episode 171 reward : -434.0
+Episode 171: Total Reward: -434.00
+episode started
+episode 172 reward : -902.0
+Episode 172: Total Reward: -902.00
+episode started
+episode 173 reward : -902.0
+Episode 173: Total Reward: -902.00
+episode started
+episode 174 reward : -902.0
+Episode 174: Total Reward: -902.00
+episode started
+episode 175 reward : -356.0
+Episode 175: Total Reward: -356.00
+episode started
+episode 176 reward : -362.0
+Episode 176: Total Reward: -362.00
+episode started
+episode 177 reward : -902.0
+Episode 177: Total Reward: -902.00
+episode started
+episode 178 reward : -605.0
+Episode 178: Total Reward: -605.00
+episode started
+episode 179 reward : -571.0
+Episode 179: Total Reward: -571.00
+episode started
+episode 180 reward : -383.0
+Episode 180: Total Reward: -383.00
+episode started
+episode 181 reward : -524.0
+Episode 181: Total Reward: -524.00
+episode started
+episode 182 reward : -379.0
+Episode 182: Total Reward: -379.00
+episode started
+episode 183 reward : -902.0
+Episode 183: Total Reward: -902.00
+episode started
+episode 184 reward : -424.0
+Episode 184: Total Reward: -424.00
+episode started
+episode 185 reward : -902.0
+Episode 185: Total Reward: -902.00
+episode started
+episode 186 reward : -409.0
+Episode 186: Total Reward: -409.00
+episode started
+episode 187 reward : -380.0
+Episode 187: Total Reward: -380.00
+episode started
+episode 188 reward : -902.0
+Episode 188: Total Reward: -902.00
+episode started
+episode 189 reward : -337.0
+Episode 189: Total Reward: -337.00
+episode started
+episode 190 reward : -509.0
+Episode 190: Total Reward: -509.00
+episode started
+episode 191 reward : -455.0
+Episode 191: Total Reward: -455.00
+episode started
+episode 192 reward : -539.0
+Episode 192: Total Reward: -539.00
+episode started
+episode 193 reward : -902.0
+Episode 193: Total Reward: -902.00
+episode started
+episode 194 reward : -670.0
+Episode 194: Total Reward: -670.00
+episode started
+episode 195 reward : -420.0
+Episode 195: Total Reward: -420.00
+episode started
+episode 196 reward : -377.0
+Episode 196: Total Reward: -377.00
+episode started
+episode 197 reward : -405.0
+Episode 197: Total Reward: -405.00
+episode started
+episode 198 reward : -352.0
+Episode 198: Total Reward: -352.00
+episode started
+episode 199 reward : -549.0
+Saving model as '64_200'...
+Model saved to 'model/64_200'
+Episode 199: Total Reward: -549.00
+episode started
+episode 200 reward : -539.0
+Episode 200: Total Reward: -539.00
+episode started
+episode 201 reward : -902.0
+Episode 201: Total Reward: -902.00
+episode started
+episode 202 reward : -902.0
+Episode 202: Total Reward: -902.00
+episode started
+episode 203 reward : -445.0
+Episode 203: Total Reward: -445.00
+episode started
+episode 204 reward : -381.0
+Episode 204: Total Reward: -381.00
+episode started
+episode 205 reward : -902.0
+Episode 205: Total Reward: -902.00
+episode started
+episode 206 reward : -396.0
+Episode 206: Total Reward: -396.00
+episode started
+episode 207 reward : -442.0
+Episode 207: Total Reward: -442.00
+episode started
+episode 208 reward : -902.0
+Episode 208: Total Reward: -902.00
+episode started
+episode 209 reward : -391.0
+Episode 209: Total Reward: -391.00
+episode started
+episode 210 reward : -490.0
+Episode 210: Total Reward: -490.00
+episode started
+episode 211 reward : -406.0
+Episode 211: Total Reward: -406.00
+episode started
+episode 212 reward : -354.0
+Episode 212: Total Reward: -354.00
+episode started
+episode 213 reward : -529.0
+Episode 213: Total Reward: -529.00
+episode started
+episode 214 reward : -406.0
+Episode 214: Total Reward: -406.00
+episode started
+episode 215 reward : -469.0
+Episode 215: Total Reward: -469.00
+episode started
+episode 216 reward : -413.0
+Episode 216: Total Reward: -413.00
+episode started
+episode 217 reward : -457.0
+Episode 217: Total Reward: -457.00
+episode started
+episode 218 reward : -365.0
+Episode 218: Total Reward: -365.00
+episode started
+episode 219 reward : -466.0
+Episode 219: Total Reward: -466.00
+episode started
+episode 220 reward : -902.0
+Episode 220: Total Reward: -902.00
+episode started
+episode 221 reward : -521.0
+Episode 221: Total Reward: -521.00
+episode started
+episode 222 reward : -506.0
+Episode 222: Total Reward: -506.00
+episode started
+episode 223 reward : -515.0
+Episode 223: Total Reward: -515.00
+episode started
+episode 224 reward : -401.0
+Episode 224: Total Reward: -401.00
+episode started
+episode 225 reward : -515.0
+Episode 225: Total Reward: -515.00
+episode started
+episode 226 reward : -902.0
+Episode 226: Total Reward: -902.00
+episode started
+episode 227 reward : -416.0
+Episode 227: Total Reward: -416.00
+episode started
+episode 228 reward : -754.0
+Episode 228: Total Reward: -754.00
+episode started
+episode 229 reward : -564.0
+Episode 229: Total Reward: -564.00
+episode started
+episode 230 reward : -902.0
+Episode 230: Total Reward: -902.00
+episode started
+episode 231 reward : -432.0
+Episode 231: Total Reward: -432.00
+episode started
+episode 232 reward : -902.0
+Episode 232: Total Reward: -902.00
+episode started
+episode 233 reward : -470.0
+Episode 233: Total Reward: -470.00
+episode started
+episode 234 reward : -387.0
+Episode 234: Total Reward: -387.00
+episode started
+episode 235 reward : -480.0
+Episode 235: Total Reward: -480.00
+episode started
+episode 236 reward : -902.0
+Episode 236: Total Reward: -902.00
+episode started
+episode 237 reward : -514.0
+Episode 237: Total Reward: -514.00
+episode started
+episode 238 reward : -647.0
+Episode 238: Total Reward: -647.00
+episode started
+episode 239 reward : -516.0
+Episode 239: Total Reward: -516.00
+episode started
+episode 240 reward : -898.0
+Episode 240: Total Reward: -898.00
+episode started
+episode 241 reward : -902.0
+Episode 241: Total Reward: -902.00
+episode started
+episode 242 reward : -479.0
+Episode 242: Total Reward: -479.00
+episode started
+episode 243 reward : -399.0
+Episode 243: Total Reward: -399.00
+episode started
+episode 244 reward : -902.0
+Episode 244: Total Reward: -902.00
+episode started
+episode 245 reward : -901.0
+Episode 245: Total Reward: -901.00
+episode started
+episode 246 reward : -902.0
+Episode 246: Total Reward: -902.00
+episode started
+episode 247 reward : -878.0
+Episode 247: Total Reward: -878.00
+episode started
+episode 248 reward : -704.0
+Episode 248: Total Reward: -704.00
+episode started
+episode 249 reward : -439.0
+Episode 249: Total Reward: -439.00
+episode started
+episode 250 reward : -469.0
+Episode 250: Total Reward: -469.00
+episode started
+episode 251 reward : -901.0
+Episode 251: Total Reward: -901.00
+episode started
+episode 252 reward : -442.0
+Episode 252: Total Reward: -442.00
+episode started
+episode 253 reward : -373.0
+Episode 253: Total Reward: -373.00
+episode started
+episode 254 reward : -902.0
+Episode 254: Total Reward: -902.00
+episode started
+episode 255 reward : -462.0
+Episode 255: Total Reward: -462.00
+episode started
+episode 256 reward : -901.0
+Episode 256: Total Reward: -901.00
+episode started
+episode 257 reward : -511.0
+Episode 257: Total Reward: -511.00
+episode started
+episode 258 reward : -902.0
+Episode 258: Total Reward: -902.00
+episode started
+episode 259 reward : -413.0
+Episode 259: Total Reward: -413.00
+episode started
+episode 260 reward : -450.0
+Episode 260: Total Reward: -450.00
+episode started
+episode 261 reward : -416.0
+Episode 261: Total Reward: -416.00
+episode started
+episode 262 reward : -899.0
+Episode 262: Total Reward: -899.00
+episode started
+episode 263 reward : -476.0
+Episode 263: Total Reward: -476.00
+episode started
+episode 264 reward : -902.0
+Episode 264: Total Reward: -902.00
+episode started
+episode 265 reward : -558.0
+Episode 265: Total Reward: -558.00
+episode started
+episode 266 reward : -902.0
+Episode 266: Total Reward: -902.00
+episode started
+episode 267 reward : -497.0
+Episode 267: Total Reward: -497.00
+episode started
+episode 268 reward : -463.0
+Episode 268: Total Reward: -463.00
+episode started
+episode 269 reward : -902.0
+Episode 269: Total Reward: -902.00
+episode started
+episode 270 reward : -376.0
+Episode 270: Total Reward: -376.00
+episode started
+episode 271 reward : -902.0
+Episode 271: Total Reward: -902.00
+episode started
+episode 272 reward : -902.0
+Episode 272: Total Reward: -902.00
+episode started
+episode 273 reward : -464.0
+Episode 273: Total Reward: -464.00
+episode started
+episode 274 reward : -367.0
+Episode 274: Total Reward: -367.00
+episode started
+episode 275 reward : -411.0
+Episode 275: Total Reward: -411.00
+episode started
+episode 276 reward : -423.0
+Episode 276: Total Reward: -423.00
+episode started
+episode 277 reward : -902.0
+Episode 277: Total Reward: -902.00
+episode started
+episode 278 reward : -411.0
+Episode 278: Total Reward: -411.00
+episode started
+episode 279 reward : -503.0
+Episode 279: Total Reward: -503.00
+episode started
+episode 280 reward : -901.0
+Episode 280: Total Reward: -901.00
+episode started
+episode 281 reward : -460.0
+Episode 281: Total Reward: -460.00
+episode started
+episode 282 reward : -452.0
+Episode 282: Total Reward: -452.00
+episode started
+episode 283 reward : -902.0
+Episode 283: Total Reward: -902.00
+episode started
+episode 284 reward : -902.0
+Episode 284: Total Reward: -902.00
+episode started
+episode 285 reward : -523.0
+Episode 285: Total Reward: -523.00
+episode started
+episode 286 reward : -556.0
+Episode 286: Total Reward: -556.00
+episode started
+episode 287 reward : -404.0
+Episode 287: Total Reward: -404.00
+episode started
+episode 288 reward : -902.0
+Episode 288: Total Reward: -902.00
+episode started
+episode 289 reward : -423.0
+Episode 289: Total Reward: -423.00
+episode started
+episode 290 reward : -902.0
+Episode 290: Total Reward: -902.00
+episode started
+episode 291 reward : -901.0
+Episode 291: Total Reward: -901.00
+episode started
+episode 292 reward : -382.0
+Episode 292: Total Reward: -382.00
+episode started
+episode 293 reward : -373.0
+Episode 293: Total Reward: -373.00
+episode started
+episode 294 reward : -449.0
+Episode 294: Total Reward: -449.00
+episode started
+episode 295 reward : -468.0
+Episode 295: Total Reward: -468.00
+episode started
+episode 296 reward : -506.0
+Episode 296: Total Reward: -506.00
+episode started
+episode 297 reward : -730.0
+Episode 297: Total Reward: -730.00
+episode started
+episode 298 reward : -450.0
+Episode 298: Total Reward: -450.00
+episode started
+episode 299 reward : -478.0
+Saving model as '64_300'...
+Model saved to 'model/64_300'
+Episode 299: Total Reward: -478.00
+episode started
+episode 300 reward : -395.0
+Episode 300: Total Reward: -395.00
+episode started
+episode 301 reward : -412.0
+Episode 301: Total Reward: -412.00
+episode started
+episode 302 reward : -902.0
+Episode 302: Total Reward: -902.00
+episode started
+episode 303 reward : -522.0
+Episode 303: Total Reward: -522.00
+episode started
+episode 304 reward : -560.0
+Episode 304: Total Reward: -560.00
+episode started
+episode 305 reward : -902.0
+Episode 305: Total Reward: -902.00
+episode started
+episode 306 reward : -902.0
+Episode 306: Total Reward: -902.00
+episode started
+episode 307 reward : -569.0
+Episode 307: Total Reward: -569.00
+episode started
+episode 308 reward : -459.0
+Episode 308: Total Reward: -459.00
+episode started
+episode 309 reward : -440.0
+Episode 309: Total Reward: -440.00
+episode started
+episode 310 reward : -598.0
+Episode 310: Total Reward: -598.00
+episode started
+episode 311 reward : -900.0
+Episode 311: Total Reward: -900.00
+episode started
+episode 312 reward : -902.0
+Episode 312: Total Reward: -902.00
+episode started
+episode 313 reward : -531.0
+Episode 313: Total Reward: -531.00
+episode started
+episode 314 reward : -450.0
+Episode 314: Total Reward: -450.00
+episode started
+episode 315 reward : -902.0
+Episode 315: Total Reward: -902.00
+episode started
+episode 316 reward : -364.0
+Episode 316: Total Reward: -364.00
+episode started
+episode 317 reward : -902.0
+Episode 317: Total Reward: -902.00
+episode started
+episode 318 reward : -465.0
+Episode 318: Total Reward: -465.00
+episode started
+episode 319 reward : -608.0
+Episode 319: Total Reward: -608.00
+episode started
+episode 320 reward : -902.0
+Episode 320: Total Reward: -902.00
+episode started
+episode 321 reward : -652.0
+Episode 321: Total Reward: -652.00
+episode started
+episode 322 reward : -902.0
+Episode 322: Total Reward: -902.00
+episode started
+episode 323 reward : -431.0
+Episode 323: Total Reward: -431.00
+episode started
+episode 324 reward : -493.0
+Episode 324: Total Reward: -493.00
+episode started
+episode 325 reward : -902.0
+Episode 325: Total Reward: -902.00
+episode started
+episode 326 reward : -546.0
+Episode 326: Total Reward: -546.00
+episode started
+episode 327 reward : -403.0
+Episode 327: Total Reward: -403.00
+episode started
+episode 328 reward : -533.0
+Episode 328: Total Reward: -533.00
+episode started
+episode 329 reward : -479.0
+Episode 329: Total Reward: -479.00
+episode started
+episode 330 reward : -476.0
+Episode 330: Total Reward: -476.00
+episode started
+episode 331 reward : -902.0
+Episode 331: Total Reward: -902.00
+episode started
+episode 332 reward : -515.0
+Episode 332: Total Reward: -515.00
+episode started
+episode 333 reward : -595.0
+Episode 333: Total Reward: -595.00
+episode started
+episode 334 reward : -459.0
+Episode 334: Total Reward: -459.00
+episode started
+episode 335 reward : -400.0
+Episode 335: Total Reward: -400.00
+episode started
+episode 336 reward : -529.0
+Episode 336: Total Reward: -529.00
+episode started
+episode 337 reward : -395.0
+Episode 337: Total Reward: -395.00
+episode started
+episode 338 reward : -902.0
+Episode 338: Total Reward: -902.00
+episode started
+episode 339 reward : -416.0
+Episode 339: Total Reward: -416.00
+episode started
+episode 340 reward : -394.0
+Episode 340: Total Reward: -394.00
+episode started
+episode 341 reward : -410.0
+Episode 341: Total Reward: -410.00
+episode started
+episode 342 reward : -372.0
+Episode 342: Total Reward: -372.00
+episode started
+episode 343 reward : -902.0
+Episode 343: Total Reward: -902.00
+episode started
+episode 344 reward : -811.0
+Episode 344: Total Reward: -811.00
+episode started
+episode 345 reward : -902.0
+Episode 345: Total Reward: -902.00
+episode started
+episode 346 reward : -537.0
+Episode 346: Total Reward: -537.00
+episode started
+episode 347 reward : -517.0
+Episode 347: Total Reward: -517.00
+episode started
+episode 348 reward : -902.0
+Episode 348: Total Reward: -902.00
+episode started
+episode 349 reward : -446.0
+Episode 349: Total Reward: -446.00
+episode started
+episode 350 reward : -414.0
+Episode 350: Total Reward: -414.00
+episode started
+episode 351 reward : -499.0
+Episode 351: Total Reward: -499.00
+episode started
+episode 352 reward : -510.0
+Episode 352: Total Reward: -510.00
+episode started
+episode 353 reward : -473.0
+Episode 353: Total Reward: -473.00
+episode started
+episode 354 reward : -902.0
+Episode 354: Total Reward: -902.00
+episode started
+episode 355 reward : -438.0
+Episode 355: Total Reward: -438.00
+episode started
+episode 356 reward : -579.0
+Episode 356: Total Reward: -579.00
+episode started
+episode 357 reward : -400.0
+Episode 357: Total Reward: -400.00
+episode started
+episode 358 reward : -517.0
+Episode 358: Total Reward: -517.00
+episode started
+episode 359 reward : -415.0
+Episode 359: Total Reward: -415.00
+episode started
+episode 360 reward : -901.0
+Episode 360: Total Reward: -901.00
+episode started
+episode 361 reward : -589.0
+Episode 361: Total Reward: -589.00
+episode started
+episode 362 reward : -440.0
+Episode 362: Total Reward: -440.00
+episode started
+episode 363 reward : -370.0
+Episode 363: Total Reward: -370.00
+episode started
+episode 364 reward : -439.0
+Episode 364: Total Reward: -439.00
+episode started
+episode 365 reward : -468.0
+Episode 365: Total Reward: -468.00
+episode started
+episode 366 reward : -849.0
+Episode 366: Total Reward: -849.00
+episode started
+episode 367 reward : -517.0
+Episode 367: Total Reward: -517.00
+episode started
+episode 368 reward : -450.0
+Episode 368: Total Reward: -450.00
+episode started
+episode 369 reward : -902.0
+Episode 369: Total Reward: -902.00
+episode started
+episode 370 reward : -418.0
+Episode 370: Total Reward: -418.00
+episode started
+episode 371 reward : -427.0
+Episode 371: Total Reward: -427.00
+episode started
+episode 372 reward : -898.0
+Episode 372: Total Reward: -898.00
+episode started
+episode 373 reward : -362.0
+Episode 373: Total Reward: -362.00
+episode started
+episode 374 reward : -353.0
+Episode 374: Total Reward: -353.00
+episode started
+episode 375 reward : -472.0
+Episode 375: Total Reward: -472.00
+episode started
+episode 376 reward : -572.0
+Episode 376: Total Reward: -572.00
+episode started
+episode 377 reward : -902.0
+Episode 377: Total Reward: -902.00
+episode started
+episode 378 reward : -765.0
+Episode 378: Total Reward: -765.00
+episode started
+episode 379 reward : -462.0
+Episode 379: Total Reward: -462.00
+episode started
+episode 380 reward : -485.0
+Episode 380: Total Reward: -485.00
+episode started
+episode 381 reward : -543.0
+Episode 381: Total Reward: -543.00
+episode started
+episode 382 reward : -902.0
+Episode 382: Total Reward: -902.00
+episode started
+episode 383 reward : -902.0
+Episode 383: Total Reward: -902.00
+episode started
+episode 384 reward : -443.0
+Episode 384: Total Reward: -443.00
+episode started
+episode 385 reward : -369.0
+Episode 385: Total Reward: -369.00
+episode started
+episode 386 reward : -480.0
+Episode 386: Total Reward: -480.00
+episode started
+episode 387 reward : -497.0
+Episode 387: Total Reward: -497.00
+episode started
+episode 388 reward : -434.0
+Episode 388: Total Reward: -434.00
+episode started
+episode 389 reward : -461.0
+Episode 389: Total Reward: -461.00
+episode started
+episode 390 reward : -406.0
+Episode 390: Total Reward: -406.00
+episode started
+episode 391 reward : -565.0
+Episode 391: Total Reward: -565.00
+episode started
+episode 392 reward : -413.0
+Episode 392: Total Reward: -413.00
+episode started
+episode 393 reward : -386.0
+Episode 393: Total Reward: -386.00
+episode started
+episode 394 reward : -506.0
+Episode 394: Total Reward: -506.00
+episode started
+episode 395 reward : -382.0
+Episode 395: Total Reward: -382.00
+episode started
+episode 396 reward : -484.0
+Episode 396: Total Reward: -484.00
+episode started
+episode 397 reward : -556.0
+Episode 397: Total Reward: -556.00
+episode started
+episode 398 reward : -508.0
+Episode 398: Total Reward: -508.00
+episode started
+episode 399 reward : -443.0
+Saving model as '64_400'...
+Model saved to 'model/64_400'
+Episode 399: Total Reward: -443.00
+episode started
+episode 400 reward : -902.0
+Episode 400: Total Reward: -902.00
+episode started
+episode 401 reward : -902.0
+Episode 401: Total Reward: -902.00
+episode started
+episode 402 reward : -449.0
+Episode 402: Total Reward: -449.00
+episode started
+episode 403 reward : -437.0
+Episode 403: Total Reward: -437.00
+episode started
+episode 404 reward : -490.0
+Episode 404: Total Reward: -490.00
+episode started
+episode 405 reward : -531.0
+Episode 405: Total Reward: -531.00
+episode started
+episode 406 reward : -530.0
+Episode 406: Total Reward: -530.00
+episode started
+episode 407 reward : -431.0
+Episode 407: Total Reward: -431.00
+episode started
+episode 408 reward : -466.0
+Episode 408: Total Reward: -466.00
+episode started
+episode 409 reward : -467.0
+Episode 409: Total Reward: -467.00
+episode started
+episode 410 reward : -561.0
+Episode 410: Total Reward: -561.00
+episode started
+episode 411 reward : -558.0
+Episode 411: Total Reward: -558.00
+episode started
+episode 412 reward : -506.0
+Episode 412: Total Reward: -506.00
+episode started
+episode 413 reward : -594.0
+Episode 413: Total Reward: -594.00
+episode started
+episode 414 reward : -429.0
+Episode 414: Total Reward: -429.00
+episode started
+episode 415 reward : -422.0
+Episode 415: Total Reward: -422.00
+episode started
+episode 416 reward : -467.0
+Episode 416: Total Reward: -467.00
+episode started
+episode 417 reward : -902.0
+Episode 417: Total Reward: -902.00
+episode started
+episode 418 reward : -400.0
+Episode 418: Total Reward: -400.00
+episode started
+episode 419 reward : -902.0
+Episode 419: Total Reward: -902.00
+episode started
+episode 420 reward : -394.0
+Episode 420: Total Reward: -394.00
+episode started
+episode 421 reward : -902.0
+Episode 421: Total Reward: -902.00
+episode started
+episode 422 reward : -902.0
+Episode 422: Total Reward: -902.00
+episode started
+episode 423 reward : -902.0
+Episode 423: Total Reward: -902.00
+episode started
+episode 424 reward : -898.0
+Episode 424: Total Reward: -898.00
+episode started
+episode 425 reward : -463.0
+Episode 425: Total Reward: -463.00
+episode started
+episode 426 reward : -485.0
+Episode 426: Total Reward: -485.00
+episode started
+episode 427 reward : -564.0
+Episode 427: Total Reward: -564.00
+episode started
+episode 428 reward : -494.0
+Episode 428: Total Reward: -494.00
+episode started
+episode 429 reward : -619.0
+Episode 429: Total Reward: -619.00
+episode started
+episode 430 reward : -362.0
+Episode 430: Total Reward: -362.00
+episode started
+episode 431 reward : -475.0
+Episode 431: Total Reward: -475.00
+episode started
+episode 432 reward : -902.0
+Episode 432: Total Reward: -902.00
+episode started
+episode 433 reward : -385.0
+Episode 433: Total Reward: -385.00
+episode started
+episode 434 reward : -902.0
+Episode 434: Total Reward: -902.00
+episode started
+episode 435 reward : -902.0
+Episode 435: Total Reward: -902.00
+episode started
+episode 436 reward : -494.0
+Episode 436: Total Reward: -494.00
+episode started
+episode 437 reward : -506.0
+Episode 437: Total Reward: -506.00
+episode started
+episode 438 reward : -535.0
+Episode 438: Total Reward: -535.00
+episode started
+episode 439 reward : -376.0
+Episode 439: Total Reward: -376.00
+episode started
+episode 440 reward : -464.0
+Episode 440: Total Reward: -464.00
+episode started
+episode 441 reward : -902.0
+Episode 441: Total Reward: -902.00
+episode started
+episode 442 reward : -893.0
+Episode 442: Total Reward: -893.00
+episode started
+episode 443 reward : -870.0
+Episode 443: Total Reward: -870.00
+episode started
+episode 444 reward : -900.0
+Episode 444: Total Reward: -900.00
+episode started
+episode 445 reward : -445.0
+Episode 445: Total Reward: -445.00
+episode started
+episode 446 reward : -446.0
+Episode 446: Total Reward: -446.00
+episode started
+episode 447 reward : -690.0
+Episode 447: Total Reward: -690.00
+episode started
+episode 448 reward : -584.0
+Episode 448: Total Reward: -584.00
+episode started
+episode 449 reward : -457.0
+Episode 449: Total Reward: -457.00
+episode started
+episode 450 reward : -689.0
+Episode 450: Total Reward: -689.00
+episode started
+episode 451 reward : -552.0
+Episode 451: Total Reward: -552.00
+episode started
+episode 452 reward : -381.0
+Episode 452: Total Reward: -381.00
+episode started
+episode 453 reward : -429.0
+Episode 453: Total Reward: -429.00
+episode started
+episode 454 reward : -471.0
+Episode 454: Total Reward: -471.00
+episode started
+episode 455 reward : -414.0
+Episode 455: Total Reward: -414.00
+episode started
+episode 456 reward : -902.0
+Episode 456: Total Reward: -902.00
+episode started
+episode 457 reward : -515.0
+Episode 457: Total Reward: -515.00
+episode started
+episode 458 reward : -902.0
+Episode 458: Total Reward: -902.00
+episode started
+episode 459 reward : -755.0
+Episode 459: Total Reward: -755.00
+episode started
+episode 460 reward : -435.0
+Episode 460: Total Reward: -435.00
+episode started
+episode 461 reward : -415.0
+Episode 461: Total Reward: -415.00
+episode started
+episode 462 reward : -427.0
+Episode 462: Total Reward: -427.00
+episode started
+episode 463 reward : -592.0
+Episode 463: Total Reward: -592.00
+episode started
+episode 464 reward : -443.0
+Episode 464: Total Reward: -443.00
+episode started
+episode 465 reward : -458.0
+Episode 465: Total Reward: -458.00
+episode started
+episode 466 reward : -548.0
+Episode 466: Total Reward: -548.00
+episode started
+episode 467 reward : -422.0
+Episode 467: Total Reward: -422.00
+episode started
+episode 468 reward : -902.0
+Episode 468: Total Reward: -902.00
+episode started
+episode 469 reward : -400.0
+Episode 469: Total Reward: -400.00
+episode started
+episode 470 reward : -523.0
+Episode 470: Total Reward: -523.00
+episode started
+episode 471 reward : -482.0
+Episode 471: Total Reward: -482.00
+episode started
+episode 472 reward : -437.0
+Episode 472: Total Reward: -437.00
+episode started
+episode 473 reward : -902.0
+Episode 473: Total Reward: -902.00
+episode started
+episode 474 reward : -667.0
+Episode 474: Total Reward: -667.00
+episode started
+episode 475 reward : -478.0
+Episode 475: Total Reward: -478.00
+episode started
+episode 476 reward : -357.0
+Episode 476: Total Reward: -357.00
+episode started
+episode 477 reward : -486.0
+Episode 477: Total Reward: -486.00
+episode started
+episode 478 reward : -497.0
+Episode 478: Total Reward: -497.00
+episode started
+episode 479 reward : -441.0
+Episode 479: Total Reward: -441.00
+episode started
+episode 480 reward : -374.0
+Episode 480: Total Reward: -374.00
+episode started
+episode 481 reward : -610.0
+Episode 481: Total Reward: -610.00
+episode started
+episode 482 reward : -902.0
+Episode 482: Total Reward: -902.00
+episode started
+episode 483 reward : -363.0
+Episode 483: Total Reward: -363.00
+episode started
+episode 484 reward : -381.0
+Episode 484: Total Reward: -381.00
+episode started
+episode 485 reward : -648.0
+Episode 485: Total Reward: -648.00
+episode started
+episode 486 reward : -547.0
+Episode 486: Total Reward: -547.00
+episode started
+episode 487 reward : -795.0
+Episode 487: Total Reward: -795.00
+episode started
+episode 488 reward : -536.0
+Episode 488: Total Reward: -536.00
+episode started
+episode 489 reward : -902.0
+Episode 489: Total Reward: -902.00
+episode started
+episode 490 reward : -450.0
+Episode 490: Total Reward: -450.00
+episode started
+episode 491 reward : -902.0
+Episode 491: Total Reward: -902.00
+episode started
+episode 492 reward : -499.0
+Episode 492: Total Reward: -499.00
+episode started
+episode 493 reward : -352.0
+Episode 493: Total Reward: -352.00
+episode started
+episode 494 reward : -789.0
+Episode 494: Total Reward: -789.00
+episode started
+episode 495 reward : -412.0
+Episode 495: Total Reward: -412.00
+episode started
+episode 496 reward : -902.0
+Episode 496: Total Reward: -902.00
+episode started
+episode 497 reward : -529.0
+Episode 497: Total Reward: -529.00
+episode started
+episode 498 reward : -902.0
+Episode 498: Total Reward: -902.00
+episode started
+episode 499 reward : -902.0
+Saving model as '64_500'...
+Model saved to 'model/64_500'
+Episode 499: Total Reward: -902.00
+episode started
+episode 500 reward : -485.0
+Episode 500: Total Reward: -485.00
+episode started
+episode 501 reward : -902.0
+Episode 501: Total Reward: -902.00
+episode started
+episode 502 reward : -573.0
+Episode 502: Total Reward: -573.00
+episode started
+episode 503 reward : -425.0
+Episode 503: Total Reward: -425.00
+episode started
+episode 504 reward : -902.0
+Episode 504: Total Reward: -902.00
+episode started
+episode 505 reward : -454.0
+Episode 505: Total Reward: -454.00
+episode started
+episode 506 reward : -496.0
+Episode 506: Total Reward: -496.00
+episode started
+episode 507 reward : -902.0
+Episode 507: Total Reward: -902.00
+episode started
+episode 508 reward : -902.0
+Episode 508: Total Reward: -902.00
+episode started
+episode 509 reward : -902.0
+Episode 509: Total Reward: -902.00
+episode started
+episode 510 reward : -381.0
+Episode 510: Total Reward: -381.00
+episode started
+episode 511 reward : -423.0
+Episode 511: Total Reward: -423.00
+episode started
+episode 512 reward : -403.0
+Episode 512: Total Reward: -403.00
+episode started
+episode 513 reward : -630.0
+Episode 513: Total Reward: -630.00
+episode started
+episode 514 reward : -902.0
+Episode 514: Total Reward: -902.00
+episode started
+episode 515 reward : -601.0
+Episode 515: Total Reward: -601.00
+episode started
+episode 516 reward : -676.0
+Episode 516: Total Reward: -676.00
+episode started
+episode 517 reward : -598.0
+Episode 517: Total Reward: -598.00
+episode started
+episode 518 reward : -547.0
+Episode 518: Total Reward: -547.00
+episode started
+episode 519 reward : -645.0
+Episode 519: Total Reward: -645.00
+episode started
+episode 520 reward : -543.0
+Episode 520: Total Reward: -543.00
+episode started
+episode 521 reward : -460.0
+Episode 521: Total Reward: -460.00
+episode started
+episode 522 reward : -600.0
+Episode 522: Total Reward: -600.00
+episode started
+episode 523 reward : -400.0
+Episode 523: Total Reward: -400.00
+episode started
+episode 524 reward : -382.0
+Episode 524: Total Reward: -382.00
+episode started
+episode 525 reward : -577.0
+Episode 525: Total Reward: -577.00
+episode started
+episode 526 reward : -902.0
+Episode 526: Total Reward: -902.00
+episode started
+episode 527 reward : -384.0
+Episode 527: Total Reward: -384.00
+episode started
+episode 528 reward : -902.0
+Episode 528: Total Reward: -902.00
+episode started
+episode 529 reward : -502.0
+Episode 529: Total Reward: -502.00
+episode started
+episode 530 reward : -902.0
+Episode 530: Total Reward: -902.00
+episode started
+episode 531 reward : -902.0
+Episode 531: Total Reward: -902.00
+episode started
+episode 532 reward : -902.0
+Episode 532: Total Reward: -902.00
+episode started
+episode 533 reward : -902.0
+Episode 533: Total Reward: -902.00
+episode started
+episode 534 reward : -460.0
+Episode 534: Total Reward: -460.00
+episode started
+episode 535 reward : -366.0
+Episode 535: Total Reward: -366.00
+episode started
+episode 536 reward : -456.0
+Episode 536: Total Reward: -456.00
+episode started
+episode 537 reward : -902.0
+Episode 537: Total Reward: -902.00
+episode started
+episode 538 reward : -579.0
+Episode 538: Total Reward: -579.00
+episode started
+episode 539 reward : -361.0
+Episode 539: Total Reward: -361.00
+episode started
+episode 540 reward : -710.0
+Episode 540: Total Reward: -710.00
+episode started
+episode 541 reward : -361.0
+Episode 541: Total Reward: -361.00
+episode started
+episode 542 reward : -397.0
+Episode 542: Total Reward: -397.00
+episode started
+episode 543 reward : -902.0
+Episode 543: Total Reward: -902.00
+episode started
+episode 544 reward : -477.0
+Episode 544: Total Reward: -477.00
+episode started
+episode 545 reward : -902.0
+Episode 545: Total Reward: -902.00
+episode started
+episode 546 reward : -350.0
+Episode 546: Total Reward: -350.00
+episode started
+episode 547 reward : -902.0
+Episode 547: Total Reward: -902.00
+episode started
+episode 548 reward : -501.0
+Episode 548: Total Reward: -501.00
+episode started
+episode 549 reward : -416.0
+Episode 549: Total Reward: -416.00
+episode started
+episode 550 reward : -360.0
+Episode 550: Total Reward: -360.00
+episode started
+episode 551 reward : -479.0
+Episode 551: Total Reward: -479.00
+episode started
+episode 552 reward : -366.0
+Episode 552: Total Reward: -366.00
+episode started
+episode 553 reward : -489.0
+Episode 553: Total Reward: -489.00
+episode started
+episode 554 reward : -902.0
+Episode 554: Total Reward: -902.00
+episode started
+episode 555 reward : -902.0
+Episode 555: Total Reward: -902.00
+episode started
+episode 556 reward : -902.0
+Episode 556: Total Reward: -902.00
+episode started
+episode 557 reward : -514.0
+Episode 557: Total Reward: -514.00
+episode started
+episode 558 reward : -552.0
+Episode 558: Total Reward: -552.00
+episode started
+episode 559 reward : -413.0
+Episode 559: Total Reward: -413.00
+episode started
+episode 560 reward : -902.0
+Episode 560: Total Reward: -902.00
+episode started
+episode 561 reward : -395.0
+Episode 561: Total Reward: -395.00
+episode started
+episode 562 reward : -383.0
+Episode 562: Total Reward: -383.00
+episode started
+episode 563 reward : -413.0
+Episode 563: Total Reward: -413.00
+episode started
+episode 564 reward : -439.0
+Episode 564: Total Reward: -439.00
+episode started
+episode 565 reward : -499.0
+Episode 565: Total Reward: -499.00
+episode started
+episode 566 reward : -441.0
+Episode 566: Total Reward: -441.00
+episode started
+episode 567 reward : -511.0
+Episode 567: Total Reward: -511.00
+episode started
+episode 568 reward : -490.0
+Episode 568: Total Reward: -490.00
+episode started
+episode 569 reward : -460.0
+Episode 569: Total Reward: -460.00
+episode started
+episode 570 reward : -450.0
+Episode 570: Total Reward: -450.00
+episode started
+episode 571 reward : -360.0
+Episode 571: Total Reward: -360.00
+episode started
+episode 572 reward : -453.0
+Episode 572: Total Reward: -453.00
+episode started
+episode 573 reward : -428.0
+Episode 573: Total Reward: -428.00
+episode started
+episode 574 reward : -646.0
+Episode 574: Total Reward: -646.00
+episode started
+episode 575 reward : -361.0
+Episode 575: Total Reward: -361.00
+episode started
+episode 576 reward : -384.0
+Episode 576: Total Reward: -384.00
+episode started
+episode 577 reward : -401.0
+Episode 577: Total Reward: -401.00
+episode started
+episode 578 reward : -589.0
+Episode 578: Total Reward: -589.00
+episode started
+episode 579 reward : -387.0
+Episode 579: Total Reward: -387.00
+episode started
+episode 580 reward : -382.0
+Episode 580: Total Reward: -382.00
+episode started
+episode 581 reward : -477.0
+Episode 581: Total Reward: -477.00
+episode started
+episode 582 reward : -902.0
+Episode 582: Total Reward: -902.00
+episode started
+episode 583 reward : -482.0
+Episode 583: Total Reward: -482.00
+episode started
+episode 584 reward : -418.0
+Episode 584: Total Reward: -418.00
+episode started
+episode 585 reward : -552.0
+Episode 585: Total Reward: -552.00
+episode started
+episode 586 reward : -405.0
+Episode 586: Total Reward: -405.00
+episode started
+episode 587 reward : -445.0
+Episode 587: Total Reward: -445.00
+episode started
+episode 588 reward : -384.0
+Episode 588: Total Reward: -384.00
+episode started
+episode 589 reward : -490.0
+Episode 589: Total Reward: -490.00
+episode started
+episode 590 reward : -902.0
+Episode 590: Total Reward: -902.00
+episode started
+episode 591 reward : -356.0
+Episode 591: Total Reward: -356.00
+episode started
+episode 592 reward : -902.0
+Episode 592: Total Reward: -902.00
+episode started
+episode 593 reward : -447.0
+Episode 593: Total Reward: -447.00
+episode started
+episode 594 reward : -490.0
+Episode 594: Total Reward: -490.00
+episode started
+episode 595 reward : -902.0
+Episode 595: Total Reward: -902.00
+episode started
+episode 596 reward : -362.0
+Episode 596: Total Reward: -362.00
+episode started
+episode 597 reward : -477.0
+Episode 597: Total Reward: -477.00
+episode started
+episode 598 reward : -902.0
+Episode 598: Total Reward: -902.00
+episode started
+episode 599 reward : -449.0
+Saving model as '64_600'...
+Model saved to 'model/64_600'
+Episode 599: Total Reward: -449.00
+episode started
+episode 600 reward : -902.0
+Episode 600: Total Reward: -902.00
+episode started
+episode 601 reward : -403.0
+Episode 601: Total Reward: -403.00
+episode started
+episode 602 reward : -902.0
+Episode 602: Total Reward: -902.00
+episode started
+episode 603 reward : -401.0
+Episode 603: Total Reward: -401.00
+episode started
+episode 604 reward : -652.0
+Episode 604: Total Reward: -652.00
+episode started
+episode 605 reward : -387.0
+Episode 605: Total Reward: -387.00
+episode started
+episode 606 reward : -902.0
+Episode 606: Total Reward: -902.00
+episode started
+episode 607 reward : -902.0
+Episode 607: Total Reward: -902.00
+episode started
+episode 608 reward : -601.0
+Episode 608: Total Reward: -601.00
+episode started
+episode 609 reward : -354.0
+Episode 609: Total Reward: -354.00
+episode started
+episode 610 reward : -503.0
+Episode 610: Total Reward: -503.00
+episode started
+episode 611 reward : -450.0
+Episode 611: Total Reward: -450.00
+episode started
+episode 612 reward : -471.0
+Episode 612: Total Reward: -471.00
+episode started
+episode 613 reward : -346.0
+Episode 613: Total Reward: -346.00
+episode started
+episode 614 reward : -343.0
+Episode 614: Total Reward: -343.00
+episode started
+episode 615 reward : -714.0
+Episode 615: Total Reward: -714.00
+episode started
+episode 616 reward : -378.0
+Episode 616: Total Reward: -378.00
+episode started
+episode 617 reward : -902.0
+Episode 617: Total Reward: -902.00
+episode started
+episode 618 reward : -732.0
+Episode 618: Total Reward: -732.00
+episode started
+episode 619 reward : -902.0
+Episode 619: Total Reward: -902.00
+episode started
+episode 620 reward : -445.0
+Episode 620: Total Reward: -445.00
+episode started
+episode 621 reward : -379.0
+Episode 621: Total Reward: -379.00
+episode started
+episode 622 reward : -401.0
+Episode 622: Total Reward: -401.00
+episode started
+episode 623 reward : -530.0
+Episode 623: Total Reward: -530.00
+episode started
+episode 624 reward : -902.0
+Episode 624: Total Reward: -902.00
+episode started
+episode 625 reward : -555.0
+Episode 625: Total Reward: -555.00
+episode started
+episode 626 reward : -608.0
+Episode 626: Total Reward: -608.00
+episode started
+episode 627 reward : -401.0
+Episode 627: Total Reward: -401.00
+episode started
+episode 628 reward : -395.0
+Episode 628: Total Reward: -395.00
+episode started
+episode 629 reward : -536.0
+Episode 629: Total Reward: -536.00
+episode started
+episode 630 reward : -457.0
+Episode 630: Total Reward: -457.00
+episode started
+episode 631 reward : -374.0
+Episode 631: Total Reward: -374.00
+episode started
+episode 632 reward : -902.0
+Episode 632: Total Reward: -902.00
+episode started
+episode 633 reward : -450.0
+Episode 633: Total Reward: -450.00
+episode started
+episode 634 reward : -902.0
+Episode 634: Total Reward: -902.00
+episode started
+episode 635 reward : -407.0
+Episode 635: Total Reward: -407.00
+episode started
+episode 636 reward : -490.0
+Episode 636: Total Reward: -490.00
+episode started
+episode 637 reward : -352.0
+Episode 637: Total Reward: -352.00
+episode started
+episode 638 reward : -568.0
+Episode 638: Total Reward: -568.00
+episode started
+episode 639 reward : -902.0
+Episode 639: Total Reward: -902.00
+episode started
+episode 640 reward : -902.0
+Episode 640: Total Reward: -902.00
+episode started
+episode 641 reward : -378.0
+Episode 641: Total Reward: -378.00
+episode started
+episode 642 reward : -602.0
+Episode 642: Total Reward: -602.00
+episode started
+episode 643 reward : -404.0
+Episode 643: Total Reward: -404.00
+episode started
+episode 644 reward : -422.0
+Episode 644: Total Reward: -422.00
+episode started
+episode 645 reward : -391.0
+Episode 645: Total Reward: -391.00
+episode started
+episode 646 reward : -490.0
+Episode 646: Total Reward: -490.00
+episode started
+episode 647 reward : -474.0
+Episode 647: Total Reward: -474.00
+episode started
+episode 648 reward : -443.0
+Episode 648: Total Reward: -443.00
+episode started
+episode 649 reward : -384.0
+Episode 649: Total Reward: -384.00
+episode started
+episode 650 reward : -902.0
+Episode 650: Total Reward: -902.00
+episode started
+episode 651 reward : -432.0
+Episode 651: Total Reward: -432.00
+episode started
+episode 652 reward : -500.0
+Episode 652: Total Reward: -500.00
+episode started
+episode 653 reward : -902.0
+Episode 653: Total Reward: -902.00
+episode started
+episode 654 reward : -490.0
+Episode 654: Total Reward: -490.00
+episode started
+episode 655 reward : -438.0
+Episode 655: Total Reward: -438.00
+episode started
+episode 656 reward : -487.0
+Episode 656: Total Reward: -487.00
+episode started
+episode 657 reward : -902.0
+Episode 657: Total Reward: -902.00
+episode started
+episode 658 reward : -474.0
+Episode 658: Total Reward: -474.00
+episode started
+episode 659 reward : -358.0
+Episode 659: Total Reward: -358.00
+episode started
+episode 660 reward : -429.0
+Episode 660: Total Reward: -429.00
+episode started
+episode 661 reward : -902.0
+Episode 661: Total Reward: -902.00
+episode started
+episode 662 reward : -902.0
+Episode 662: Total Reward: -902.00
+episode started
+episode 663 reward : -493.0
+Episode 663: Total Reward: -493.00
+episode started
+episode 664 reward : -489.0
+Episode 664: Total Reward: -489.00
+episode started
+episode 665 reward : -347.0
+Episode 665: Total Reward: -347.00
+episode started
+episode 666 reward : -464.0
+Episode 666: Total Reward: -464.00
+episode started
+episode 667 reward : -346.0
+Episode 667: Total Reward: -346.00
+episode started
+episode 668 reward : -383.0
+Episode 668: Total Reward: -383.00
+episode started
+episode 669 reward : -457.0
+Episode 669: Total Reward: -457.00
+episode started
+episode 670 reward : -342.0
+Episode 670: Total Reward: -342.00
+episode started
+episode 671 reward : -902.0
+Episode 671: Total Reward: -902.00
+episode started
+episode 672 reward : -902.0
+Episode 672: Total Reward: -902.00
+episode started
+episode 673 reward : -902.0
+Episode 673: Total Reward: -902.00
+episode started
+episode 674 reward : -429.0
+Episode 674: Total Reward: -429.00
+episode started
+episode 675 reward : -507.0
+Episode 675: Total Reward: -507.00
+episode started
+episode 676 reward : -426.0
+Episode 676: Total Reward: -426.00
+episode started
+episode 677 reward : -351.0
+Episode 677: Total Reward: -351.00
+episode started
+episode 678 reward : -377.0
+Episode 678: Total Reward: -377.00
+episode started
+episode 679 reward : -902.0
+Episode 679: Total Reward: -902.00
+episode started
+episode 680 reward : -432.0
+Episode 680: Total Reward: -432.00
+episode started
+episode 681 reward : -615.0
+Episode 681: Total Reward: -615.00
+episode started
+episode 682 reward : -447.0
+Episode 682: Total Reward: -447.00
+episode started
+episode 683 reward : -415.0
+Episode 683: Total Reward: -415.00
+episode started
+episode 684 reward : -521.0
+Episode 684: Total Reward: -521.00
+episode started
+episode 685 reward : -902.0
+Episode 685: Total Reward: -902.00
+episode started
+episode 686 reward : -721.0
+Episode 686: Total Reward: -721.00
+episode started
+episode 687 reward : -545.0
+Episode 687: Total Reward: -545.00
+episode started
+episode 688 reward : -388.0
+Episode 688: Total Reward: -388.00
+episode started
+episode 689 reward : -525.0
+Episode 689: Total Reward: -525.00
+episode started
+episode 690 reward : -902.0
+Episode 690: Total Reward: -902.00
+episode started
+episode 691 reward : -442.0
+Episode 691: Total Reward: -442.00
+episode started
+episode 692 reward : -412.0
+Episode 692: Total Reward: -412.00
+episode started
+episode 693 reward : -902.0
+Episode 693: Total Reward: -902.00
+episode started
+episode 694 reward : -521.0
+Episode 694: Total Reward: -521.00
+episode started
+episode 695 reward : -716.0
+Episode 695: Total Reward: -716.00
+episode started
+episode 696 reward : -902.0
+Episode 696: Total Reward: -902.00
+episode started
+episode 697 reward : -503.0
+Episode 697: Total Reward: -503.00
+episode started
+episode 698 reward : -373.0
+Episode 698: Total Reward: -373.00
+episode started
+episode 699 reward : -429.0
+Saving model as '64_700'...
+Model saved to 'model/64_700'
+Episode 699: Total Reward: -429.00
+episode started
+episode 700 reward : -516.0
+Episode 700: Total Reward: -516.00
+episode started
+episode 701 reward : -551.0
+Episode 701: Total Reward: -551.00
+episode started
+episode 702 reward : -492.0
+Episode 702: Total Reward: -492.00
+episode started
+episode 703 reward : -902.0
+Episode 703: Total Reward: -902.00
+episode started
+episode 704 reward : -571.0
+Episode 704: Total Reward: -571.00
+episode started
+episode 705 reward : -902.0
+Episode 705: Total Reward: -902.00
+episode started
+episode 706 reward : -568.0
+Episode 706: Total Reward: -568.00
+episode started
+episode 707 reward : -902.0
+Episode 707: Total Reward: -902.00
+episode started
+episode 708 reward : -902.0
+Episode 708: Total Reward: -902.00
+episode started
+episode 709 reward : -469.0
+Episode 709: Total Reward: -469.00
+episode started
+episode 710 reward : -372.0
+Episode 710: Total Reward: -372.00
+episode started
+episode 711 reward : -505.0
+Episode 711: Total Reward: -505.00
+episode started
+episode 712 reward : -394.0
+Episode 712: Total Reward: -394.00
+episode started
+episode 713 reward : -452.0
+Episode 713: Total Reward: -452.00
+episode started
+episode 714 reward : -577.0
+Episode 714: Total Reward: -577.00
+episode started
+episode 715 reward : -572.0
+Episode 715: Total Reward: -572.00
+episode started
+episode 716 reward : -512.0
+Episode 716: Total Reward: -512.00
+episode started
+episode 717 reward : -381.0
+Episode 717: Total Reward: -381.00
+episode started
+episode 718 reward : -902.0
+Episode 718: Total Reward: -902.00
+episode started
+episode 719 reward : -877.0
+Episode 719: Total Reward: -877.00
+episode started
+episode 720 reward : -538.0
+Episode 720: Total Reward: -538.00
+episode started
+episode 721 reward : -520.0
+Episode 721: Total Reward: -520.00
+episode started
+episode 722 reward : -902.0
+Episode 722: Total Reward: -902.00
+episode started
+episode 723 reward : -902.0
+Episode 723: Total Reward: -902.00
+episode started
+episode 724 reward : -454.0
+Episode 724: Total Reward: -454.00
+episode started
+episode 725 reward : -468.0
+Episode 725: Total Reward: -468.00
+episode started
+episode 726 reward : -425.0
+Episode 726: Total Reward: -425.00
+episode started
+episode 727 reward : -902.0
+Episode 727: Total Reward: -902.00
+episode started
+episode 728 reward : -902.0
+Episode 728: Total Reward: -902.00
+episode started
+episode 729 reward : -902.0
+Episode 729: Total Reward: -902.00
+episode started
+episode 730 reward : -453.0
+Episode 730: Total Reward: -453.00
+episode started
+episode 731 reward : -459.0
+Episode 731: Total Reward: -459.00
+episode started
+episode 732 reward : -902.0
+Episode 732: Total Reward: -902.00
+episode started
+episode 733 reward : -349.0
+Episode 733: Total Reward: -349.00
+episode started
+episode 734 reward : -548.0
+Episode 734: Total Reward: -548.00
+episode started
+episode 735 reward : -487.0
+Episode 735: Total Reward: -487.00
+episode started
+episode 736 reward : -902.0
+Episode 736: Total Reward: -902.00
+episode started
+episode 737 reward : -902.0
+Episode 737: Total Reward: -902.00
+episode started
+episode 738 reward : -608.0
+Episode 738: Total Reward: -608.00
+episode started
+episode 739 reward : -461.0
+Episode 739: Total Reward: -461.00
+episode started
+episode 740 reward : -902.0
+Episode 740: Total Reward: -902.00
+episode started
+episode 741 reward : -902.0
+Episode 741: Total Reward: -902.00
+episode started
+episode 742 reward : -554.0
+Episode 742: Total Reward: -554.00
+episode started
+episode 743 reward : -444.0
+Episode 743: Total Reward: -444.00
+episode started
+episode 744 reward : -467.0
+Episode 744: Total Reward: -467.00
+episode started
+episode 745 reward : -902.0
+Episode 745: Total Reward: -902.00
+episode started
+episode 746 reward : -902.0
+Episode 746: Total Reward: -902.00
+episode started
+episode 747 reward : -902.0
+Episode 747: Total Reward: -902.00
+episode started
+episode 748 reward : -902.0
+Episode 748: Total Reward: -902.00
+episode started
+episode 749 reward : -550.0
+Episode 749: Total Reward: -550.00
+episode started
+episode 750 reward : -580.0
+Episode 750: Total Reward: -580.00
+episode started
+episode 751 reward : -902.0
+Episode 751: Total Reward: -902.00
+episode started
+episode 752 reward : -346.0
+Episode 752: Total Reward: -346.00
+episode started
+episode 753 reward : -411.0
+Episode 753: Total Reward: -411.00
+episode started
+episode 754 reward : -537.0
+Episode 754: Total Reward: -537.00
+episode started
+episode 755 reward : -410.0
+Episode 755: Total Reward: -410.00
+episode started
+episode 756 reward : -377.0
+Episode 756: Total Reward: -377.00
+episode started
+episode 757 reward : -418.0
+Episode 757: Total Reward: -418.00
+episode started
+episode 758 reward : -365.0
+Episode 758: Total Reward: -365.00
+episode started
+episode 759 reward : -396.0
+Episode 759: Total Reward: -396.00
+episode started
+episode 760 reward : -440.0
+Episode 760: Total Reward: -440.00
+episode started
+episode 761 reward : -665.0
+Episode 761: Total Reward: -665.00
+episode started
+episode 762 reward : -438.0
+Episode 762: Total Reward: -438.00
+episode started
+episode 763 reward : -561.0
+Episode 763: Total Reward: -561.00
+episode started
+episode 764 reward : -454.0
+Episode 764: Total Reward: -454.00
+episode started
+episode 765 reward : -497.0
+Episode 765: Total Reward: -497.00
+episode started
+episode 766 reward : -529.0
+Episode 766: Total Reward: -529.00
+episode started
+episode 767 reward : -378.0
+Episode 767: Total Reward: -378.00
+episode started
+episode 768 reward : -840.0
+Episode 768: Total Reward: -840.00
+episode started
+episode 769 reward : -367.0
+Episode 769: Total Reward: -367.00
+episode started
+episode 770 reward : -902.0
+Episode 770: Total Reward: -902.00
+episode started
+episode 771 reward : -344.0
+Episode 771: Total Reward: -344.00
+episode started
+episode 772 reward : -554.0
+Episode 772: Total Reward: -554.00
+episode started
+episode 773 reward : -348.0
+Episode 773: Total Reward: -348.00
+episode started
+episode 774 reward : -377.0
+Episode 774: Total Reward: -377.00
+episode started
+episode 775 reward : -448.0
+Episode 775: Total Reward: -448.00
+episode started
+episode 776 reward : -902.0
+Episode 776: Total Reward: -902.00
+episode started
+episode 777 reward : -355.0
+Episode 777: Total Reward: -355.00
+episode started
+episode 778 reward : -902.0
+Episode 778: Total Reward: -902.00
+episode started
+episode 779 reward : -495.0
+Episode 779: Total Reward: -495.00
+episode started
+episode 780 reward : -441.0
+Episode 780: Total Reward: -441.00
+episode started
+episode 781 reward : -902.0
+Episode 781: Total Reward: -902.00
+episode started
+episode 782 reward : -353.0
+Episode 782: Total Reward: -353.00
+episode started
+episode 783 reward : -388.0
+Episode 783: Total Reward: -388.00
+episode started
+episode 784 reward : -490.0
+Episode 784: Total Reward: -490.00
+episode started
+episode 785 reward : -504.0
+Episode 785: Total Reward: -504.00
+episode started
+episode 786 reward : -902.0
+Episode 786: Total Reward: -902.00
+episode started
+episode 787 reward : -474.0
+Episode 787: Total Reward: -474.00
+episode started
+episode 788 reward : -344.0
+Episode 788: Total Reward: -344.00
+episode started
+episode 789 reward : -361.0
+Episode 789: Total Reward: -361.00
+episode started
+episode 790 reward : -430.0
+Episode 790: Total Reward: -430.00
+episode started
+episode 791 reward : -388.0
+Episode 791: Total Reward: -388.00
+episode started
+episode 792 reward : -497.0
+Episode 792: Total Reward: -497.00
+episode started
+episode 793 reward : -476.0
+Episode 793: Total Reward: -476.00
+episode started
+episode 794 reward : -443.0
+Episode 794: Total Reward: -443.00
+episode started
+episode 795 reward : -413.0
+Episode 795: Total Reward: -413.00
+episode started
+episode 796 reward : -335.0
+Episode 796: Total Reward: -335.00
+episode started
+episode 797 reward : -424.0
+Episode 797: Total Reward: -424.00
+episode started
+episode 798 reward : -902.0
+Episode 798: Total Reward: -902.00
+episode started
+episode 799 reward : -902.0
+Saving model as '64_800'...
+Model saved to 'model/64_800'
+Episode 799: Total Reward: -902.00
+episode started
+episode 800 reward : -489.0
+Episode 800: Total Reward: -489.00
+episode started
+episode 801 reward : -404.0
+Episode 801: Total Reward: -404.00
+episode started
+episode 802 reward : -620.0
+Episode 802: Total Reward: -620.00
+episode started
+episode 803 reward : -420.0
+Episode 803: Total Reward: -420.00
+episode started
+episode 804 reward : -902.0
+Episode 804: Total Reward: -902.00
+episode started
+episode 805 reward : -480.0
+Episode 805: Total Reward: -480.00
+episode started
+episode 806 reward : -902.0
+Episode 806: Total Reward: -902.00
+episode started
+episode 807 reward : -902.0
+Episode 807: Total Reward: -902.00
+episode started
+episode 808 reward : -590.0
+Episode 808: Total Reward: -590.00
+episode started
+episode 809 reward : -519.0
+Episode 809: Total Reward: -519.00
+episode started
+episode 810 reward : -454.0
+Episode 810: Total Reward: -454.00
+episode started
+episode 811 reward : -902.0
+Episode 811: Total Reward: -902.00
+episode started
+episode 812 reward : -515.0
+Episode 812: Total Reward: -515.00
+episode started
+episode 813 reward : -357.0
+Episode 813: Total Reward: -357.00
+episode started
+episode 814 reward : -396.0
+Episode 814: Total Reward: -396.00
+episode started
+episode 815 reward : -377.0
+Episode 815: Total Reward: -377.00
+episode started
+episode 816 reward : -380.0
+Episode 816: Total Reward: -380.00
+episode started
+episode 817 reward : -467.0
+Episode 817: Total Reward: -467.00
+episode started
+episode 818 reward : -902.0
+Episode 818: Total Reward: -902.00
+episode started
+episode 819 reward : -902.0
+Episode 819: Total Reward: -902.00
+episode started
+episode 820 reward : -463.0
+Episode 820: Total Reward: -463.00
+episode started
+episode 821 reward : -361.0
+Episode 821: Total Reward: -361.00
+episode started
+episode 822 reward : -902.0
+Episode 822: Total Reward: -902.00
+episode started
+episode 823 reward : -725.0
+Episode 823: Total Reward: -725.00
+episode started
+episode 824 reward : -475.0
+Episode 824: Total Reward: -475.00
+episode started
+episode 825 reward : -470.0
+Episode 825: Total Reward: -470.00
+episode started
+episode 826 reward : -410.0
+Episode 826: Total Reward: -410.00
+episode started
+episode 827 reward : -357.0
+Episode 827: Total Reward: -357.00
+episode started
+episode 828 reward : -476.0
+Episode 828: Total Reward: -476.00
+episode started
+episode 829 reward : -902.0
+Episode 829: Total Reward: -902.00
+episode started
+episode 830 reward : -369.0
+Episode 830: Total Reward: -369.00
+episode started
+episode 831 reward : -518.0
+Episode 831: Total Reward: -518.00
+episode started
+episode 832 reward : -342.0
+Episode 832: Total Reward: -342.00
+episode started
+episode 833 reward : -396.0
+Episode 833: Total Reward: -396.00
+episode started
+episode 834 reward : -336.0
+Episode 834: Total Reward: -336.00
+episode started
+episode 835 reward : -902.0
+Episode 835: Total Reward: -902.00
+episode started
+episode 836 reward : -902.0
+Episode 836: Total Reward: -902.00
+episode started
+episode 837 reward : -902.0
+Episode 837: Total Reward: -902.00
+episode started
+episode 838 reward : -417.0
+Episode 838: Total Reward: -417.00
+episode started
+episode 839 reward : -368.0
+Episode 839: Total Reward: -368.00
+episode started
+episode 840 reward : -498.0
+Episode 840: Total Reward: -498.00
+episode started
+episode 841 reward : -468.0
+Episode 841: Total Reward: -468.00
+episode started
+episode 842 reward : -902.0
+Episode 842: Total Reward: -902.00
+episode started
+episode 843 reward : -477.0
+Episode 843: Total Reward: -477.00
+episode started
+episode 844 reward : -347.0
+Episode 844: Total Reward: -347.00
+episode started
+episode 845 reward : -436.0
+Episode 845: Total Reward: -436.00
+episode started
+episode 846 reward : -902.0
+Episode 846: Total Reward: -902.00
+episode started
+episode 847 reward : -573.0
+Episode 847: Total Reward: -573.00
+episode started
+episode 848 reward : -422.0
+Episode 848: Total Reward: -422.00
+episode started
+episode 849 reward : -375.0
+Episode 849: Total Reward: -375.00
+episode started
+episode 850 reward : -405.0
+Episode 850: Total Reward: -405.00
+episode started
+episode 851 reward : -899.0
+Episode 851: Total Reward: -899.00
+episode started
+episode 852 reward : -902.0
+Episode 852: Total Reward: -902.00
+episode started
+episode 853 reward : -439.0
+Episode 853: Total Reward: -439.00
+episode started
+episode 854 reward : -345.0
+Episode 854: Total Reward: -345.00
+episode started
+episode 855 reward : -316.0
+Episode 855: Total Reward: -316.00
+episode started
+episode 856 reward : -358.0
+Episode 856: Total Reward: -358.00
+episode started
+episode 857 reward : -494.0
+Episode 857: Total Reward: -494.00
+episode started
+episode 858 reward : -617.0
+Episode 858: Total Reward: -617.00
+episode started
+episode 859 reward : -902.0
+Episode 859: Total Reward: -902.00
+episode started
+episode 860 reward : -387.0
+Episode 860: Total Reward: -387.00
+episode started
+episode 861 reward : -469.0
+Episode 861: Total Reward: -469.00
+episode started
+episode 862 reward : -483.0
+Episode 862: Total Reward: -483.00
+episode started
+episode 863 reward : -902.0
+Episode 863: Total Reward: -902.00
+episode started
+episode 864 reward : -374.0
+Episode 864: Total Reward: -374.00
+episode started
+episode 865 reward : -560.0
+Episode 865: Total Reward: -560.00
+episode started
+episode 866 reward : -341.0
+Episode 866: Total Reward: -341.00
+episode started
+episode 867 reward : -383.0
+Episode 867: Total Reward: -383.00
+episode started
+episode 868 reward : -388.0
+Episode 868: Total Reward: -388.00
+episode started
+episode 869 reward : -417.0
+Episode 869: Total Reward: -417.00
+episode started
+episode 870 reward : -308.0
+Episode 870: Total Reward: -308.00
+episode started
+episode 871 reward : -410.0
+Episode 871: Total Reward: -410.00
+episode started
+episode 872 reward : -451.0
+Episode 872: Total Reward: -451.00
+episode started
+episode 873 reward : -455.0
+Episode 873: Total Reward: -455.00
+episode started
+episode 874 reward : -293.0
+Episode 874: Total Reward: -293.00
+episode started
+episode 875 reward : -902.0
+Episode 875: Total Reward: -902.00
+episode started
+episode 876 reward : -337.0
+Episode 876: Total Reward: -337.00
+episode started
+episode 877 reward : -344.0
+Episode 877: Total Reward: -344.00
+episode started
+episode 878 reward : -441.0
+Episode 878: Total Reward: -441.00
+episode started
+episode 879 reward : -359.0
+Episode 879: Total Reward: -359.00
+episode started
+episode 880 reward : -410.0
+Episode 880: Total Reward: -410.00
+episode started
+episode 881 reward : -396.0
+Episode 881: Total Reward: -396.00
+episode started
+episode 882 reward : -384.0
+Episode 882: Total Reward: -384.00
+episode started
+episode 883 reward : -902.0
+Episode 883: Total Reward: -902.00
+episode started
+episode 884 reward : -901.0
+Episode 884: Total Reward: -901.00
+episode started
+episode 885 reward : -566.0
+Episode 885: Total Reward: -566.00
+episode started
+episode 886 reward : -902.0
+Episode 886: Total Reward: -902.00
+episode started
+episode 887 reward : -405.0
+Episode 887: Total Reward: -405.00
+episode started
+episode 888 reward : -389.0
+Episode 888: Total Reward: -389.00
+episode started
+episode 889 reward : -366.0
+Episode 889: Total Reward: -366.00
+episode started
+episode 890 reward : -497.0
+Episode 890: Total Reward: -497.00
+episode started
+episode 891 reward : -902.0
+Episode 891: Total Reward: -902.00
+episode started
+episode 892 reward : -902.0
+Episode 892: Total Reward: -902.00
+episode started
+episode 893 reward : -902.0
+Episode 893: Total Reward: -902.00
+episode started
+episode 894 reward : -447.0
+Episode 894: Total Reward: -447.00
+episode started
+episode 895 reward : -459.0
+Episode 895: Total Reward: -459.00
+episode started
+episode 896 reward : -360.0
+Episode 896: Total Reward: -360.00
+episode started
+episode 897 reward : -377.0
+Episode 897: Total Reward: -377.00
+episode started
+episode 898 reward : -375.0
+Episode 898: Total Reward: -375.00
+episode started
+episode 899 reward : -634.0
+Saving model as '64_900'...
+Model saved to 'model/64_900'
+Episode 899: Total Reward: -634.00
+episode started
+episode 900 reward : -525.0
+Episode 900: Total Reward: -525.00
+episode started
+episode 901 reward : -404.0
+Episode 901: Total Reward: -404.00
+episode started
+episode 902 reward : -420.0
+Episode 902: Total Reward: -420.00
+episode started
+episode 903 reward : -902.0
+Episode 903: Total Reward: -902.00
+episode started
+episode 904 reward : -452.0
+Episode 904: Total Reward: -452.00
+episode started
+episode 905 reward : -475.0
+Episode 905: Total Reward: -475.00
+episode started
+episode 906 reward : -556.0
+Episode 906: Total Reward: -556.00
+episode started
+episode 907 reward : -872.0
+Episode 907: Total Reward: -872.00
+episode started
+episode 908 reward : -370.0
+Episode 908: Total Reward: -370.00
+episode started
+episode 909 reward : -364.0
+Episode 909: Total Reward: -364.00
+episode started
+episode 910 reward : -460.0
+Episode 910: Total Reward: -460.00
+episode started
+episode 911 reward : -426.0
+Episode 911: Total Reward: -426.00
+episode started
+episode 912 reward : -499.0
+Episode 912: Total Reward: -499.00
+episode started
+episode 913 reward : -425.0
+Episode 913: Total Reward: -425.00
+episode started
+episode 914 reward : -902.0
+Episode 914: Total Reward: -902.00
+episode started
+episode 915 reward : -360.0
+Episode 915: Total Reward: -360.00
+episode started
+episode 916 reward : -899.0
+Episode 916: Total Reward: -899.00
+episode started
+episode 917 reward : -462.0
+Episode 917: Total Reward: -462.00
+episode started
+episode 918 reward : -862.0
+Episode 918: Total Reward: -862.00
+episode started
+episode 919 reward : -416.0
+Episode 919: Total Reward: -416.00
+episode started
+episode 920 reward : -459.0
+Episode 920: Total Reward: -459.00
+episode started
+episode 921 reward : -466.0
+Episode 921: Total Reward: -466.00
+episode started
+episode 922 reward : -902.0
+Episode 922: Total Reward: -902.00
+episode started
+episode 923 reward : -438.0
+Episode 923: Total Reward: -438.00
+episode started
+episode 924 reward : -878.0
+Episode 924: Total Reward: -878.00
+episode started
+episode 925 reward : -378.0
+Episode 925: Total Reward: -378.00
+episode started
+episode 926 reward : -462.0
+Episode 926: Total Reward: -462.00
+episode started
+episode 927 reward : -902.0
+Episode 927: Total Reward: -902.00
+episode started
+episode 928 reward : -392.0
+Episode 928: Total Reward: -392.00
+episode started
+episode 929 reward : -484.0
+Episode 929: Total Reward: -484.00
+episode started
+episode 930 reward : -426.0
+Episode 930: Total Reward: -426.00
+episode started
+episode 931 reward : -483.0
+Episode 931: Total Reward: -483.00
+episode started
+episode 932 reward : -902.0
+Episode 932: Total Reward: -902.00
+episode started
+episode 933 reward : -902.0
+Episode 933: Total Reward: -902.00
+episode started
+episode 934 reward : -361.0
+Episode 934: Total Reward: -361.00
+episode started
+episode 935 reward : -339.0
+Episode 935: Total Reward: -339.00
+episode started
+episode 936 reward : -327.0
+Episode 936: Total Reward: -327.00
+episode started
+episode 937 reward : -375.0
+Episode 937: Total Reward: -375.00
+episode started
+episode 938 reward : -355.0
+Episode 938: Total Reward: -355.00
+episode started
+episode 939 reward : -902.0
+Episode 939: Total Reward: -902.00
+episode started
+episode 940 reward : -279.0
+Episode 940: Total Reward: -279.00
+episode started
+episode 941 reward : -462.0
+Episode 941: Total Reward: -462.00
+episode started
+episode 942 reward : -330.0
+Episode 942: Total Reward: -330.00
+episode started
+episode 943 reward : -294.0
+Episode 943: Total Reward: -294.00
+episode started
+episode 944 reward : -902.0
+Episode 944: Total Reward: -902.00
+episode started
+episode 945 reward : -444.0
+Episode 945: Total Reward: -444.00
+episode started
+episode 946 reward : -315.0
+Episode 946: Total Reward: -315.00
+episode started
+episode 947 reward : -378.0
+Episode 947: Total Reward: -378.00
+episode started
+episode 948 reward : -351.0
+Episode 948: Total Reward: -351.00
+episode started
+episode 949 reward : -902.0
+Episode 949: Total Reward: -902.00
+episode started
+episode 950 reward : -423.0
+Episode 950: Total Reward: -423.00
+episode started
+episode 951 reward : -361.0
+Episode 951: Total Reward: -361.00
+episode started
+episode 952 reward : -902.0
+Episode 952: Total Reward: -902.00
+episode started
+episode 953 reward : -586.0
+Episode 953: Total Reward: -586.00
+episode started
+episode 954 reward : -715.0
+Episode 954: Total Reward: -715.00
+episode started
+episode 955 reward : -350.0
+Episode 955: Total Reward: -350.00
+episode started
+episode 956 reward : -350.0
+Episode 956: Total Reward: -350.00
+episode started
+episode 957 reward : -521.0
+Episode 957: Total Reward: -521.00
+episode started
+episode 958 reward : -511.0
+Episode 958: Total Reward: -511.00
+episode started
+episode 959 reward : -420.0
+Episode 959: Total Reward: -420.00
+episode started
+episode 960 reward : -361.0
+Episode 960: Total Reward: -361.00
+episode started
+episode 961 reward : -385.0
+Episode 961: Total Reward: -385.00
+episode started
+episode 962 reward : -402.0
+Episode 962: Total Reward: -402.00
+episode started
+episode 963 reward : -568.0
+Episode 963: Total Reward: -568.00
+episode started
+episode 964 reward : -453.0
+Episode 964: Total Reward: -453.00
+episode started
+episode 965 reward : -901.0
+Episode 965: Total Reward: -901.00
+episode started
+episode 966 reward : -482.0
+Episode 966: Total Reward: -482.00
+episode started
+episode 967 reward : -902.0
+Episode 967: Total Reward: -902.00
+episode started
+episode 968 reward : -395.0
+Episode 968: Total Reward: -395.00
+episode started
+episode 969 reward : -365.0
+Episode 969: Total Reward: -365.00
+episode started
+episode 970 reward : -357.0
+Episode 970: Total Reward: -357.00
+episode started
+episode 971 reward : -440.0
+Episode 971: Total Reward: -440.00
+episode started
+episode 972 reward : -430.0
+Episode 972: Total Reward: -430.00
+episode started
+episode 973 reward : -334.0
+Episode 973: Total Reward: -334.00
+episode started
+episode 974 reward : -448.0
+Episode 974: Total Reward: -448.00
+episode started
+episode 975 reward : -902.0
+Episode 975: Total Reward: -902.00
+episode started
+episode 976 reward : -361.0
+Episode 976: Total Reward: -361.00
+episode started
+episode 977 reward : -358.0
+Episode 977: Total Reward: -358.00
+episode started
+episode 978 reward : -383.0
+Episode 978: Total Reward: -383.00
+episode started
+episode 979 reward : -486.0
+Episode 979: Total Reward: -486.00
+episode started
+episode 980 reward : -513.0
+Episode 980: Total Reward: -513.00
+episode started
+episode 981 reward : -479.0
+Episode 981: Total Reward: -479.00
+episode started
+episode 982 reward : -902.0
+Episode 982: Total Reward: -902.00
+episode started
+episode 983 reward : -540.0
+Episode 983: Total Reward: -540.00
+episode started
+episode 984 reward : -902.0
+Episode 984: Total Reward: -902.00
+episode started
+episode 985 reward : -503.0
+Episode 985: Total Reward: -503.00
+episode started
+episode 986 reward : -508.0
+Episode 986: Total Reward: -508.00
+episode started
+episode 987 reward : -517.0
+Episode 987: Total Reward: -517.00
+episode started
+episode 988 reward : -408.0
+Episode 988: Total Reward: -408.00
+episode started
+episode 989 reward : -466.0
+Episode 989: Total Reward: -466.00
+episode started
+episode 990 reward : -415.0
+Episode 990: Total Reward: -415.00
+episode started
+episode 991 reward : -671.0
+Episode 991: Total Reward: -671.00
+episode started
+episode 992 reward : -901.0
+Episode 992: Total Reward: -901.00
+episode started
+episode 993 reward : -363.0
+Episode 993: Total Reward: -363.00
+episode started
+episode 994 reward : -351.0
+Episode 994: Total Reward: -351.00
+episode started
+episode 995 reward : -902.0
+Episode 995: Total Reward: -902.00
+episode started
+episode 996 reward : -902.0
+Episode 996: Total Reward: -902.00
+episode started
+episode 997 reward : -409.0
+Episode 997: Total Reward: -409.00
+episode started
+episode 998 reward : -901.0
+Episode 998: Total Reward: -901.00
+episode started
+episode 999 reward : -487.0
+Saving model as '64_1000'...
+Model saved to 'model/64_1000'
+Episode 999: Total Reward: -487.00
+Saving model as '64_1000'...
+Model saved to 'model/64_1000'

@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://ckap06dyddahf"]
+
+[ext_resource type="Script" path="res://square_visual.gd" id="1_iks0d"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qlf66"]
+
+[node name="Obstacle" type="StaticBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_qlf66")
+
+[node name="SquareVisual" type="Node2D" parent="."]
+script = ExtResource("1_iks0d")

@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://dtcenundes5e6"]
+
+[ext_resource type="Script" path="res://Swarm.gd" id="1"]
+[ext_resource type="Script" path="res://static_object.gd" id="2_u6emr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8ope6"]
+size = Vector2(14, 361)
+
+[node name="Swarm" type="Node2D"]
+script = ExtResource("1")
+number_of_particles = 10
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+script = ExtResource("2_u6emr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(735, 312)
+shape = SubResource("RectangleShape2D_8ope6")

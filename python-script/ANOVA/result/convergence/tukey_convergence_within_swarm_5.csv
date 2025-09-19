@@ -1,0 +1,2 @@
+group1,group2,meandiff,p-adj,lower,upper,reject
+with,without,0.5571,0.0012,0.2217,0.8925,True

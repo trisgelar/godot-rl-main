@@ -1,0 +1,40 @@
+[gd_scene load_steps=2 format=3 uid="uid://cixera2njqffr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ght6h"]
+radius = 40.0
+
+[node name="Map Scene" type="Node2D"]
+
+[node name="MapBounds" type="ColorRect" parent="."]
+offset_right = 1000.0
+offset_bottom = 1000.0
+color = Color(0.460995, 0.460995, 0.460995, 1)
+
+[node name="B_Top" type="Line2D" parent="MapBounds"]
+points = PackedVector2Array(0, 0, 1000, 0)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+
+[node name="B_L" type="Line2D" parent="MapBounds"]
+points = PackedVector2Array(0, 0, 0, 1000)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+
+[node name="B_R" type="Line2D" parent="MapBounds"]
+points = PackedVector2Array(1000, 0, 1000, 1000)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+
+[node name="B_Bot" type="Line2D" parent="MapBounds"]
+points = PackedVector2Array(0, 1000, 1000, 1000)
+width = 5.0
+default_color = Color(0, 0, 0, 1)
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="OB1" type="StaticBody2D" parent="Node2D"]
+position = Vector2(200, 200)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/OB1"]
+position = Vector2(84, 24)
+shape = SubResource("CircleShape2D_ght6h")

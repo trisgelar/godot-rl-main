@@ -1,0 +1,652 @@
+[
+	{
+		"convergen_speed": 5.25500000000011,
+		"diversity_values_mean": 6.01845456364508,
+		"final_objective_val": 113,
+		"is_convergen": true,
+		"particles_finished_time": [
+			4.97199999999998,
+			5.15499999999997,
+			5.25500000000011,
+			5.00500000000011,
+			5.07200000000012
+		]
+	},
+	{
+		"convergen_speed": 6.28300000000013,
+		"diversity_values_mean": 7.67086746239839,
+		"final_objective_val": 40,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.90000000000009,
+			6.11699999999996,
+			6.20000000000005,
+			6.28300000000013,
+			5.7170000000001
+		]
+	},
+	{
+		"convergen_speed": 5.71600000000012,
+		"diversity_values_mean": 5.89344030501861,
+		"final_objective_val": 79,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.31600000000003,
+			5.71600000000012,
+			5.61599999999999,
+			5.46600000000012,
+			5.53300000000013
+		]
+	},
+	{
+		"convergen_speed": 6.91600000000017,
+		"diversity_values_mean": 5.47291225551075,
+		"final_objective_val": 118,
+		"is_convergen": true,
+		"particles_finished_time": [
+			6.68200000000002,
+			6.59900000000016,
+			6.91600000000017,
+			6.74900000000002,
+			6.86599999999999
+		]
+	},
+	{
+		"convergen_speed": 7.19900000000007,
+		"diversity_values_mean": 5.53093431194886,
+		"final_objective_val": 127,
+		"is_convergen": true,
+		"particles_finished_time": [
+			7.11599999999999,
+			6.91599999999994,
+			7.19900000000007,
+			7.13200000000006,
+			7.03199999999993
+		]
+	},
+	{
+		"convergen_speed": 5.61599999999999,
+		"diversity_values_mean": 6.12284622611364,
+		"final_objective_val": 71,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.61599999999999,
+			5.51600000000008,
+			5.18200000000002,
+			5.39900000000011,
+			5.21600000000012
+		]
+	},
+	{
+		"convergen_speed": 5.38300000000004,
+		"diversity_values_mean": 5.9512468035533,
+		"final_objective_val": 86,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5,
+			5.38300000000004,
+			5.21599999999989,
+			5.2829999999999,
+			5.20000000000005
+		]
+	},
+	{
+		"convergen_speed": 4.33300000000008,
+		"diversity_values_mean": 6.60938725475475,
+		"final_objective_val": 46,
+		"is_convergen": true,
+		"particles_finished_time": [
+			4.09899999999993,
+			3.81600000000003,
+			3.98299999999995,
+			4.23299999999995,
+			4.33300000000008
+		]
+	},
+	{
+		"convergen_speed": 5.58300000000008,
+		"diversity_values_mean": 5.65296186849231,
+		"final_objective_val": 127,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.58300000000008,
+			5.46600000000012,
+			5.48299999999995,
+			5.35000000000014,
+			5.35000000000014
+		]
+	},
+	{
+		"convergen_speed": 6.71600000000012,
+		"diversity_values_mean": 6.42797254455286,
+		"final_objective_val": 107,
+		"is_convergen": true,
+		"particles_finished_time": [
+			6.68200000000002,
+			6.71600000000012,
+			6.36599999999999,
+			6.59900000000016,
+			6.58200000000011
+		]
+	},
+	{
+		"convergen_speed": 6.06500000000005,
+		"diversity_values_mean": 5.74381482519282,
+		"final_objective_val": 120,
+		"is_convergen": true,
+		"particles_finished_time": [
+			6.06500000000005,
+			5.81600000000003,
+			5.83200000000011,
+			6.03200000000015,
+			5.94900000000007
+		]
+	},
+	{
+		"convergen_speed": 5.39999999999986,
+		"diversity_values_mean": 5.97111647163773,
+		"final_objective_val": 103,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.39999999999986,
+			5.18299999999999,
+			5.31600000000003,
+			5.29999999999995,
+			5.08299999999986
+		]
+	},
+	{
+		"convergen_speed": 5.79999999999995,
+		"diversity_values_mean": 7.85720338171533,
+		"final_objective_val": 23,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.34999999999991,
+			5.11599999999999,
+			5.79999999999995,
+			5.31600000000003,
+			5.11599999999999
+		]
+	},
+	{
+		"convergen_speed": 5.76600000000008,
+		"diversity_values_mean": 5.81745798771716,
+		"final_objective_val": 85,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.41700000000014,
+			5.65000000000009,
+			5.56700000000001,
+			5.76600000000008,
+			5.38300000000004
+		]
+	},
+	{
+		"convergen_speed": 8.23299999999995,
+		"diversity_values_mean": 6.43966185200215,
+		"final_objective_val": 30,
+		"is_convergen": true,
+		"particles_finished_time": [
+			7.58299999999986,
+			8,
+			8.08299999999986,
+			8.23299999999995,
+			7.98299999999995
+		]
+	},
+	{
+		"convergen_speed": 5.79899999999998,
+		"diversity_values_mean": 6.83914894859705,
+		"final_objective_val": 29,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.36599999999999,
+			5.24900000000002,
+			5.79899999999998,
+			5.06600000000003,
+			5.08200000000011
+		]
+	},
+	{
+		"convergen_speed": 6.21599999999989,
+		"diversity_values_mean": 6.630319295624,
+		"final_objective_val": 51,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.63200000000006,
+			6.21599999999989,
+			5.44900000000007,
+			5.83200000000011,
+			5.73199999999997
+		]
+	},
+	{
+		"convergen_speed": 5,
+		"diversity_values_mean": 6.90434504229515,
+		"final_objective_val": 76,
+		"is_convergen": true,
+		"particles_finished_time": [
+			4.83300000000008,
+			4.91599999999994,
+			5,
+			4.58300000000008,
+			4.75
+		]
+	},
+	{
+		"convergen_speed": 5.9820000000002,
+		"diversity_values_mean": 5.91898096830865,
+		"final_objective_val": 91,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.63200000000006,
+			5.9820000000002,
+			5.64900000000011,
+			5.86599999999999,
+			5.81600000000003
+		]
+	},
+	{
+		"convergen_speed": 5.59899999999993,
+		"diversity_values_mean": 5.91393390271249,
+		"final_objective_val": 123,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.49900000000002,
+			5.59899999999993,
+			5.31600000000003,
+			5.18299999999999,
+			5.39900000000011
+		]
+	},
+	{
+		"convergen_speed": 5.43299999999999,
+		"diversity_values_mean": 5.86145775765592,
+		"final_objective_val": 145,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.43299999999999,
+			5.06600000000003,
+			5.20000000000005,
+			5.31600000000003,
+			5.2829999999999
+		]
+	},
+	{
+		"convergen_speed": 5.46600000000012,
+		"diversity_values_mean": 5.80136300412736,
+		"final_objective_val": 103,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.14900000000011,
+			5.29900000000021,
+			5.34900000000016,
+			5.46600000000012,
+			5.44900000000007
+		]
+	},
+	{
+		"convergen_speed": 7.20000000000005,
+		"diversity_values_mean": 5.87886007200934,
+		"final_objective_val": 106,
+		"is_convergen": true,
+		"particles_finished_time": [
+			7.11599999999999,
+			7.01600000000008,
+			6.88300000000004,
+			7.10000000000014,
+			7.20000000000005
+		]
+	},
+	{
+		"convergen_speed": 5.8159999999998,
+		"diversity_values_mean": 6.08566220666045,
+		"final_objective_val": 82,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.75,
+			5.8159999999998,
+			5.51599999999985,
+			5.64999999999986,
+			5.41599999999994
+		]
+	},
+	{
+		"convergen_speed": 9.76600000000008,
+		"diversity_values_mean": 5.28447945050718,
+		"final_objective_val": 126,
+		"is_convergen": true,
+		"particles_finished_time": [
+			9.68299999999999,
+			9.76600000000008,
+			9.5329999999999,
+			9.54899999999998,
+			9.71599999999989
+		]
+	},
+	{
+		"convergen_speed": 7.08200000000011,
+		"diversity_values_mean": 5.50794320093151,
+		"final_objective_val": 109,
+		"is_convergen": true,
+		"particles_finished_time": [
+			7.08200000000011,
+			6.74900000000002,
+			6.99900000000002,
+			6.84899999999993,
+			6.84899999999993
+		]
+	},
+	{
+		"convergen_speed": 5.26600000000008,
+		"diversity_values_mean": 6.44683673425845,
+		"final_objective_val": 42,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.03300000000013,
+			5.26600000000008,
+			4.73299999999995,
+			5.13300000000004,
+			4.94900000000007
+		]
+	},
+	{
+		"convergen_speed": 5.41600000000017,
+		"diversity_values_mean": 5.64205843335069,
+		"final_objective_val": 128,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.33300000000008,
+			5.16600000000017,
+			5.41600000000017,
+			5.29900000000021,
+			5.19900000000007
+		]
+	},
+	{
+		"convergen_speed": 5.21600000000012,
+		"diversity_values_mean": 5.76253592443153,
+		"final_objective_val": 99,
+		"is_convergen": true,
+		"particles_finished_time": [
+			4.96600000000012,
+			4.88200000000006,
+			5.09900000000016,
+			5.21600000000012,
+			5.04899999999998
+		]
+	},
+	{
+		"convergen_speed": 10.2650000000001,
+		"diversity_values_mean": 5.41108169868885,
+		"final_objective_val": 131,
+		"is_convergen": true,
+		"particles_finished_time": [
+			10.165,
+			10.2650000000001,
+			9.99900000000002,
+			9.83200000000011,
+			10.0650000000001
+		]
+	},
+	{
+		"convergen_speed": 5.94900000000007,
+		"diversity_values_mean": 6.390759534864,
+		"final_objective_val": 44,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.38300000000004,
+			5.94900000000007,
+			5.45000000000005,
+			5.23300000000017,
+			5.53300000000013
+		]
+	},
+	{
+		"convergen_speed": 6.34999999999991,
+		"diversity_values_mean": 5.79164294248077,
+		"final_objective_val": 131,
+		"is_convergen": true,
+		"particles_finished_time": [
+			6.13299999999981,
+			6.34999999999991,
+			6.29899999999998,
+			6.14999999999986,
+			6.01599999999985
+		]
+	},
+	{
+		"convergen_speed": 6.01600000000008,
+		"diversity_values_mean": 5.71966038998535,
+		"final_objective_val": 130,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.91600000000017,
+			5.75,
+			6.01600000000008,
+			5.81600000000003,
+			5.73300000000017
+		]
+	},
+	{
+		"convergen_speed": 7.49900000000002,
+		"diversity_values_mean": 5.62853966685465,
+		"final_objective_val": 109,
+		"is_convergen": true,
+		"particles_finished_time": [
+			7.38299999999981,
+			7.49900000000002,
+			7.19899999999984,
+			7.43299999999999,
+			7.41599999999994
+		]
+	},
+	{
+		"convergen_speed": 6.26600000000008,
+		"diversity_values_mean": 5.89892754746855,
+		"final_objective_val": 115,
+		"is_convergen": true,
+		"particles_finished_time": [
+			6.06600000000003,
+			6.26600000000008,
+			6.21600000000012,
+			6.09899999999993,
+			5.98299999999995
+		]
+	},
+	{
+		"convergen_speed": 7.99900000000002,
+		"diversity_values_mean": 7.2094428735663,
+		"final_objective_val": 30,
+		"is_convergen": true,
+		"particles_finished_time": [
+			7.93200000000002,
+			7.99900000000002,
+			6.73299999999995,
+			7.81600000000003,
+			7.69900000000007
+		]
+	},
+	{
+		"convergen_speed": 6.84899999999993,
+		"diversity_values_mean": 5.68497694557363,
+		"final_objective_val": 175,
+		"is_convergen": true,
+		"particles_finished_time": [
+			6.51599999999985,
+			6.76599999999985,
+			6.64899999999989,
+			6.41599999999994,
+			6.84899999999993
+		]
+	},
+	{
+		"convergen_speed": 5.44899999999984,
+		"diversity_values_mean": 6.162731978156,
+		"final_objective_val": 99,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.11599999999999,
+			5.21599999999989,
+			5.44899999999984,
+			5.08299999999986,
+			5.34899999999993
+		]
+	},
+	{
+		"convergen_speed": 6.83299999999986,
+		"diversity_values_mean": 7.03679310851309,
+		"final_objective_val": 31,
+		"is_convergen": true,
+		"particles_finished_time": [
+			6.38300000000004,
+			6.23299999999995,
+			6.83299999999986,
+			6.13300000000004,
+			6.51599999999985
+		]
+	},
+	{
+		"convergen_speed": 6.16599999999994,
+		"diversity_values_mean": 5.52016993989437,
+		"final_objective_val": 112,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.88300000000004,
+			6.06600000000003,
+			6.13300000000004,
+			6,
+			6.16599999999994
+		]
+	},
+	{
+		"convergen_speed": 6.11599999999999,
+		"diversity_values_mean": 6.03350045968698,
+		"final_objective_val": 104,
+		"is_convergen": true,
+		"particles_finished_time": [
+			6.01599999999985,
+			6.11599999999999,
+			5.79999999999995,
+			5.83299999999986,
+			5.96599999999989
+		]
+	},
+	{
+		"convergen_speed": 6.74900000000002,
+		"diversity_values_mean": 6.76147651524793,
+		"final_objective_val": 100,
+		"is_convergen": true,
+		"particles_finished_time": [
+			6.61599999999999,
+			6.74900000000002,
+			6.23299999999995,
+			6.49900000000002,
+			6.51600000000008
+		]
+	},
+	{
+		"convergen_speed": 6.11599999999999,
+		"diversity_values_mean": 5.87525833056348,
+		"final_objective_val": 93,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.74900000000002,
+			6.11599999999999,
+			5.93299999999999,
+			5.94899999999984,
+			5.91599999999994
+		]
+	},
+	{
+		"convergen_speed": 9.40000000000009,
+		"diversity_values_mean": 6.19018868121948,
+		"final_objective_val": 30,
+		"is_convergen": true,
+		"particles_finished_time": [
+			8.76700000000005,
+			8.9670000000001,
+			8.86699999999996,
+			9.40000000000009,
+			8.93299999999999
+		]
+	},
+	{
+		"convergen_speed": 4.76700000000005,
+		"diversity_values_mean": 6.16193334534753,
+		"final_objective_val": 120,
+		"is_convergen": true,
+		"particles_finished_time": [
+			4.53300000000013,
+			4.66700000000014,
+			4.68299999999999,
+			4.76700000000005,
+			4.48400000000015
+		]
+	},
+	{
+		"convergen_speed": 6.44900000000007,
+		"diversity_values_mean": 7.37867244519058,
+		"final_objective_val": 32,
+		"is_convergen": true,
+		"particles_finished_time": [
+			6.31500000000005,
+			6.36500000000001,
+			6.44900000000007,
+			5.83200000000011,
+			6.06500000000005
+		]
+	},
+	{
+		"convergen_speed": 5.73199999999997,
+		"diversity_values_mean": 5.77329165148802,
+		"final_objective_val": 150,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.73199999999997,
+			5.46599999999989,
+			5.49900000000002,
+			5.31600000000003,
+			5.54899999999998
+		]
+	},
+	{
+		"convergen_speed": 5.23300000000017,
+		"diversity_values_mean": 5.93742234432518,
+		"final_objective_val": 114,
+		"is_convergen": true,
+		"particles_finished_time": [
+			5.09900000000016,
+			5.23300000000017,
+			5.01600000000008,
+			5.04899999999998,
+			4.89900000000011
+		]
+	},
+	{
+		"convergen_speed": 5.26600000000008,
+		"diversity_values_mean": 5.92996761440579,
+		"final_objective_val": 113,
+		"is_convergen": true,
+		"particles_finished_time": [
+			4.93299999999999,
+			5.09999999999991,
+			5.23299999999995,
+			5.26600000000008,
+			5.20000000000005
+		]
+	},
+	{
+		"convergen_speed": 4.58300000000008,
+		"diversity_values_mean": 6.21369618411732,
+		"final_objective_val": 86,
+		"is_convergen": true,
+		"particles_finished_time": [
+			4.48299999999995,
+			4.31600000000003,
+			4.58300000000008,
+			4.35000000000014,
+			4.20000000000005
+		]
+	}
+]

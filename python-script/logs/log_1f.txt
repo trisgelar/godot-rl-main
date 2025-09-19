@@ -1,0 +1,3022 @@
+2025-06-11 19:38:44,015 - INFO - episode 0 started
+2025-06-11 19:38:48,848 - INFO - episode 0 reward : 43455.6732026948
+2025-06-11 19:38:48,848 - INFO - Episode 0: Total Reward: 43455.67
+2025-06-11 19:38:48,848 - INFO - episode 1 started
+2025-06-11 19:38:54,765 - INFO - episode 1 reward : 28522.9173381786
+2025-06-11 19:38:54,765 - INFO - Episode 1: Total Reward: 28522.92
+2025-06-11 19:38:54,765 - INFO - episode 2 started
+2025-06-11 19:39:02,199 - INFO - episode 2 reward : 5714.851839232699
+2025-06-11 19:39:02,199 - INFO - Episode 2: Total Reward: 5714.85
+2025-06-11 19:39:02,199 - INFO - episode 3 started
+2025-06-11 19:39:08,381 - INFO - episode 3 reward : 33904.5455359787
+2025-06-11 19:39:08,381 - INFO - Episode 3: Total Reward: 33904.55
+2025-06-11 19:39:08,381 - INFO - episode 4 started
+2025-06-11 19:39:14,798 - INFO - episode 4 reward : 21574.9390369895
+2025-06-11 19:39:14,798 - INFO - Episode 4: Total Reward: 21574.94
+2025-06-11 19:39:14,798 - INFO - episode 5 started
+2025-06-11 19:39:20,764 - INFO - episode 5 reward : 19525.7261137138
+2025-06-11 19:39:20,765 - INFO - Episode 5: Total Reward: 19525.73
+2025-06-11 19:39:20,765 - INFO - episode 6 started
+2025-06-11 19:39:27,246 - INFO - episode 6 reward : 32598.26921074
+2025-06-11 19:39:27,247 - INFO - Episode 6: Total Reward: 32598.27
+2025-06-11 19:39:27,247 - INFO - episode 7 started
+2025-06-11 19:39:33,347 - INFO - episode 7 reward : 26920.755572167
+2025-06-11 19:39:33,347 - INFO - Episode 7: Total Reward: 26920.76
+2025-06-11 19:39:33,347 - INFO - episode 8 started
+2025-06-11 19:39:41,897 - INFO - episode 8 reward : -5412.211081662401
+2025-06-11 19:39:41,897 - INFO - Episode 8: Total Reward: -5412.21
+2025-06-11 19:39:41,897 - INFO - episode 9 started
+2025-06-11 19:39:47,629 - INFO - episode 9 reward : 36475.686822857504
+2025-06-11 19:39:47,629 - INFO - Episode 9: Total Reward: 36475.69
+2025-06-11 19:39:47,629 - INFO - episode 10 started
+2025-06-11 19:39:53,380 - INFO - episode 10 reward : 28739.1483785372
+2025-06-11 19:39:53,380 - INFO - Episode 10: Total Reward: 28739.15
+2025-06-11 19:39:53,380 - INFO - episode 11 started
+2025-06-11 19:40:00,247 - INFO - episode 11 reward : 8706.3445606968
+2025-06-11 19:40:00,247 - INFO - Episode 11: Total Reward: 8706.34
+2025-06-11 19:40:00,247 - INFO - episode 12 started
+2025-06-11 19:40:07,229 - INFO - episode 12 reward : 29020.109442350098
+2025-06-11 19:40:07,229 - INFO - Episode 12: Total Reward: 29020.11
+2025-06-11 19:40:07,229 - INFO - episode 13 started
+2025-06-11 19:40:22,279 - INFO - episode 13 reward : -30494.0
+2025-06-11 19:40:22,279 - INFO - Episode 13: Total Reward: -30494.00
+2025-06-11 19:40:22,279 - INFO - episode 14 started
+2025-06-11 19:40:28,030 - INFO - episode 14 reward : 22201.2804691654
+2025-06-11 19:40:28,030 - INFO - Episode 14: Total Reward: 22201.28
+2025-06-11 19:40:28,030 - INFO - episode 15 started
+2025-06-11 19:40:33,944 - INFO - episode 15 reward : 35915.934899710905
+2025-06-11 19:40:33,944 - INFO - Episode 15: Total Reward: 35915.93
+2025-06-11 19:40:33,944 - INFO - episode 16 started
+2025-06-11 19:40:39,661 - INFO - episode 16 reward : 28489.647728707103
+2025-06-11 19:40:39,661 - INFO - Episode 16: Total Reward: 28489.65
+2025-06-11 19:40:39,661 - INFO - episode 17 started
+2025-06-11 19:40:54,710 - INFO - episode 17 reward : -70321.0
+2025-06-11 19:40:54,711 - INFO - Episode 17: Total Reward: -70321.00
+2025-06-11 19:40:54,711 - INFO - episode 18 started
+2025-06-11 19:41:03,543 - INFO - episode 18 reward : 19981.7979889719
+2025-06-11 19:41:03,543 - INFO - Episode 18: Total Reward: 19981.80
+2025-06-11 19:41:03,543 - INFO - episode 19 started
+2025-06-11 19:41:10,293 - INFO - episode 19 reward : 24893.860260449503
+2025-06-11 19:41:10,293 - INFO - Episode 19: Total Reward: 24893.86
+2025-06-11 19:41:10,293 - INFO - episode 20 started
+2025-06-11 19:41:16,294 - INFO - episode 20 reward : 18247.671742158902
+2025-06-11 19:41:16,294 - INFO - Episode 20: Total Reward: 18247.67
+2025-06-11 19:41:16,294 - INFO - episode 21 started
+2025-06-11 19:41:21,725 - INFO - episode 21 reward : 38779.764482840605
+2025-06-11 19:41:21,726 - INFO - Episode 21: Total Reward: 38779.76
+2025-06-11 19:41:21,726 - INFO - episode 22 started
+2025-06-11 19:41:27,859 - INFO - episode 22 reward : 27696.2229523879
+2025-06-11 19:41:27,859 - INFO - Episode 22: Total Reward: 27696.22
+2025-06-11 19:41:27,859 - INFO - episode 23 started
+2025-06-11 19:41:34,010 - INFO - episode 23 reward : 17177.2803386347
+2025-06-11 19:41:34,010 - INFO - Episode 23: Total Reward: 17177.28
+2025-06-11 19:41:34,010 - INFO - episode 24 started
+2025-06-11 19:41:40,358 - INFO - episode 24 reward : 33017.7720251208
+2025-06-11 19:41:40,359 - INFO - Episode 24: Total Reward: 33017.77
+2025-06-11 19:41:40,359 - INFO - episode 25 started
+2025-06-11 19:41:48,759 - INFO - episode 25 reward : 13459.1779801103
+2025-06-11 19:41:48,759 - INFO - Episode 25: Total Reward: 13459.18
+2025-06-11 19:41:48,759 - INFO - episode 26 started
+2025-06-11 19:42:03,808 - INFO - episode 26 reward : -53555.0
+2025-06-11 19:42:03,809 - INFO - Episode 26: Total Reward: -53555.00
+2025-06-11 19:42:03,809 - INFO - episode 27 started
+2025-06-11 19:42:08,641 - INFO - episode 27 reward : 42884.297981466196
+2025-06-11 19:42:08,641 - INFO - Episode 27: Total Reward: 42884.30
+2025-06-11 19:42:08,641 - INFO - episode 28 started
+2025-06-11 19:42:15,275 - INFO - episode 28 reward : 24952.954027644402
+2025-06-11 19:42:15,275 - INFO - Episode 28: Total Reward: 24952.95
+2025-06-11 19:42:15,275 - INFO - episode 29 started
+2025-06-11 19:42:21,225 - INFO - episode 29 reward : 18142.026025552903
+2025-06-11 19:42:21,225 - INFO - Episode 29: Total Reward: 18142.03
+2025-06-11 19:42:21,225 - INFO - episode 30 started
+2025-06-11 19:42:26,940 - INFO - episode 30 reward : 36171.944894644505
+2025-06-11 19:42:26,940 - INFO - Episode 30: Total Reward: 36171.94
+2025-06-11 19:42:26,940 - INFO - episode 31 started
+2025-06-11 19:42:33,323 - INFO - episode 31 reward : 23737.9013306872
+2025-06-11 19:42:33,323 - INFO - Episode 31: Total Reward: 23737.90
+2025-06-11 19:42:33,323 - INFO - episode 32 started
+2025-06-11 19:42:40,224 - INFO - episode 32 reward : 11088.3092722052
+2025-06-11 19:42:40,224 - INFO - Episode 32: Total Reward: 11088.31
+2025-06-11 19:42:40,224 - INFO - episode 33 started
+2025-06-11 19:42:45,423 - INFO - episode 33 reward : 39420.5512777284
+2025-06-11 19:42:45,423 - INFO - Episode 33: Total Reward: 39420.55
+2025-06-11 19:42:45,423 - INFO - episode 34 started
+2025-06-11 19:42:51,523 - INFO - episode 34 reward : 27114.6424248484
+2025-06-11 19:42:51,523 - INFO - Episode 34: Total Reward: 27114.64
+2025-06-11 19:42:51,523 - INFO - episode 35 started
+2025-06-11 19:42:58,239 - INFO - episode 35 reward : 12887.101736923802
+2025-06-11 19:42:58,239 - INFO - Episode 35: Total Reward: 12887.10
+2025-06-11 19:42:58,239 - INFO - episode 36 started
+2025-06-11 19:43:04,539 - INFO - episode 36 reward : 33359.389055327105
+2025-06-11 19:43:04,539 - INFO - Episode 36: Total Reward: 33359.39
+2025-06-11 19:43:04,539 - INFO - episode 37 started
+2025-06-11 19:43:19,587 - INFO - episode 37 reward : -31326.0
+2025-06-11 19:43:19,587 - INFO - Episode 37: Total Reward: -31326.00
+2025-06-11 19:43:19,588 - INFO - episode 38 started
+2025-06-11 19:43:26,255 - INFO - episode 38 reward : 13726.8952809162
+2025-06-11 19:43:26,255 - INFO - Episode 38: Total Reward: 13726.90
+2025-06-11 19:43:26,255 - INFO - episode 39 started
+2025-06-11 19:43:36,254 - INFO - episode 39 reward : 15008.3279100904
+2025-06-11 19:43:36,254 - INFO - Episode 39: Total Reward: 15008.33
+2025-06-11 19:43:36,254 - INFO - episode 40 started
+2025-06-11 19:43:42,221 - INFO - episode 40 reward : 27560.1069200605
+2025-06-11 19:43:42,221 - INFO - Episode 40: Total Reward: 27560.11
+2025-06-11 19:43:42,221 - INFO - episode 41 started
+2025-06-11 19:43:48,937 - INFO - episode 41 reward : 14300.377622079799
+2025-06-11 19:43:48,937 - INFO - Episode 41: Total Reward: 14300.38
+2025-06-11 19:43:48,937 - INFO - episode 42 started
+2025-06-11 19:43:54,620 - INFO - episode 42 reward : 36831.0810141096
+2025-06-11 19:43:54,620 - INFO - Episode 42: Total Reward: 36831.08
+2025-06-11 19:43:54,620 - INFO - episode 43 started
+2025-06-11 19:44:01,121 - INFO - episode 43 reward : 25416.9964267006
+2025-06-11 19:44:01,121 - INFO - Episode 43: Total Reward: 25417.00
+2025-06-11 19:44:01,121 - INFO - episode 44 started
+2025-06-11 19:44:08,738 - INFO - episode 44 reward : 4062.446278331099
+2025-06-11 19:44:08,738 - INFO - Episode 44: Total Reward: 4062.45
+2025-06-11 19:44:08,738 - INFO - episode 45 started
+2025-06-11 19:44:13,752 - INFO - episode 45 reward : 41882.1631204577
+2025-06-11 19:44:13,752 - INFO - Episode 45: Total Reward: 41882.16
+2025-06-11 19:44:13,752 - INFO - episode 46 started
+2025-06-11 19:44:19,453 - INFO - episode 46 reward : 30192.4065747112
+2025-06-11 19:44:19,453 - INFO - Episode 46: Total Reward: 30192.41
+2025-06-11 19:44:19,453 - INFO - episode 47 started
+2025-06-11 19:44:25,003 - INFO - episode 47 reward : 22259.021152765297
+2025-06-11 19:44:25,004 - INFO - Episode 47: Total Reward: 22259.02
+2025-06-11 19:44:25,004 - INFO - episode 48 started
+2025-06-11 19:44:29,802 - INFO - episode 48 reward : 42827.527596507396
+2025-06-11 19:44:29,803 - INFO - Episode 48: Total Reward: 42827.53
+2025-06-11 19:44:29,803 - INFO - episode 49 started
+2025-06-11 19:44:35,669 - INFO - episode 49 reward : 29794.0611151937
+2025-06-11 19:44:35,669 - INFO - Episode 49: Total Reward: 29794.06
+2025-06-11 19:44:35,669 - INFO - episode 50 started
+2025-06-11 19:44:44,137 - INFO - episode 50 reward : 319.8544593441984
+2025-06-11 19:44:44,137 - INFO - Episode 50: Total Reward: 319.85
+2025-06-11 19:44:44,137 - INFO - episode 51 started
+2025-06-11 19:44:50,073 - INFO - episode 51 reward : 19297.7696835987
+2025-06-11 19:44:50,073 - INFO - Episode 51: Total Reward: 19297.77
+2025-06-11 19:44:50,073 - INFO - episode 52 started
+2025-06-11 19:44:56,521 - INFO - episode 52 reward : 31817.348875098898
+2025-06-11 19:44:56,522 - INFO - Episode 52: Total Reward: 31817.35
+2025-06-11 19:44:56,522 - INFO - episode 53 started
+2025-06-11 19:45:02,154 - INFO - episode 53 reward : 28170.8705373482
+2025-06-11 19:45:02,154 - INFO - Episode 53: Total Reward: 28170.87
+2025-06-11 19:45:02,154 - INFO - episode 54 started
+2025-06-11 19:45:07,672 - INFO - episode 54 reward : 20725.0956859086
+2025-06-11 19:45:07,672 - INFO - Episode 54: Total Reward: 20725.10
+2025-06-11 19:45:07,672 - INFO - episode 55 started
+2025-06-11 19:45:13,620 - INFO - episode 55 reward : 35612.1547479704
+2025-06-11 19:45:13,620 - INFO - Episode 55: Total Reward: 35612.15
+2025-06-11 19:45:13,620 - INFO - episode 56 started
+2025-06-11 19:45:19,788 - INFO - episode 56 reward : 24687.801690632703
+2025-06-11 19:45:19,789 - INFO - Episode 56: Total Reward: 24687.80
+2025-06-11 19:45:19,789 - INFO - episode 57 started
+2025-06-11 19:45:26,488 - INFO - episode 57 reward : 11932.5650038493
+2025-06-11 19:45:26,488 - INFO - Episode 57: Total Reward: 11932.57
+2025-06-11 19:45:26,488 - INFO - episode 58 started
+2025-06-11 19:45:33,037 - INFO - episode 58 reward : 31853.3783723599
+2025-06-11 19:45:33,037 - INFO - Episode 58: Total Reward: 31853.38
+2025-06-11 19:45:33,037 - INFO - episode 59 started
+2025-06-11 19:45:40,438 - INFO - episode 59 reward : 17098.1033515252
+2025-06-11 19:45:40,438 - INFO - Episode 59: Total Reward: 17098.10
+2025-06-11 19:45:40,438 - INFO - episode 60 started
+2025-06-11 19:45:48,320 - INFO - episode 60 reward : 1835.4727894300013
+2025-06-11 19:45:48,320 - INFO - Episode 60: Total Reward: 1835.47
+2025-06-11 19:45:48,320 - INFO - episode 61 started
+2025-06-11 19:45:54,219 - INFO - episode 61 reward : 35377.7564416713
+2025-06-11 19:45:54,220 - INFO - Episode 61: Total Reward: 35377.76
+2025-06-11 19:45:54,220 - INFO - episode 62 started
+2025-06-11 19:46:02,052 - INFO - episode 62 reward : 14210.4415095711
+2025-06-11 19:46:02,053 - INFO - Episode 62: Total Reward: 14210.44
+2025-06-11 19:46:02,053 - INFO - episode 63 started
+2025-06-11 19:46:08,953 - INFO - episode 63 reward : 8159.309272205401
+2025-06-11 19:46:08,954 - INFO - Episode 63: Total Reward: 8159.31
+2025-06-11 19:46:08,954 - INFO - episode 64 started
+2025-06-11 19:46:15,101 - INFO - episode 64 reward : 32925.3255721088
+2025-06-11 19:46:15,101 - INFO - Episode 64: Total Reward: 32925.33
+2025-06-11 19:46:15,101 - INFO - episode 65 started
+2025-06-11 19:46:21,586 - INFO - episode 65 reward : 22691.6710502032
+2025-06-11 19:46:21,586 - INFO - Episode 65: Total Reward: 22691.67
+2025-06-11 19:46:21,586 - INFO - episode 66 started
+2025-06-11 19:46:30,353 - INFO - episode 66 reward : -10386.908369032702
+2025-06-11 19:46:30,353 - INFO - Episode 66: Total Reward: -10386.91
+2025-06-11 19:46:30,353 - INFO - episode 67 started
+2025-06-11 19:46:36,084 - INFO - episode 67 reward : 36112.0265131209
+2025-06-11 19:46:36,084 - INFO - Episode 67: Total Reward: 36112.03
+2025-06-11 19:46:36,084 - INFO - episode 68 started
+2025-06-11 19:46:43,334 - INFO - episode 68 reward : 16501.285191322997
+2025-06-11 19:46:43,334 - INFO - Episode 68: Total Reward: 16501.29
+2025-06-11 19:46:43,334 - INFO - episode 69 started
+2025-06-11 19:46:48,751 - INFO - episode 69 reward : 22387.5444898178
+2025-06-11 19:46:48,751 - INFO - Episode 69: Total Reward: 22387.54
+2025-06-11 19:46:48,751 - INFO - episode 70 started
+2025-06-11 19:46:54,767 - INFO - episode 70 reward : 34245.469932651
+2025-06-11 19:46:54,767 - INFO - Episode 70: Total Reward: 34245.47
+2025-06-11 19:46:54,767 - INFO - episode 71 started
+2025-06-11 19:47:01,767 - INFO - episode 71 reward : 19715.6108404456
+2025-06-11 19:47:01,767 - INFO - Episode 71: Total Reward: 19715.61
+2025-06-11 19:47:01,767 - INFO - episode 72 started
+2025-06-11 19:47:08,651 - INFO - episode 72 reward : 9656.3185099836
+2025-06-11 19:47:08,651 - INFO - Episode 72: Total Reward: 9656.32
+2025-06-11 19:47:08,651 - INFO - episode 73 started
+2025-06-11 19:47:15,399 - INFO - episode 73 reward : 31400.5283534661
+2025-06-11 19:47:15,400 - INFO - Episode 73: Total Reward: 31400.53
+2025-06-11 19:47:15,400 - INFO - episode 74 started
+2025-06-11 19:47:21,549 - INFO - episode 74 reward : 25374.9387664604
+2025-06-11 19:47:21,550 - INFO - Episode 74: Total Reward: 25374.94
+2025-06-11 19:47:21,550 - INFO - episode 75 started
+2025-06-11 19:47:28,666 - INFO - episode 75 reward : 4120.606637281
+2025-06-11 19:47:28,667 - INFO - Episode 75: Total Reward: 4120.61
+2025-06-11 19:47:28,667 - INFO - episode 76 started
+2025-06-11 19:47:34,683 - INFO - episode 76 reward : 34599.469932651205
+2025-06-11 19:47:34,683 - INFO - Episode 76: Total Reward: 34599.47
+2025-06-11 19:47:34,683 - INFO - episode 77 started
+2025-06-11 19:47:41,932 - INFO - episode 77 reward : 17856.2851913229
+2025-06-11 19:47:41,932 - INFO - Episode 77: Total Reward: 17856.29
+2025-06-11 19:47:41,932 - INFO - episode 78 started
+2025-06-11 19:47:48,866 - INFO - episode 78 reward : 6229.6741594837
+2025-06-11 19:47:48,866 - INFO - Episode 78: Total Reward: 6229.67
+2025-06-11 19:47:48,866 - INFO - episode 79 started
+2025-06-11 19:47:55,782 - INFO - episode 79 reward : 30190.6078071859
+2025-06-11 19:47:55,782 - INFO - Episode 79: Total Reward: 30190.61
+2025-06-11 19:47:55,782 - INFO - episode 80 started
+2025-06-11 19:48:01,882 - INFO - episode 80 reward : 25598.0885461927
+2025-06-11 19:48:01,882 - INFO - Episode 80: Total Reward: 25598.09
+2025-06-11 19:48:01,882 - INFO - episode 81 started
+2025-06-11 19:48:09,114 - INFO - episode 81 reward : 4814.916417132399
+2025-06-11 19:48:09,114 - INFO - Episode 81: Total Reward: 4814.92
+2025-06-11 19:48:09,114 - INFO - episode 82 started
+2025-06-11 19:48:15,096 - INFO - episode 82 reward : 34911.9376011838
+2025-06-11 19:48:15,096 - INFO - Episode 82: Total Reward: 34911.94
+2025-06-11 19:48:15,096 - INFO - episode 83 started
+2025-06-11 19:48:22,014 - INFO - episode 83 reward : 18863.1511097527
+2025-06-11 19:48:22,014 - INFO - Episode 83: Total Reward: 18863.15
+2025-06-11 19:48:22,014 - INFO - episode 84 started
+2025-06-11 19:48:28,481 - INFO - episode 84 reward : 13331.6215864545
+2025-06-11 19:48:28,481 - INFO - Episode 84: Total Reward: 13331.62
+2025-06-11 19:48:28,481 - INFO - episode 85 started
+2025-06-11 19:48:35,863 - INFO - episode 85 reward : 26085.0061898584
+2025-06-11 19:48:35,864 - INFO - Episode 85: Total Reward: 26085.01
+2025-06-11 19:48:35,864 - INFO - episode 86 started
+2025-06-11 19:48:41,746 - INFO - episode 86 reward : 28058.1195282576
+2025-06-11 19:48:41,746 - INFO - Episode 86: Total Reward: 28058.12
+2025-06-11 19:48:41,746 - INFO - episode 87 started
+2025-06-11 19:48:49,647 - INFO - episode 87 reward : -273.2961813499005
+2025-06-11 19:48:49,647 - INFO - Episode 87: Total Reward: -273.30
+2025-06-11 19:48:49,647 - INFO - episode 88 started
+2025-06-11 19:48:54,846 - INFO - episode 88 reward : 40247.03964869431
+2025-06-11 19:48:54,846 - INFO - Episode 88: Total Reward: 40247.04
+2025-06-11 19:48:54,846 - INFO - episode 89 started
+2025-06-11 19:49:01,079 - INFO - episode 89 reward : 24240.7667413101
+2025-06-11 19:49:01,079 - INFO - Episode 89: Total Reward: 24240.77
+2025-06-11 19:49:01,079 - INFO - episode 90 started
+2025-06-11 19:49:07,229 - INFO - episode 90 reward : 15812.638562992
+2025-06-11 19:49:07,229 - INFO - Episode 90: Total Reward: 15812.64
+2025-06-11 19:49:07,229 - INFO - episode 91 started
+2025-06-11 19:49:13,295 - INFO - episode 91 reward : 34008.8245030167
+2025-06-11 19:49:13,295 - INFO - Episode 91: Total Reward: 34008.82
+2025-06-11 19:49:13,295 - INFO - episode 92 started
+2025-06-11 19:49:18,561 - INFO - episode 92 reward : 32653.9555186743
+2025-06-11 19:49:18,561 - INFO - Episode 92: Total Reward: 32653.96
+2025-06-11 19:49:18,561 - INFO - episode 93 started
+2025-06-11 19:49:24,513 - INFO - episode 93 reward : 18858.2844432077
+2025-06-11 19:49:24,513 - INFO - Episode 93: Total Reward: 18858.28
+2025-06-11 19:49:24,513 - INFO - episode 94 started
+2025-06-11 19:49:31,244 - INFO - episode 94 reward : 31630.7129517756
+2025-06-11 19:49:31,244 - INFO - Episode 94: Total Reward: 31630.71
+2025-06-11 19:49:31,245 - INFO - episode 95 started
+2025-06-11 19:49:38,027 - INFO - episode 95 reward : 22633.2364883171
+2025-06-11 19:49:38,027 - INFO - Episode 95: Total Reward: 22633.24
+2025-06-11 19:49:38,027 - INFO - episode 96 started
+2025-06-11 19:49:44,095 - INFO - episode 96 reward : 16833.0555886382
+2025-06-11 19:49:44,095 - INFO - Episode 96: Total Reward: 16833.06
+2025-06-11 19:49:44,095 - INFO - episode 97 started
+2025-06-11 19:49:50,227 - INFO - episode 97 reward : 34292.1539514092
+2025-06-11 19:49:50,227 - INFO - Episode 97: Total Reward: 34292.15
+2025-06-11 19:49:50,227 - INFO - episode 98 started
+2025-06-11 19:49:58,993 - INFO - episode 98 reward : 7789.7763551433
+2025-06-11 19:49:58,993 - INFO - Episode 98: Total Reward: 7789.78
+2025-06-11 19:49:58,993 - INFO - episode 99 started
+2025-06-11 19:50:05,011 - INFO - episode 99 reward : 17874.4699326512
+2025-06-11 19:50:05,011 - INFO - Saving model as '64_100'...
+2025-06-11 19:50:05,025 - INFO - Model saved to 'model/model_1f/64_100'
+2025-06-11 19:50:05,025 - INFO - Episode 99: Total Reward: 17874.47
+2025-06-11 19:50:05,025 - INFO - episode 100 started
+2025-06-11 19:50:11,460 - INFO - episode 100 reward : 32014.7193761627
+2025-06-11 19:50:11,460 - INFO - Episode 100: Total Reward: 32014.72
+2025-06-11 19:50:11,460 - INFO - episode 101 started
+2025-06-11 19:50:18,493 - INFO - episode 101 reward : 20421.9867286656
+2025-06-11 19:50:18,493 - INFO - Episode 101: Total Reward: 20421.99
+2025-06-11 19:50:18,493 - INFO - episode 102 started
+2025-06-11 19:50:24,227 - INFO - episode 102 reward : 28233.6868228578
+2025-06-11 19:50:24,227 - INFO - Episode 102: Total Reward: 28233.69
+2025-06-11 19:50:24,227 - INFO - episode 103 started
+2025-06-11 19:50:29,296 - INFO - episode 103 reward : 28062.9204249966
+2025-06-11 19:50:29,296 - INFO - Episode 103: Total Reward: 28062.92
+2025-06-11 19:50:29,296 - INFO - episode 104 started
+2025-06-11 19:50:35,195 - INFO - episode 104 reward : 35034.0305523367
+2025-06-11 19:50:35,195 - INFO - Episode 104: Total Reward: 35034.03
+2025-06-11 19:50:35,195 - INFO - episode 105 started
+2025-06-11 19:50:40,528 - INFO - episode 105 reward : 32645.146942788997
+2025-06-11 19:50:40,528 - INFO - Episode 105: Total Reward: 32645.15
+2025-06-11 19:50:40,528 - INFO - episode 106 started
+2025-06-11 19:50:46,179 - INFO - episode 106 reward : 23139.1759587357
+2025-06-11 19:50:46,179 - INFO - Episode 106: Total Reward: 23139.18
+2025-06-11 19:50:46,179 - INFO - episode 107 started
+2025-06-11 19:50:51,511 - INFO - episode 107 reward : 39237.1469427886
+2025-06-11 19:50:51,511 - INFO - Episode 107: Total Reward: 39237.15
+2025-06-11 19:50:51,511 - INFO - episode 108 started
+2025-06-11 19:50:58,161 - INFO - episode 108 reward : 23441.947534063
+2025-06-11 19:50:58,161 - INFO - Episode 108: Total Reward: 23441.95
+2025-06-11 19:50:58,161 - INFO - episode 109 started
+2025-06-11 19:51:04,828 - INFO - episode 109 reward : 11641.8952809164
+2025-06-11 19:51:04,828 - INFO - Episode 109: Total Reward: 11641.90
+2025-06-11 19:51:04,828 - INFO - episode 110 started
+2025-06-11 19:51:11,077 - INFO - episode 110 reward : 32847.5866099658
+2025-06-11 19:51:11,077 - INFO - Episode 110: Total Reward: 32847.59
+2025-06-11 19:51:11,077 - INFO - episode 111 started
+2025-06-11 19:51:16,127 - INFO - episode 111 reward : 37105.325920782096
+2025-06-11 19:51:16,127 - INFO - Episode 111: Total Reward: 37105.33
+2025-06-11 19:51:16,127 - INFO - episode 112 started
+2025-06-11 19:51:21,578 - INFO - episode 112 reward : 24175.251570383003
+2025-06-11 19:51:21,578 - INFO - Episode 112: Total Reward: 24175.25
+2025-06-11 19:51:21,578 - INFO - episode 113 started
+2025-06-11 19:51:27,660 - INFO - episode 113 reward : 36021.4716029153
+2025-06-11 19:51:27,660 - INFO - Episode 113: Total Reward: 36021.47
+2025-06-11 19:51:27,660 - INFO - episode 114 started
+2025-06-11 19:51:32,459 - INFO - episode 114 reward : 38287.9254061878
+2025-06-11 19:51:32,460 - INFO - Episode 114: Total Reward: 38287.93
+2025-06-11 19:51:32,467 - INFO - episode 115 started
+2025-06-11 19:51:39,844 - INFO - episode 115 reward : 5857.006189858399
+2025-06-11 19:51:39,844 - INFO - Episode 115: Total Reward: 5857.01
+2025-06-11 19:51:39,844 - INFO - episode 116 started
+2025-06-11 19:51:45,175 - INFO - episode 116 reward : 38905.703572477796
+2025-06-11 19:51:45,175 - INFO - Episode 116: Total Reward: 38905.70
+2025-06-11 19:51:45,175 - INFO - episode 117 started
+2025-06-11 19:51:50,712 - INFO - episode 117 reward : 29836.123513314098
+2025-06-11 19:51:50,712 - INFO - Episode 117: Total Reward: 29836.12
+2025-06-11 19:51:50,712 - INFO - episode 118 started
+2025-06-11 19:51:56,577 - INFO - episode 118 reward : 20773.8287109073
+2025-06-11 19:51:56,577 - INFO - Episode 118: Total Reward: 20773.83
+2025-06-11 19:51:56,577 - INFO - episode 119 started
+2025-06-11 19:52:01,525 - INFO - episode 119 reward : 41748.172032043905
+2025-06-11 19:52:01,525 - INFO - Episode 119: Total Reward: 41748.17
+2025-06-11 19:52:01,525 - INFO - episode 120 started
+2025-06-11 19:52:07,859 - INFO - episode 120 reward : 25579.828693102303
+2025-06-11 19:52:07,859 - INFO - Episode 120: Total Reward: 25579.83
+2025-06-11 19:52:07,859 - INFO - episode 121 started
+2025-06-11 19:52:13,376 - INFO - episode 121 reward : 22250.0956859088
+2025-06-11 19:52:13,376 - INFO - Episode 121: Total Reward: 22250.10
+2025-06-11 19:52:13,376 - INFO - episode 122 started
+2025-06-11 19:52:18,742 - INFO - episode 122 reward : 39565.668870221896
+2025-06-11 19:52:18,742 - INFO - Episode 122: Total Reward: 39565.67
+2025-06-11 19:52:18,742 - INFO - episode 123 started
+2025-06-11 19:52:23,841 - INFO - episode 123 reward : 34972.1737526624
+2025-06-11 19:52:23,841 - INFO - Episode 123: Total Reward: 34972.17
+2025-06-11 19:52:23,841 - INFO - episode 124 started
+2025-06-11 19:52:30,042 - INFO - episode 124 reward : 16761.4227992095
+2025-06-11 19:52:30,042 - INFO - Episode 124: Total Reward: 16761.42
+2025-06-11 19:52:30,042 - INFO - episode 125 started
+2025-06-11 19:52:37,390 - INFO - episode 125 reward : 27103.689644135
+2025-06-11 19:52:37,390 - INFO - Episode 125: Total Reward: 27103.69
+2025-06-11 19:52:37,390 - INFO - episode 126 started
+2025-06-11 19:52:42,441 - INFO - episode 126 reward : 34971.3641142052
+2025-06-11 19:52:42,441 - INFO - Episode 126: Total Reward: 34971.36
+2025-06-11 19:52:42,441 - INFO - episode 127 started
+2025-06-11 19:52:48,841 - INFO - episode 127 reward : 17007.1821216494
+2025-06-11 19:52:48,841 - INFO - Episode 127: Total Reward: 17007.18
+2025-06-11 19:52:48,841 - INFO - episode 128 started
+2025-06-11 19:52:55,373 - INFO - episode 128 reward : 32081.0835754945
+2025-06-11 19:52:55,373 - INFO - Episode 128: Total Reward: 32081.08
+2025-06-11 19:52:55,373 - INFO - episode 129 started
+2025-06-11 19:53:01,957 - INFO - episode 129 reward : 24863.723270798902
+2025-06-11 19:53:01,957 - INFO - Episode 129: Total Reward: 24863.72
+2025-06-11 19:53:01,957 - INFO - episode 130 started
+2025-06-11 19:53:09,090 - INFO - episode 130 reward : 10008.8925356977
+2025-06-11 19:53:09,090 - INFO - Episode 130: Total Reward: 10008.89
+2025-06-11 19:53:09,090 - INFO - episode 131 started
+2025-06-11 19:53:13,872 - INFO - episode 131 reward : 44086.095225397396
+2025-06-11 19:53:13,872 - INFO - Episode 131: Total Reward: 44086.10
+2025-06-11 19:53:13,876 - INFO - episode 132 started
+2025-06-11 19:53:19,223 - INFO - episode 132 reward : 33451.7770276005
+2025-06-11 19:53:19,223 - INFO - Episode 132: Total Reward: 33451.78
+2025-06-11 19:53:19,223 - INFO - episode 133 started
+2025-06-11 19:53:24,590 - INFO - episode 133 reward : 27304.6688702227
+2025-06-11 19:53:24,590 - INFO - Episode 133: Total Reward: 27304.67
+2025-06-11 19:53:24,597 - INFO - episode 134 started
+2025-06-11 19:53:29,756 - INFO - episode 134 reward : 40123.4704268934
+2025-06-11 19:53:29,756 - INFO - Episode 134: Total Reward: 40123.47
+2025-06-11 19:53:29,756 - INFO - episode 135 started
+2025-06-11 19:53:36,422 - INFO - episode 135 reward : 19821.167151590802
+2025-06-11 19:53:36,422 - INFO - Episode 135: Total Reward: 19821.17
+2025-06-11 19:53:36,422 - INFO - episode 136 started
+2025-06-11 19:53:43,522 - INFO - episode 136 reward : 10719.6254118062
+2025-06-11 19:53:43,522 - INFO - Episode 136: Total Reward: 10719.63
+2025-06-11 19:53:43,522 - INFO - episode 137 started
+2025-06-11 19:53:49,187 - INFO - episode 137 reward : 36633.674504772
+2025-06-11 19:53:49,188 - INFO - Episode 137: Total Reward: 36633.67
+2025-06-11 19:53:49,188 - INFO - episode 138 started
+2025-06-11 19:53:54,321 - INFO - episode 138 reward : 34528.1326444797
+2025-06-11 19:53:54,321 - INFO - Episode 138: Total Reward: 34528.13
+2025-06-11 19:53:54,321 - INFO - episode 139 started
+2025-06-11 19:54:00,355 - INFO - episode 139 reward : 18292.193686326198
+2025-06-11 19:54:00,355 - INFO - Episode 139: Total Reward: 18292.19
+2025-06-11 19:54:00,355 - INFO - episode 140 started
+2025-06-11 19:54:06,303 - INFO - episode 140 reward : 35175.0095546167
+2025-06-11 19:54:06,304 - INFO - Episode 140: Total Reward: 35175.01
+2025-06-11 19:54:06,304 - INFO - episode 141 started
+2025-06-11 19:54:11,870 - INFO - episode 141 reward : 30448.355490268397
+2025-06-11 19:54:11,871 - INFO - Episode 141: Total Reward: 30448.36
+2025-06-11 19:54:11,871 - INFO - episode 142 started
+2025-06-11 19:54:17,122 - INFO - episode 142 reward : 27322.7690759016
+2025-06-11 19:54:17,122 - INFO - Episode 142: Total Reward: 27322.77
+2025-06-11 19:54:17,123 - INFO - episode 143 started
+2025-06-11 19:54:22,804 - INFO - episode 143 reward : 36017.0810141096
+2025-06-11 19:54:22,804 - INFO - Episode 143: Total Reward: 36017.08
+2025-06-11 19:54:22,804 - INFO - episode 144 started
+2025-06-11 19:54:29,421 - INFO - episode 144 reward : 22661.740250900897
+2025-06-11 19:54:29,421 - INFO - Episode 144: Total Reward: 22661.74
+2025-06-11 19:54:29,421 - INFO - episode 145 started
+2025-06-11 19:54:34,686 - INFO - episode 145 reward : 25814.9555186743
+2025-06-11 19:54:34,687 - INFO - Episode 145: Total Reward: 25814.96
+2025-06-11 19:54:34,687 - INFO - episode 146 started
+2025-06-11 19:54:41,186 - INFO - episode 146 reward : 30628.0079906419
+2025-06-11 19:54:41,186 - INFO - Episode 146: Total Reward: 30628.01
+2025-06-11 19:54:41,186 - INFO - episode 147 started
+2025-06-11 19:54:47,270 - INFO - episode 147 reward : 22977.9966087063
+2025-06-11 19:54:47,270 - INFO - Episode 147: Total Reward: 22978.00
+2025-06-11 19:54:47,270 - INFO - episode 148 started
+2025-06-11 19:54:54,953 - INFO - episode 148 reward : 771.6329085365996
+2025-06-11 19:54:54,954 - INFO - Episode 148: Total Reward: 771.63
+2025-06-11 19:54:54,954 - INFO - episode 149 started
+2025-06-11 19:55:01,184 - INFO - episode 149 reward : 32539.579967739097
+2025-06-11 19:55:01,184 - INFO - Episode 149: Total Reward: 32539.58
+2025-06-11 19:55:01,184 - INFO - episode 150 started
+2025-06-11 19:55:08,035 - INFO - episode 150 reward : 21904.4652430281
+2025-06-11 19:55:08,035 - INFO - Episode 150: Total Reward: 21904.47
+2025-06-11 19:55:08,035 - INFO - episode 151 started
+2025-06-11 19:55:13,218 - INFO - episode 151 reward : 25277.576146853
+2025-06-11 19:55:13,219 - INFO - Episode 151: Total Reward: 25277.58
+2025-06-11 19:55:13,219 - INFO - episode 152 started
+2025-06-11 19:55:18,434 - INFO - episode 152 reward : 39631.7859101284
+2025-06-11 19:55:18,434 - INFO - Episode 152: Total Reward: 39631.79
+2025-06-11 19:55:18,435 - INFO - episode 153 started
+2025-06-11 19:55:24,767 - INFO - episode 153 reward : 33310.8286931023
+2025-06-11 19:55:24,767 - INFO - Episode 153: Total Reward: 33310.83
+2025-06-11 19:55:24,767 - INFO - episode 154 started
+2025-06-11 19:55:29,534 - INFO - episode 154 reward : 38295.556962905495
+2025-06-11 19:55:29,534 - INFO - Episode 154: Total Reward: 38295.56
+2025-06-11 19:55:29,534 - INFO - episode 155 started
+2025-06-11 19:55:37,052 - INFO - episode 155 reward : 7838.3654300207
+2025-06-11 19:55:37,053 - INFO - Episode 155: Total Reward: 7838.37
+2025-06-11 19:55:37,053 - INFO - episode 156 started
+2025-06-11 19:55:42,783 - INFO - episode 156 reward : 36926.855584317396
+2025-06-11 19:55:42,783 - INFO - Episode 156: Total Reward: 36926.86
+2025-06-11 19:55:42,783 - INFO - episode 157 started
+2025-06-11 19:55:50,534 - INFO - episode 157 reward : 16668.9601851864
+2025-06-11 19:55:50,534 - INFO - Episode 157: Total Reward: 16668.96
+2025-06-11 19:55:50,534 - INFO - episode 158 started
+2025-06-11 19:55:59,450 - INFO - episode 158 reward : -4451.3854023695
+2025-06-11 19:55:59,451 - INFO - Episode 158: Total Reward: -4451.39
+2025-06-11 19:55:59,451 - INFO - episode 159 started
+2025-06-11 19:56:05,116 - INFO - episode 159 reward : 36644.989915853395
+2025-06-11 19:56:05,117 - INFO - Episode 159: Total Reward: 36644.99
+2025-06-11 19:56:05,117 - INFO - episode 160 started
+2025-06-11 19:56:11,384 - INFO - episode 160 reward : 24826.833970651
+2025-06-11 19:56:11,384 - INFO - Episode 160: Total Reward: 24826.83
+2025-06-11 19:56:11,384 - INFO - episode 161 started
+2025-06-11 19:56:18,799 - INFO - episode 161 reward : 7460.1655342102
+2025-06-11 19:56:18,800 - INFO - Episode 161: Total Reward: 7460.17
+2025-06-11 19:56:18,800 - INFO - episode 162 started
+2025-06-11 19:56:24,631 - INFO - episode 162 reward : 35878.5331875375
+2025-06-11 19:56:24,632 - INFO - Episode 162: Total Reward: 35878.53
+2025-06-11 19:56:24,632 - INFO - episode 163 started
+2025-06-11 19:56:31,349 - INFO - episode 163 reward : 22767.3776220804
+2025-06-11 19:56:31,349 - INFO - Episode 163: Total Reward: 22767.38
+2025-06-11 19:56:31,349 - INFO - episode 164 started
+2025-06-11 19:56:38,748 - INFO - episode 164 reward : 7507.7954740654
+2025-06-11 19:56:38,748 - INFO - Episode 164: Total Reward: 7507.80
+2025-06-11 19:56:38,748 - INFO - episode 165 started
+2025-06-11 19:56:44,681 - INFO - episode 165 reward : 34926.8755446445
+2025-06-11 19:56:44,681 - INFO - Episode 165: Total Reward: 34926.88
+2025-06-11 19:56:44,681 - INFO - episode 166 started
+2025-06-11 19:56:51,631 - INFO - episode 166 reward : 22303.1359727217
+2025-06-11 19:56:51,631 - INFO - Episode 166: Total Reward: 22303.14
+2025-06-11 19:56:51,631 - INFO - episode 167 started
+2025-06-11 19:56:57,398 - INFO - episode 167 reward : 22392.3660314592
+2025-06-11 19:56:57,398 - INFO - Episode 167: Total Reward: 22392.37
+2025-06-11 19:56:57,398 - INFO - episode 168 started
+2025-06-11 19:57:04,781 - INFO - episode 168 reward : 28029.7154277455
+2025-06-11 19:57:04,781 - INFO - Episode 168: Total Reward: 28029.72
+2025-06-11 19:57:04,781 - INFO - episode 169 started
+2025-06-11 19:57:09,714 - INFO - episode 169 reward : 36254.82825241709
+2025-06-11 19:57:09,714 - INFO - Episode 169: Total Reward: 36254.83
+2025-06-11 19:57:09,714 - INFO - episode 170 started
+2025-06-11 19:57:14,898 - INFO - episode 170 reward : 29289.8108827552
+2025-06-11 19:57:14,898 - INFO - Episode 170: Total Reward: 29289.81
+2025-06-11 19:57:14,898 - INFO - episode 171 started
+2025-06-11 19:57:20,396 - INFO - episode 171 reward : 38118.771288904
+2025-06-11 19:57:20,396 - INFO - Episode 171: Total Reward: 38118.77
+2025-06-11 19:57:20,396 - INFO - episode 172 started
+2025-06-11 19:57:25,979 - INFO - episode 172 reward : 32168.374712661
+2025-06-11 19:57:25,980 - INFO - Episode 172: Total Reward: 32168.37
+2025-06-11 19:57:25,980 - INFO - episode 173 started
+2025-06-11 19:57:33,013 - INFO - episode 173 reward : 10777.9767905669
+2025-06-11 19:57:33,013 - INFO - Episode 173: Total Reward: 10777.98
+2025-06-11 19:57:33,013 - INFO - episode 174 started
+2025-06-11 19:57:38,262 - INFO - episode 174 reward : 40502.7690759016
+2025-06-11 19:57:38,262 - INFO - Episode 174: Total Reward: 40502.77
+2025-06-11 19:57:38,262 - INFO - episode 175 started
+2025-06-11 19:57:44,328 - INFO - episode 175 reward : 28323.8144817919
+2025-06-11 19:57:44,328 - INFO - Episode 175: Total Reward: 28323.81
+2025-06-11 19:57:44,328 - INFO - episode 176 started
+2025-06-11 19:57:50,346 - INFO - episode 176 reward : 19028.0811842195
+2025-06-11 19:57:50,346 - INFO - Episode 176: Total Reward: 19028.08
+2025-06-11 19:57:50,346 - INFO - episode 177 started
+2025-06-11 19:57:56,064 - INFO - episode 177 reward : 36397.8513052121
+2025-06-11 19:57:56,064 - INFO - Episode 177: Total Reward: 36397.85
+2025-06-11 19:57:56,064 - INFO - episode 178 started
+2025-06-11 19:58:01,579 - INFO - episode 178 reward : 30936.4326493415
+2025-06-11 19:58:01,579 - INFO - Episode 178: Total Reward: 30936.43
+2025-06-11 19:58:01,579 - INFO - episode 179 started
+2025-06-11 19:58:07,912 - INFO - episode 179 reward : 16240.359857430001
+2025-06-11 19:58:07,912 - INFO - Episode 179: Total Reward: 16240.36
+2025-06-11 19:58:07,912 - INFO - episode 180 started
+2025-06-11 19:58:13,027 - INFO - episode 180 reward : 41809.3329484012
+2025-06-11 19:58:13,027 - INFO - Episode 180: Total Reward: 41809.33
+2025-06-11 19:58:13,027 - INFO - episode 181 started
+2025-06-11 19:58:19,894 - INFO - episode 181 reward : 22112.3445606968
+2025-06-11 19:58:19,894 - INFO - Episode 181: Total Reward: 22112.34
+2025-06-11 19:58:19,894 - INFO - episode 182 started
+2025-06-11 19:58:25,161 - INFO - episode 182 reward : 24015.3072763597
+2025-06-11 19:58:25,162 - INFO - Episode 182: Total Reward: 24015.31
+2025-06-11 19:58:25,162 - INFO - episode 183 started
+2025-06-11 19:58:30,861 - INFO - episode 183 reward : 37387.7596389212
+2025-06-11 19:58:30,861 - INFO - Episode 183: Total Reward: 37387.76
+2025-06-11 19:58:30,861 - INFO - episode 184 started
+2025-06-11 19:58:37,194 - INFO - episode 184 reward : 26020.3598574311
+2025-06-11 19:58:37,194 - INFO - Episode 184: Total Reward: 26020.36
+2025-06-11 19:58:37,194 - INFO - episode 185 started
+2025-06-11 19:58:44,611 - INFO - episode 185 reward : 6131.490408825601
+2025-06-11 19:58:44,611 - INFO - Episode 185: Total Reward: 6131.49
+2025-06-11 19:58:44,611 - INFO - episode 186 started
+2025-06-11 19:58:50,142 - INFO - episode 186 reward : 38082.4262952527
+2025-06-11 19:58:50,142 - INFO - Episode 186: Total Reward: 38082.43
+2025-06-11 19:58:50,142 - INFO - episode 187 started
+2025-06-11 19:58:55,376 - INFO - episode 187 reward : 34790.7787105844
+2025-06-11 19:58:55,376 - INFO - Episode 187: Total Reward: 34790.78
+2025-06-11 19:58:55,376 - INFO - episode 188 started
+2025-06-11 19:59:00,626 - INFO - episode 188 reward : 25784.1343908066
+2025-06-11 19:59:00,626 - INFO - Episode 188: Total Reward: 25784.13
+2025-06-11 19:59:00,626 - INFO - episode 189 started
+2025-06-11 19:59:06,375 - INFO - episode 189 reward : 36572.148378537095
+2025-06-11 19:59:06,375 - INFO - Episode 189: Total Reward: 36572.15
+2025-06-11 19:59:06,375 - INFO - episode 190 started
+2025-06-11 19:59:14,542 - INFO - episode 190 reward : 13504.8125360588
+2025-06-11 19:59:14,542 - INFO - Episode 190: Total Reward: 13504.81
+2025-06-11 19:59:14,542 - INFO - episode 191 started
+2025-06-11 19:59:20,359 - INFO - episode 191 reward : 21518.119661335
+2025-06-11 19:59:20,359 - INFO - Episode 191: Total Reward: 21518.12
+2025-06-11 19:59:20,359 - INFO - episode 192 started
+2025-06-11 19:59:26,391 - INFO - episode 192 reward : 34921.8966131903
+2025-06-11 19:59:26,391 - INFO - Episode 192: Total Reward: 34921.90
+2025-06-11 19:59:26,391 - INFO - episode 193 started
+2025-06-11 19:59:32,275 - INFO - episode 193 reward : 29966.135565602803
+2025-06-11 19:59:32,275 - INFO - Episode 193: Total Reward: 29966.14
+2025-06-11 19:59:32,275 - INFO - episode 194 started
+2025-06-11 19:59:37,925 - INFO - episode 194 reward : 21437.3618890567
+2025-06-11 19:59:37,925 - INFO - Episode 194: Total Reward: 21437.36
+2025-06-11 19:59:37,925 - INFO - episode 195 started
+2025-06-11 19:59:43,641 - INFO - episode 195 reward : 36749.8513052114
+2025-06-11 19:59:43,641 - INFO - Episode 195: Total Reward: 36749.85
+2025-06-11 19:59:43,641 - INFO - episode 196 started
+2025-06-11 19:59:48,873 - INFO - episode 196 reward : 33485.0597743936
+2025-06-11 19:59:48,874 - INFO - Episode 196: Total Reward: 33485.06
+2025-06-11 19:59:48,874 - INFO - episode 197 started
+2025-06-11 19:59:54,009 - INFO - episode 197 reward : 27806.840183751498
+2025-06-11 19:59:54,009 - INFO - Episode 197: Total Reward: 27806.84
+2025-06-11 19:59:54,009 - INFO - episode 198 started
+2025-06-11 19:59:59,956 - INFO - episode 198 reward : 35409.009554617
+2025-06-11 19:59:59,957 - INFO - Episode 198: Total Reward: 35409.01
+2025-06-11 19:59:59,957 - INFO - episode 199 started
+2025-06-11 20:00:06,040 - INFO - episode 199 reward : 27134.9821186411
+2025-06-11 20:00:06,040 - INFO - Saving model as '64_200'...
+2025-06-11 20:00:06,043 - INFO - Model saved to 'model/model_1f/64_200'
+2025-06-11 20:00:06,043 - INFO - Episode 199: Total Reward: 27134.98
+2025-06-11 20:00:06,043 - INFO - episode 200 started
+2025-06-11 20:00:11,274 - INFO - episode 200 reward : 28951.6144941293
+2025-06-11 20:00:11,274 - INFO - Episode 200: Total Reward: 28951.61
+2025-06-11 20:00:11,274 - INFO - episode 201 started
+2025-06-11 20:00:16,839 - INFO - episode 201 reward : 37414.3554902698
+2025-06-11 20:00:16,840 - INFO - Episode 201: Total Reward: 37414.36
+2025-06-11 20:00:16,840 - INFO - episode 202 started
+2025-06-11 20:00:22,939 - INFO - episode 202 reward : 26150.3578465862
+2025-06-11 20:00:22,939 - INFO - Episode 202: Total Reward: 26150.36
+2025-06-11 20:00:22,939 - INFO - episode 203 started
+2025-06-11 20:00:29,990 - INFO - episode 203 reward : 8599.6480639233
+2025-06-11 20:00:29,990 - INFO - Episode 203: Total Reward: 8599.65
+2025-06-11 20:00:29,990 - INFO - episode 204 started
+2025-06-11 20:00:35,006 - INFO - episode 204 reward : 29313.9308365691
+2025-06-11 20:00:35,006 - INFO - Episode 204: Total Reward: 29313.93
+2025-06-11 20:00:35,006 - INFO - episode 205 started
+2025-06-11 20:00:40,856 - INFO - episode 205 reward : 35765.0592653067
+2025-06-11 20:00:40,857 - INFO - Episode 205: Total Reward: 35765.06
+2025-06-11 20:00:40,857 - INFO - episode 206 started
+2025-06-11 20:00:46,507 - INFO - episode 206 reward : 29668.1759587353
+2025-06-11 20:00:46,507 - INFO - Episode 206: Total Reward: 29668.18
+2025-06-11 20:00:46,507 - INFO - episode 207 started
+2025-06-11 20:00:51,658 - INFO - episode 207 reward : 28780.8815917688
+2025-06-11 20:00:51,658 - INFO - Episode 207: Total Reward: 28780.88
+2025-06-11 20:00:51,658 - INFO - episode 208 started
+2025-06-11 20:00:56,657 - INFO - episode 208 reward : 41742.5575656084
+2025-06-11 20:00:56,657 - INFO - Episode 208: Total Reward: 41742.56
+2025-06-11 20:00:56,657 - INFO - episode 209 started
+2025-06-11 20:01:03,125 - INFO - episode 209 reward : 24289.5111865442
+2025-06-11 20:01:03,125 - INFO - Episode 209: Total Reward: 24289.51
+2025-06-11 20:01:03,125 - INFO - episode 210 started
+2025-06-11 20:01:09,674 - INFO - episode 210 reward : 12639.3783723598
+2025-06-11 20:01:09,674 - INFO - Episode 210: Total Reward: 12639.38
+2025-06-11 20:01:09,674 - INFO - episode 211 started
+2025-06-11 20:01:15,922 - INFO - episode 211 reward : 33534.7288848631
+2025-06-11 20:01:15,923 - INFO - Episode 211: Total Reward: 33534.73
+2025-06-11 20:01:15,923 - INFO - episode 212 started
+2025-06-11 20:01:22,323 - INFO - episode 212 reward : 21638.1821216494
+2025-06-11 20:01:22,324 - INFO - Episode 212: Total Reward: 21638.18
+2025-06-11 20:01:22,324 - INFO - episode 213 started
+2025-06-11 20:01:28,589 - INFO - episode 213 reward : 12085.9935487935
+2025-06-11 20:01:28,589 - INFO - Episode 213: Total Reward: 12085.99
+2025-06-11 20:01:28,589 - INFO - episode 214 started
+2025-06-11 20:01:35,305 - INFO - episode 214 reward : 30143.8637262818
+2025-06-11 20:01:35,306 - INFO - Episode 214: Total Reward: 30143.86
+2025-06-11 20:01:35,306 - INFO - episode 215 started
+2025-06-11 20:01:40,655 - INFO - episode 215 reward : 32692.333657290103
+2025-06-11 20:01:40,655 - INFO - Episode 215: Total Reward: 32692.33
+2025-06-11 20:01:40,655 - INFO - episode 216 started
+2025-06-11 20:01:47,156 - INFO - episode 216 reward : 15025.007990641601
+2025-06-11 20:01:47,156 - INFO - Episode 216: Total Reward: 15025.01
+2025-06-11 20:01:47,156 - INFO - episode 217 started
+2025-06-11 20:01:52,821 - INFO - episode 217 reward : 37200.9899158527
+2025-06-11 20:01:52,821 - INFO - Episode 217: Total Reward: 37200.99
+2025-06-11 20:01:52,821 - INFO - episode 218 started
+2025-06-11 20:01:58,237 - INFO - episode 218 reward : 31855.014207097
+2025-06-11 20:01:58,237 - INFO - Episode 218: Total Reward: 31855.01
+2025-06-11 20:01:58,237 - INFO - episode 219 started
+2025-06-11 20:02:04,671 - INFO - episode 219 reward : 13415.9338323491
+2025-06-11 20:02:04,671 - INFO - Episode 219: Total Reward: 13415.93
+2025-06-11 20:02:04,671 - INFO - episode 220 started
+2025-06-11 20:02:10,103 - INFO - episode 220 reward : 38195.7644828404
+2025-06-11 20:02:10,103 - INFO - Episode 220: Total Reward: 38195.76
+2025-06-11 20:02:10,103 - INFO - episode 221 started
+2025-06-11 20:02:17,136 - INFO - episode 221 reward : 20596.9374311754
+2025-06-11 20:02:17,136 - INFO - Episode 221: Total Reward: 20596.94
+2025-06-11 20:02:17,136 - INFO - episode 222 started
+2025-06-11 20:02:22,537 - INFO - episode 222 reward : 23117.5159579317
+2025-06-11 20:02:22,537 - INFO - Episode 222: Total Reward: 23117.52
+2025-06-11 20:02:22,537 - INFO - episode 223 started
+2025-06-11 20:02:28,603 - INFO - episode 223 reward : 35436.318579083
+2025-06-11 20:02:28,603 - INFO - Episode 223: Total Reward: 35436.32
+2025-06-11 20:02:28,603 - INFO - episode 224 started
+2025-06-11 20:02:34,336 - INFO - episode 224 reward : 28629.6868228578
+2025-06-11 20:02:34,336 - INFO - Episode 224: Total Reward: 28629.69
+2025-06-11 20:02:34,336 - INFO - episode 225 started
+2025-06-11 20:02:39,754 - INFO - episode 225 reward : 25427.544489818
+2025-06-11 20:02:39,754 - INFO - Episode 225: Total Reward: 25427.54
+2025-06-11 20:02:39,754 - INFO - episode 226 started
+2025-06-11 20:02:46,269 - INFO - episode 226 reward : 32164.540236913803
+2025-06-11 20:02:46,269 - INFO - Episode 226: Total Reward: 32164.54
+2025-06-11 20:02:46,269 - INFO - episode 227 started
+2025-06-11 20:02:51,502 - INFO - episode 227 reward : 33792.3651029302
+2025-06-11 20:02:51,503 - INFO - Episode 227: Total Reward: 33792.37
+2025-06-11 20:02:51,503 - INFO - episode 228 started
+2025-06-11 20:02:58,402 - INFO - episode 228 reward : 9609.688840683299
+2025-06-11 20:02:58,402 - INFO - Episode 228: Total Reward: 9609.69
+2025-06-11 20:02:58,402 - INFO - episode 229 started
+2025-06-11 20:03:04,768 - INFO - episode 229 reward : 32617.113258294303
+2025-06-11 20:03:04,768 - INFO - Episode 229: Total Reward: 32617.11
+2025-06-11 20:03:04,768 - INFO - episode 230 started
+2025-06-11 20:03:15,568 - INFO - episode 230 reward : 1038.6435773911999
+2025-06-11 20:03:15,568 - INFO - Episode 230: Total Reward: 1038.64
+2025-06-11 20:03:15,568 - INFO - episode 231 started
+2025-06-11 20:03:23,184 - INFO - episode 231 reward : 7021.217325874299
+2025-06-11 20:03:23,184 - INFO - Episode 231: Total Reward: 7021.22
+2025-06-11 20:03:23,184 - INFO - episode 232 started
+2025-06-11 20:03:29,050 - INFO - episode 232 reward : 35466.1073366879
+2025-06-11 20:03:29,051 - INFO - Episode 232: Total Reward: 35466.11
+2025-06-11 20:03:29,051 - INFO - episode 233 started
+2025-06-11 20:03:35,367 - INFO - episode 233 reward : 25313.3311188478
+2025-06-11 20:03:35,367 - INFO - Episode 233: Total Reward: 25313.33
+2025-06-11 20:03:35,367 - INFO - episode 234 started
+2025-06-11 20:03:41,917 - INFO - episode 234 reward : 14218.6591521577
+2025-06-11 20:03:41,917 - INFO - Episode 234: Total Reward: 14218.66
+2025-06-11 20:03:41,918 - INFO - episode 235 started
+2025-06-11 20:03:47,750 - INFO - episode 235 reward : 35961.520758346596
+2025-06-11 20:03:47,750 - INFO - Episode 235: Total Reward: 35961.52
+2025-06-11 20:03:47,750 - INFO - episode 236 started
+2025-06-11 20:03:52,801 - INFO - episode 236 reward : 36360.2949023974
+2025-06-11 20:03:52,801 - INFO - Episode 236: Total Reward: 36360.29
+2025-06-11 20:03:52,801 - INFO - episode 237 started
+2025-06-11 20:03:58,118 - INFO - episode 237 reward : 22363.592841988302
+2025-06-11 20:03:58,118 - INFO - Episode 237: Total Reward: 22363.59
+2025-06-11 20:03:58,118 - INFO - episode 238 started
+2025-06-11 20:04:03,616 - INFO - episode 238 reward : 37718.480135655205
+2025-06-11 20:04:03,616 - INFO - Episode 238: Total Reward: 37718.48
+2025-06-11 20:04:03,616 - INFO - episode 239 started
+2025-06-11 20:04:10,766 - INFO - episode 239 reward : 17983.520396801403
+2025-06-11 20:04:10,766 - INFO - Episode 239: Total Reward: 17983.52
+2025-06-11 20:04:10,766 - INFO - episode 240 started
+2025-06-11 20:04:18,266 - INFO - episode 240 reward : 7772.483301328999
+2025-06-11 20:04:18,266 - INFO - Episode 240: Total Reward: 7772.48
+2025-06-11 20:04:18,266 - INFO - episode 241 started
+2025-06-11 20:04:23,864 - INFO - episode 241 reward : 37386.297492464495
+2025-06-11 20:04:23,864 - INFO - Episode 241: Total Reward: 37386.30
+2025-06-11 20:04:23,864 - INFO - episode 242 started
+2025-06-11 20:04:29,499 - INFO - episode 242 reward : 30333.479253831603
+2025-06-11 20:04:29,499 - INFO - Episode 242: Total Reward: 30333.48
+2025-06-11 20:04:29,499 - INFO - episode 243 started
+2025-06-11 20:04:36,199 - INFO - episode 243 reward : 12976.333632506801
+2025-06-11 20:04:36,199 - INFO - Episode 243: Total Reward: 12976.33
+2025-06-11 20:04:36,199 - INFO - episode 244 started
+2025-06-11 20:04:42,464 - INFO - episode 244 reward : 33933.4067156603
+2025-06-11 20:04:42,465 - INFO - Episode 244: Total Reward: 33933.41
+2025-06-11 20:04:42,465 - INFO - episode 245 started
+2025-06-11 20:04:50,047 - INFO - episode 245 reward : 15892.9255564425
+2025-06-11 20:04:50,048 - INFO - Episode 245: Total Reward: 15892.93
+2025-06-11 20:04:50,048 - INFO - episode 246 started
+2025-06-11 20:04:55,114 - INFO - episode 246 reward : 29542.2608944004
+2025-06-11 20:04:55,114 - INFO - Episode 246: Total Reward: 29542.26
+2025-06-11 20:04:55,114 - INFO - episode 247 started
+2025-06-11 20:05:00,231 - INFO - episode 247 reward : 40550.2011001286
+2025-06-11 20:05:00,231 - INFO - Episode 247: Total Reward: 40550.20
+2025-06-11 20:05:00,231 - INFO - episode 248 started
+2025-06-11 20:05:06,697 - INFO - episode 248 reward : 24653.7661242186
+2025-06-11 20:05:06,697 - INFO - Episode 248: Total Reward: 24653.77
+2025-06-11 20:05:06,697 - INFO - episode 249 started
+2025-06-11 20:05:12,596 - INFO - episode 249 reward : 21157.676997984
+2025-06-11 20:05:12,597 - INFO - Episode 249: Total Reward: 21157.68
+2025-06-11 20:05:12,597 - INFO - episode 250 started
+2025-06-11 20:05:17,579 - INFO - episode 250 reward : 42241.3643288832
+2025-06-11 20:05:17,579 - INFO - Episode 250: Total Reward: 42241.36
+2025-06-11 20:05:17,579 - INFO - episode 251 started
+2025-06-11 20:05:22,812 - INFO - episode 251 reward : 34193.7787105836
+2025-06-11 20:05:22,813 - INFO - Episode 251: Total Reward: 34193.78
+2025-06-11 20:05:22,820 - INFO - episode 252 started
+2025-06-11 20:05:28,164 - INFO - episode 252 reward : 25287.4268914332
+2025-06-11 20:05:28,164 - INFO - Episode 252: Total Reward: 25287.43
+2025-06-11 20:05:28,164 - INFO - episode 253 started
+2025-06-11 20:05:35,278 - INFO - episode 253 reward : 28204.594394525
+2025-06-11 20:05:35,279 - INFO - Episode 253: Total Reward: 28204.59
+2025-06-11 20:05:35,279 - INFO - episode 254 started
+2025-06-11 20:05:40,729 - INFO - episode 254 reward : 31697.492234957903
+2025-06-11 20:05:40,729 - INFO - Episode 254: Total Reward: 31697.49
+2025-06-11 20:05:40,729 - INFO - episode 255 started
+2025-06-11 20:05:46,863 - INFO - episode 255 reward : 25414.2229523883
+2025-06-11 20:05:46,863 - INFO - Episode 255: Total Reward: 25414.22
+2025-06-11 20:05:46,863 - INFO - episode 256 started
+2025-06-11 20:06:01,942 - INFO - episode 256 reward : -73034.0
+2025-06-11 20:06:01,942 - INFO - Episode 256: Total Reward: -73034.00
+2025-06-11 20:06:01,942 - INFO - episode 257 started
+2025-06-11 20:06:16,991 - INFO - episode 257 reward : -15684.0
+2025-06-11 20:06:16,991 - INFO - Episode 257: Total Reward: -15684.00
+2025-06-11 20:06:16,991 - INFO - episode 258 started
+2025-06-11 20:06:23,258 - INFO - episode 258 reward : 24435.833970651
+2025-06-11 20:06:23,259 - INFO - Episode 258: Total Reward: 24435.83
+2025-06-11 20:06:23,259 - INFO - episode 259 started
+2025-06-11 20:06:38,307 - INFO - episode 259 reward : -71251.0
+2025-06-11 20:06:38,307 - INFO - Episode 259: Total Reward: -71251.00
+2025-06-11 20:06:38,307 - INFO - episode 260 started
+2025-06-11 20:06:53,356 - INFO - episode 260 reward : -6660.0
+2025-06-11 20:06:53,356 - INFO - Episode 260: Total Reward: -6660.00
+2025-06-11 20:06:53,356 - INFO - episode 261 started
+2025-06-11 20:07:08,405 - INFO - episode 261 reward : -33377.0
+2025-06-11 20:07:08,406 - INFO - Episode 261: Total Reward: -33377.00
+2025-06-11 20:07:08,406 - INFO - episode 262 started
+2025-06-11 20:07:23,457 - INFO - episode 262 reward : -77038.0
+2025-06-11 20:07:23,457 - INFO - Episode 262: Total Reward: -77038.00
+2025-06-11 20:07:23,457 - INFO - episode 263 started
+2025-06-11 20:07:30,388 - INFO - episode 263 reward : 28166.882292125
+2025-06-11 20:07:30,388 - INFO - Episode 263: Total Reward: 28166.88
+2025-06-11 20:07:30,388 - INFO - episode 264 started
+2025-06-11 20:07:45,438 - INFO - episode 264 reward : -45752.0
+2025-06-11 20:07:45,438 - INFO - Episode 264: Total Reward: -45752.00
+2025-06-11 20:07:45,438 - INFO - episode 265 started
+2025-06-11 20:08:00,487 - INFO - episode 265 reward : -103399.0
+2025-06-11 20:08:00,488 - INFO - Episode 265: Total Reward: -103399.00
+2025-06-11 20:08:00,488 - INFO - episode 266 started
+2025-06-11 20:08:07,969 - INFO - episode 266 reward : 26737.725680075
+2025-06-11 20:08:07,970 - INFO - Episode 266: Total Reward: 26737.73
+2025-06-11 20:08:07,970 - INFO - episode 267 started
+2025-06-11 20:08:14,304 - INFO - episode 267 reward : 25430.8286931026
+2025-06-11 20:08:14,304 - INFO - Episode 267: Total Reward: 25430.83
+2025-06-11 20:08:14,304 - INFO - episode 268 started
+2025-06-11 20:08:29,354 - INFO - episode 268 reward : -67379.0
+2025-06-11 20:08:29,354 - INFO - Episode 268: Total Reward: -67379.00
+2025-06-11 20:08:29,354 - INFO - episode 269 started
+2025-06-11 20:08:36,435 - INFO - episode 269 reward : 28997.0590909003
+2025-06-11 20:08:36,436 - INFO - Episode 269: Total Reward: 28997.06
+2025-06-11 20:08:36,436 - INFO - episode 270 started
+2025-06-11 20:08:51,484 - INFO - episode 270 reward : -34767.0
+2025-06-11 20:08:51,485 - INFO - Episode 270: Total Reward: -34767.00
+2025-06-11 20:08:51,485 - INFO - episode 271 started
+2025-06-11 20:09:06,534 - INFO - episode 271 reward : -71506.0
+2025-06-11 20:09:06,535 - INFO - Episode 271: Total Reward: -71506.00
+2025-06-11 20:09:06,535 - INFO - episode 272 started
+2025-06-11 20:09:11,734 - INFO - episode 272 reward : 40747.03964869511
+2025-06-11 20:09:11,734 - INFO - Episode 272: Total Reward: 40747.04
+2025-06-11 20:09:11,734 - INFO - episode 273 started
+2025-06-11 20:09:17,784 - INFO - episode 273 reward : 26774.392988862597
+2025-06-11 20:09:17,784 - INFO - Episode 273: Total Reward: 26774.39
+2025-06-11 20:09:17,784 - INFO - episode 274 started
+2025-06-11 20:09:23,784 - INFO - episode 274 reward : 17487.7387927054
+2025-06-11 20:09:23,784 - INFO - Episode 274: Total Reward: 17487.74
+2025-06-11 20:09:23,784 - INFO - episode 275 started
+2025-06-11 20:09:38,833 - INFO - episode 275 reward : -29432.0
+2025-06-11 20:09:38,834 - INFO - Episode 275: Total Reward: -29432.00
+2025-06-11 20:09:38,834 - INFO - episode 276 started
+2025-06-11 20:09:44,932 - INFO - episode 276 reward : 25117.3578465868
+2025-06-11 20:09:44,932 - INFO - Episode 276: Total Reward: 25117.36
+2025-06-11 20:09:44,932 - INFO - episode 277 started
+2025-06-11 20:09:59,983 - INFO - episode 277 reward : -62732.0
+2025-06-11 20:09:59,983 - INFO - Episode 277: Total Reward: -62732.00
+2025-06-11 20:09:59,983 - INFO - episode 278 started
+2025-06-11 20:10:05,681 - INFO - episode 278 reward : 36237.8905630202
+2025-06-11 20:10:05,681 - INFO - Episode 278: Total Reward: 36237.89
+2025-06-11 20:10:05,681 - INFO - episode 279 started
+2025-06-11 20:10:11,033 - INFO - episode 279 reward : 32390.333657290103
+2025-06-11 20:10:11,033 - INFO - Episode 279: Total Reward: 32390.33
+2025-06-11 20:10:11,033 - INFO - episode 280 started
+2025-06-11 20:10:16,598 - INFO - episode 280 reward : 22813.355490268397
+2025-06-11 20:10:16,598 - INFO - Episode 280: Total Reward: 22813.36
+2025-06-11 20:10:16,598 - INFO - episode 281 started
+2025-06-11 20:10:31,647 - INFO - episode 281 reward : -17962.0
+2025-06-11 20:10:31,647 - INFO - Episode 281: Total Reward: -17962.00
+2025-06-11 20:10:31,647 - INFO - episode 282 started
+2025-06-11 20:10:36,664 - INFO - episode 282 reward : 35672.9541379212
+2025-06-11 20:10:36,664 - INFO - Episode 282: Total Reward: 35672.95
+2025-06-11 20:10:36,664 - INFO - episode 283 started
+2025-06-11 20:10:51,715 - INFO - episode 283 reward : -78847.0
+2025-06-11 20:10:51,715 - INFO - Episode 283: Total Reward: -78847.00
+2025-06-11 20:10:51,715 - INFO - episode 284 started
+2025-06-11 20:11:06,765 - INFO - episode 284 reward : -11802.0
+2025-06-11 20:11:06,765 - INFO - Episode 284: Total Reward: -11802.00
+2025-06-11 20:11:06,765 - INFO - episode 285 started
+2025-06-11 20:11:14,030 - INFO - episode 285 reward : 16343.5267547046
+2025-06-11 20:11:14,030 - INFO - Episode 285: Total Reward: 16343.53
+2025-06-11 20:11:14,030 - INFO - episode 286 started
+2025-06-11 20:11:19,730 - INFO - episode 286 reward : 20726.6474661297
+2025-06-11 20:11:19,730 - INFO - Episode 286: Total Reward: 20726.65
+2025-06-11 20:11:19,730 - INFO - episode 287 started
+2025-06-11 20:11:34,778 - INFO - episode 287 reward : -11579.0
+2025-06-11 20:11:34,778 - INFO - Episode 287: Total Reward: -11579.00
+2025-06-11 20:11:34,778 - INFO - episode 288 started
+2025-06-11 20:11:39,812 - INFO - episode 288 reward : 36527.164435956205
+2025-06-11 20:11:39,812 - INFO - Episode 288: Total Reward: 36527.16
+2025-06-11 20:11:39,812 - INFO - episode 289 started
+2025-06-11 20:11:46,595 - INFO - episode 289 reward : 6454.8390784701005
+2025-06-11 20:11:46,595 - INFO - Episode 289: Total Reward: 6454.84
+2025-06-11 20:11:46,595 - INFO - episode 290 started
+2025-06-11 20:11:53,529 - INFO - episode 290 reward : 28482.773037369
+2025-06-11 20:11:53,529 - INFO - Episode 290: Total Reward: 28482.77
+2025-06-11 20:11:53,529 - INFO - episode 291 started
+2025-06-11 20:12:00,011 - INFO - episode 291 reward : 22799.9034760836
+2025-06-11 20:12:00,011 - INFO - Episode 291: Total Reward: 22799.90
+2025-06-11 20:12:00,011 - INFO - episode 292 started
+2025-06-11 20:12:15,060 - INFO - episode 292 reward : -98809.0
+2025-06-11 20:12:15,061 - INFO - Episode 292: Total Reward: -98809.00
+2025-06-11 20:12:15,061 - INFO - episode 293 started
+2025-06-11 20:12:20,560 - INFO - episode 293 reward : 38072.19144055279
+2025-06-11 20:12:20,560 - INFO - Episode 293: Total Reward: 38072.19
+2025-06-11 20:12:20,560 - INFO - episode 294 started
+2025-06-11 20:12:35,609 - INFO - episode 294 reward : -46211.0
+2025-06-11 20:12:35,609 - INFO - Episode 294: Total Reward: -46211.00
+2025-06-11 20:12:35,609 - INFO - episode 295 started
+2025-06-11 20:12:50,659 - INFO - episode 295 reward : -59832.0
+2025-06-11 20:12:50,660 - INFO - Episode 295: Total Reward: -59832.00
+2025-06-11 20:12:50,660 - INFO - episode 296 started
+2025-06-11 20:12:56,658 - INFO - episode 296 reward : 35362.7387927048
+2025-06-11 20:12:56,666 - INFO - Episode 296: Total Reward: 35362.74
+2025-06-11 20:12:56,666 - INFO - episode 297 started
+2025-06-11 20:13:11,708 - INFO - episode 297 reward : -45178.0
+2025-06-11 20:13:11,708 - INFO - Episode 297: Total Reward: -45178.00
+2025-06-11 20:13:11,708 - INFO - episode 298 started
+2025-06-11 20:13:26,758 - INFO - episode 298 reward : -66425.0
+2025-06-11 20:13:26,758 - INFO - Episode 298: Total Reward: -66425.00
+2025-06-11 20:13:26,758 - INFO - episode 299 started
+2025-06-11 20:13:41,808 - INFO - episode 299 reward : -16662.0
+2025-06-11 20:13:41,808 - INFO - Saving model as '64_300'...
+2025-06-11 20:13:41,811 - INFO - Model saved to 'model/model_1f/64_300'
+2025-06-11 20:13:41,811 - INFO - Episode 299: Total Reward: -16662.00
+2025-06-11 20:13:41,811 - INFO - episode 300 started
+2025-06-11 20:13:46,774 - INFO - episode 300 reward : 35811.0003044688
+2025-06-11 20:13:46,774 - INFO - Episode 300: Total Reward: 35811.00
+2025-06-11 20:13:46,782 - INFO - episode 301 started
+2025-06-11 20:14:01,840 - INFO - episode 301 reward : -53717.0
+2025-06-11 20:14:01,840 - INFO - Episode 301: Total Reward: -53717.00
+2025-06-11 20:14:01,840 - INFO - episode 302 started
+2025-06-11 20:14:16,888 - INFO - episode 302 reward : -13318.0
+2025-06-11 20:14:16,888 - INFO - Episode 302: Total Reward: -13318.00
+2025-06-11 20:14:16,888 - INFO - episode 303 started
+2025-06-11 20:14:31,939 - INFO - episode 303 reward : -56750.0
+2025-06-11 20:14:31,939 - INFO - Episode 303: Total Reward: -56750.00
+2025-06-11 20:14:31,939 - INFO - episode 304 started
+2025-06-11 20:14:46,989 - INFO - episode 304 reward : -60994.0
+2025-06-11 20:14:46,989 - INFO - Episode 304: Total Reward: -60994.00
+2025-06-11 20:14:46,989 - INFO - episode 305 started
+2025-06-11 20:14:52,286 - INFO - episode 305 reward : 39094.527687463
+2025-06-11 20:14:52,287 - INFO - Episode 305: Total Reward: 39094.53
+2025-06-11 20:14:52,287 - INFO - episode 306 started
+2025-06-11 20:15:07,337 - INFO - episode 306 reward : -13351.0
+2025-06-11 20:15:07,337 - INFO - Episode 306: Total Reward: -13351.00
+2025-06-11 20:15:07,337 - INFO - episode 307 started
+2025-06-11 20:15:13,404 - INFO - episode 307 reward : 27205.8984570799
+2025-06-11 20:15:13,404 - INFO - Episode 307: Total Reward: 27205.90
+2025-06-11 20:15:13,404 - INFO - episode 308 started
+2025-06-11 20:15:19,988 - INFO - episode 308 reward : 12889.0637752517
+2025-06-11 20:15:19,988 - INFO - Episode 308: Total Reward: 12889.06
+2025-06-11 20:15:19,988 - INFO - episode 309 started
+2025-06-11 20:15:24,853 - INFO - episode 309 reward : 43258.0234753946
+2025-06-11 20:15:24,854 - INFO - Episode 309: Total Reward: 43258.02
+2025-06-11 20:15:24,854 - INFO - episode 310 started
+2025-06-11 20:15:30,470 - INFO - episode 310 reward : 28652.0991821127
+2025-06-11 20:15:30,470 - INFO - Episode 310: Total Reward: 28652.10
+2025-06-11 20:15:30,470 - INFO - episode 311 started
+2025-06-11 20:15:36,237 - INFO - episode 311 reward : 20617.424019288697
+2025-06-11 20:15:36,237 - INFO - Episode 311: Total Reward: 20617.42
+2025-06-11 20:15:36,237 - INFO - episode 312 started
+2025-06-11 20:15:43,603 - INFO - episode 312 reward : 29010.059854430103
+2025-06-11 20:15:43,603 - INFO - Episode 312: Total Reward: 29010.06
+2025-06-11 20:15:43,603 - INFO - episode 313 started
+2025-06-11 20:15:50,370 - INFO - episode 313 reward : 19753.9770859992
+2025-06-11 20:15:50,370 - INFO - Episode 313: Total Reward: 19753.98
+2025-06-11 20:15:50,370 - INFO - episode 314 started
+2025-06-11 20:15:56,870 - INFO - episode 314 reward : 13949.202386343999
+2025-06-11 20:15:56,871 - INFO - Episode 314: Total Reward: 13949.20
+2025-06-11 20:15:56,871 - INFO - episode 315 started
+2025-06-11 20:16:02,735 - INFO - episode 315 reward : 35706.9353092262
+2025-06-11 20:16:02,735 - INFO - Episode 315: Total Reward: 35706.94
+2025-06-11 20:16:02,735 - INFO - episode 316 started
+2025-06-11 20:16:10,386 - INFO - episode 316 reward : 16053.2379796148
+2025-06-11 20:16:10,386 - INFO - Episode 316: Total Reward: 16053.24
+2025-06-11 20:16:10,386 - INFO - episode 317 started
+2025-06-11 20:16:16,469 - INFO - episode 317 reward : 17633.4716029168
+2025-06-11 20:16:16,469 - INFO - Episode 317: Total Reward: 17633.47
+2025-06-11 20:16:16,469 - INFO - episode 318 started
+2025-06-11 20:16:22,118 - INFO - episode 318 reward : 36610.3426421854
+2025-06-11 20:16:22,118 - INFO - Episode 318: Total Reward: 36610.34
+2025-06-11 20:16:22,118 - INFO - episode 319 started
+2025-06-11 20:16:27,669 - INFO - episode 319 reward : 31975.433512096002
+2025-06-11 20:16:27,669 - INFO - Episode 319: Total Reward: 31975.43
+2025-06-11 20:16:27,669 - INFO - episode 320 started
+2025-06-11 20:16:33,835 - INFO - episode 320 reward : 17325.129353628297
+2025-06-11 20:16:33,835 - INFO - Episode 320: Total Reward: 17325.13
+2025-06-11 20:16:33,835 - INFO - episode 321 started
+2025-06-11 20:16:39,752 - INFO - episode 321 reward : 34545.0312395547
+2025-06-11 20:16:39,752 - INFO - Episode 321: Total Reward: 34545.03
+2025-06-11 20:16:39,752 - INFO - episode 322 started
+2025-06-11 20:16:46,601 - INFO - episode 322 reward : 21192.7778293788
+2025-06-11 20:16:46,601 - INFO - Episode 322: Total Reward: 21192.78
+2025-06-11 20:16:46,601 - INFO - episode 323 started
+2025-06-11 20:16:53,985 - INFO - episode 323 reward : 6058.297962048498
+2025-06-11 20:16:53,985 - INFO - Episode 323: Total Reward: 6058.30
+2025-06-11 20:16:53,985 - INFO - episode 324 started
+2025-06-11 20:16:59,634 - INFO - episode 324 reward : 37356.8834512413
+2025-06-11 20:16:59,634 - INFO - Episode 324: Total Reward: 37356.88
+2025-06-11 20:16:59,634 - INFO - episode 325 started
+2025-06-11 20:17:06,367 - INFO - episode 325 reward : 21203.544913841302
+2025-06-11 20:17:06,367 - INFO - Episode 325: Total Reward: 21203.54
+2025-06-11 20:17:06,367 - INFO - episode 326 started
+2025-06-11 20:17:12,402 - INFO - episode 326 reward : 17185.7594708662
+2025-06-11 20:17:12,403 - INFO - Episode 326: Total Reward: 17185.76
+2025-06-11 20:17:12,403 - INFO - episode 327 started
+2025-06-11 20:17:17,464 - INFO - episode 327 reward : 41097.2312164253
+2025-06-11 20:17:17,464 - INFO - Episode 327: Total Reward: 41097.23
+2025-06-11 20:17:17,464 - INFO - episode 328 started
+2025-06-11 20:17:24,013 - INFO - episode 328 reward : 26399.2941078527
+2025-06-11 20:17:24,013 - INFO - Episode 328: Total Reward: 26399.29
+2025-06-11 20:17:24,013 - INFO - episode 329 started
+2025-06-11 20:17:30,615 - INFO - episode 329 reward : 11936.5105298893
+2025-06-11 20:17:30,615 - INFO - Episode 329: Total Reward: 11936.51
+2025-06-11 20:17:30,615 - INFO - episode 330 started
+2025-06-11 20:17:36,513 - INFO - episode 330 reward : 35472.6769979819
+2025-06-11 20:17:36,513 - INFO - Episode 330: Total Reward: 35472.68
+2025-06-11 20:17:36,513 - INFO - episode 331 started
+2025-06-11 20:17:42,113 - INFO - episode 331 reward : 30407.0725382339
+2025-06-11 20:17:42,113 - INFO - Episode 331: Total Reward: 30407.07
+2025-06-11 20:17:42,113 - INFO - episode 332 started
+2025-06-11 20:17:49,079 - INFO - episode 332 reward : 8738.8248180159
+2025-06-11 20:17:49,079 - INFO - Episode 332: Total Reward: 8738.82
+2025-06-11 20:17:49,079 - INFO - episode 333 started
+2025-06-11 20:17:53,995 - INFO - episode 333 reward : 42387.1462419538
+2025-06-11 20:17:53,996 - INFO - Episode 333: Total Reward: 42387.15
+2025-06-11 20:17:53,996 - INFO - episode 334 started
+2025-06-11 20:17:59,679 - INFO - episode 334 reward : 30370.8024700836
+2025-06-11 20:17:59,679 - INFO - Episode 334: Total Reward: 30370.80
+2025-06-11 20:17:59,679 - INFO - episode 335 started
+2025-06-11 20:18:06,929 - INFO - episode 335 reward : 5196.133069462199
+2025-06-11 20:18:06,929 - INFO - Episode 335: Total Reward: 5196.13
+2025-06-11 20:18:06,929 - INFO - episode 336 started
+2025-06-11 20:18:11,779 - INFO - episode 336 reward : 43729.8495867797
+2025-06-11 20:18:11,779 - INFO - Episode 336: Total Reward: 43729.85
+2025-06-11 20:18:11,779 - INFO - episode 337 started
+2025-06-11 20:18:18,527 - INFO - episode 337 reward : 21561.5283534674
+2025-06-11 20:18:18,528 - INFO - Episode 337: Total Reward: 21561.53
+2025-06-11 20:18:18,528 - INFO - episode 338 started
+2025-06-11 20:18:25,545 - INFO - episode 338 reward : 7491.6532822056
+2025-06-11 20:18:25,545 - INFO - Episode 338: Total Reward: 7491.65
+2025-06-11 20:18:25,545 - INFO - episode 339 started
+2025-06-11 20:18:33,594 - INFO - episode 339 reward : 26436.3758344746
+2025-06-11 20:18:33,595 - INFO - Episode 339: Total Reward: 26436.38
+2025-06-11 20:18:33,595 - INFO - episode 340 started
+2025-06-11 20:18:40,094 - INFO - episode 340 reward : 24672.409830104203
+2025-06-11 20:18:40,094 - INFO - Episode 340: Total Reward: 24672.41
+2025-06-11 20:18:40,094 - INFO - episode 341 started
+2025-06-11 20:18:45,544 - INFO - episode 341 reward : 24726.084999366904
+2025-06-11 20:18:45,544 - INFO - Episode 341: Total Reward: 24726.08
+2025-06-11 20:18:45,544 - INFO - episode 342 started
+2025-06-11 20:18:50,393 - INFO - episode 342 reward : 42684.494167148194
+2025-06-11 20:18:50,393 - INFO - Episode 342: Total Reward: 42684.49
+2025-06-11 20:18:50,393 - INFO - episode 343 started
+2025-06-11 20:18:56,044 - INFO - episode 343 reward : 29080.342642185402
+2025-06-11 20:18:56,044 - INFO - Episode 343: Total Reward: 29080.34
+2025-06-11 20:18:56,044 - INFO - episode 344 started
+2025-06-11 20:19:02,060 - INFO - episode 344 reward : 17732.2621181039
+2025-06-11 20:19:02,061 - INFO - Episode 344: Total Reward: 17732.26
+2025-06-11 20:19:02,061 - INFO - episode 345 started
+2025-06-11 20:19:07,126 - INFO - episode 345 reward : 40698.1768240624
+2025-06-11 20:19:07,126 - INFO - Episode 345: Total Reward: 40698.18
+2025-06-11 20:19:07,126 - INFO - episode 346 started
+2025-06-11 20:19:13,509 - INFO - episode 346 reward : 23934.4232773206
+2025-06-11 20:19:13,509 - INFO - Episode 346: Total Reward: 23934.42
+2025-06-11 20:19:13,509 - INFO - episode 347 started
+2025-06-11 20:19:18,859 - INFO - episode 347 reward : 23526.8916288506
+2025-06-11 20:19:18,860 - INFO - Episode 347: Total Reward: 23526.89
+2025-06-11 20:19:18,860 - INFO - episode 348 started
+2025-06-11 20:19:33,908 - INFO - episode 348 reward : -15062.0
+2025-06-11 20:19:33,908 - INFO - Episode 348: Total Reward: -15062.00
+2025-06-11 20:19:33,908 - INFO - episode 349 started
+2025-06-11 20:19:40,291 - INFO - episode 349 reward : 24938.9326937174
+2025-06-11 20:19:40,291 - INFO - Episode 349: Total Reward: 24938.93
+2025-06-11 20:19:40,291 - INFO - episode 350 started
+2025-06-11 20:19:47,325 - INFO - episode 350 reward : 7710.9374311749
+2025-06-11 20:19:47,325 - INFO - Episode 350: Total Reward: 7710.94
+2025-06-11 20:19:47,325 - INFO - episode 351 started
+2025-06-11 20:19:53,524 - INFO - episode 351 reward : 33544.6901117668
+2025-06-11 20:19:53,524 - INFO - Episode 351: Total Reward: 33544.69
+2025-06-11 20:19:53,525 - INFO - episode 352 started
+2025-06-11 20:19:59,024 - INFO - episode 352 reward : 32050.7712889047
+2025-06-11 20:19:59,024 - INFO - Episode 352: Total Reward: 32050.77
+2025-06-11 20:19:59,024 - INFO - episode 353 started
+2025-06-11 20:20:06,574 - INFO - episode 353 reward : 5460.965742015202
+2025-06-11 20:20:06,574 - INFO - Episode 353: Total Reward: 5460.97
+2025-06-11 20:20:06,574 - INFO - episode 354 started
+2025-06-11 20:20:12,640 - INFO - episode 354 reward : 35023.5587692009
+2025-06-11 20:20:12,640 - INFO - Episode 354: Total Reward: 35023.56
+2025-06-11 20:20:12,641 - INFO - episode 355 started
+2025-06-11 20:20:18,590 - INFO - episode 355 reward : 27647.1547479706
+2025-06-11 20:20:18,590 - INFO - Episode 355: Total Reward: 27647.15
+2025-06-11 20:20:18,590 - INFO - episode 356 started
+2025-06-11 20:20:24,441 - INFO - episode 356 reward : 18351.5666407238
+2025-06-11 20:20:24,441 - INFO - Episode 356: Total Reward: 18351.57
+2025-06-11 20:20:24,441 - INFO - episode 357 started
+2025-06-11 20:20:30,474 - INFO - episode 357 reward : 18306.1936863265
+2025-06-11 20:20:30,474 - INFO - Episode 357: Total Reward: 18306.19
+2025-06-11 20:20:30,474 - INFO - episode 358 started
+2025-06-11 20:20:35,891 - INFO - episode 358 reward : 38546.9674133136
+2025-06-11 20:20:35,891 - INFO - Episode 358: Total Reward: 38546.97
+2025-06-11 20:20:35,891 - INFO - episode 359 started
+2025-06-11 20:20:41,757 - INFO - episode 359 reward : 29338.043930345
+2025-06-11 20:20:41,758 - INFO - Episode 359: Total Reward: 29338.04
+2025-06-11 20:20:41,758 - INFO - episode 360 started
+2025-06-11 20:20:49,557 - INFO - episode 360 reward : -5866.7767316151
+2025-06-11 20:20:49,557 - INFO - Episode 360: Total Reward: -5866.78
+2025-06-11 20:20:49,557 - INFO - episode 361 started
+2025-06-11 20:20:55,673 - INFO - episode 361 reward : 32738.1657436517
+2025-06-11 20:20:55,673 - INFO - Episode 361: Total Reward: 32738.17
+2025-06-11 20:20:55,673 - INFO - episode 362 started
+2025-06-11 20:21:01,824 - INFO - episode 362 reward : 26736.280338635202
+2025-06-11 20:21:01,824 - INFO - Episode 362: Total Reward: 26736.28
+2025-06-11 20:21:01,824 - INFO - episode 363 started
+2025-06-11 20:21:09,290 - INFO - episode 363 reward : 4629.248477520099
+2025-06-11 20:21:09,290 - INFO - Episode 363: Total Reward: 4629.25
+2025-06-11 20:21:09,290 - INFO - episode 364 started
+2025-06-11 20:21:14,689 - INFO - episode 364 reward : 37939.0077545863
+2025-06-11 20:21:14,689 - INFO - Episode 364: Total Reward: 37939.01
+2025-06-11 20:21:14,689 - INFO - episode 365 started
+2025-06-11 20:21:20,756 - INFO - episode 365 reward : 26905.8245030158
+2025-06-11 20:21:20,756 - INFO - Episode 365: Total Reward: 26905.82
+2025-06-11 20:21:20,756 - INFO - episode 366 started
+2025-06-11 20:21:28,006 - INFO - episode 366 reward : -478.01798472480004
+2025-06-11 20:21:28,006 - INFO - Episode 366: Total Reward: -478.02
+2025-06-11 20:21:28,006 - INFO - episode 367 started
+2025-06-11 20:21:33,622 - INFO - episode 367 reward : 37149.177836408504
+2025-06-11 20:21:33,622 - INFO - Episode 367: Total Reward: 37149.18
+2025-06-11 20:21:33,622 - INFO - episode 368 started
+2025-06-11 20:21:39,322 - INFO - episode 368 reward : 28305.890563019497
+2025-06-11 20:21:39,322 - INFO - Episode 368: Total Reward: 28305.89
+2025-06-11 20:21:39,322 - INFO - episode 369 started
+2025-06-11 20:21:46,238 - INFO - episode 369 reward : 7878.6078071864995
+2025-06-11 20:21:46,238 - INFO - Episode 369: Total Reward: 7878.61
+2025-06-11 20:21:46,238 - INFO - episode 370 started
+2025-06-11 20:21:51,487 - INFO - episode 370 reward : 40133.1343908075
+2025-06-11 20:21:51,487 - INFO - Episode 370: Total Reward: 40133.13
+2025-06-11 20:21:51,487 - INFO - episode 371 started
+2025-06-11 20:21:58,839 - INFO - episode 371 reward : 17463.813890386802
+2025-06-11 20:21:58,839 - INFO - Episode 371: Total Reward: 17463.81
+2025-06-11 20:21:58,839 - INFO - episode 372 started
+2025-06-11 20:22:04,773 - INFO - episode 372 reward : 18689.633732428803
+2025-06-11 20:22:04,773 - INFO - Episode 372: Total Reward: 18689.63
+2025-06-11 20:22:04,773 - INFO - episode 373 started
+2025-06-11 20:22:10,721 - INFO - episode 373 reward : 35243.6088546946
+2025-06-11 20:22:10,721 - INFO - Episode 373: Total Reward: 35243.61
+2025-06-11 20:22:10,721 - INFO - episode 374 started
+2025-06-11 20:22:17,571 - INFO - episode 374 reward : 19353.6161533956
+2025-06-11 20:22:17,571 - INFO - Episode 374: Total Reward: 19353.62
+2025-06-11 20:22:17,571 - INFO - episode 375 started
+2025-06-11 20:22:24,137 - INFO - episode 375 reward : 12286.3483093023
+2025-06-11 20:22:24,137 - INFO - Episode 375: Total Reward: 12286.35
+2025-06-11 20:22:24,137 - INFO - episode 376 started
+2025-06-11 20:22:30,235 - INFO - episode 376 reward : 33662.0885461924
+2025-06-11 20:22:30,235 - INFO - Episode 376: Total Reward: 33662.09
+2025-06-11 20:22:30,235 - INFO - episode 377 started
+2025-06-11 20:22:37,419 - INFO - episode 377 reward : 14874.5198669314
+2025-06-11 20:22:37,420 - INFO - Episode 377: Total Reward: 14874.52
+2025-06-11 20:22:37,420 - INFO - episode 378 started
+2025-06-11 20:22:52,469 - INFO - episode 378 reward : -60798.0
+2025-06-11 20:22:52,470 - INFO - Episode 378: Total Reward: -60798.00
+2025-06-11 20:22:52,470 - INFO - episode 379 started
+2025-06-11 20:22:58,302 - INFO - episode 379 reward : 35315.5207583459
+2025-06-11 20:22:58,302 - INFO - Episode 379: Total Reward: 35315.52
+2025-06-11 20:22:58,302 - INFO - episode 380 started
+2025-06-11 20:23:04,268 - INFO - episode 380 reward : 27347.800203739098
+2025-06-11 20:23:04,269 - INFO - Episode 380: Total Reward: 27347.80
+2025-06-11 20:23:04,269 - INFO - episode 381 started
+2025-06-11 20:23:10,902 - INFO - episode 381 reward : 14020.5551736254
+2025-06-11 20:23:10,902 - INFO - Episode 381: Total Reward: 14020.56
+2025-06-11 20:23:10,902 - INFO - episode 382 started
+2025-06-11 20:23:17,150 - INFO - episode 382 reward : 33423.7728097054
+2025-06-11 20:23:17,150 - INFO - Episode 382: Total Reward: 33423.77
+2025-06-11 20:23:17,150 - INFO - episode 383 started
+2025-06-11 20:23:24,550 - INFO - episode 383 reward : 18618.945148801402
+2025-06-11 20:23:24,550 - INFO - Episode 383: Total Reward: 18618.95
+2025-06-11 20:23:24,550 - INFO - episode 384 started
+2025-06-11 20:23:31,068 - INFO - episode 384 reward : 12522.1627777003
+2025-06-11 20:23:31,068 - INFO - Episode 384: Total Reward: 12522.16
+2025-06-11 20:23:31,068 - INFO - episode 385 started
+2025-06-11 20:23:46,117 - INFO - episode 385 reward : -11549.0
+2025-06-11 20:23:46,117 - INFO - Episode 385: Total Reward: -11549.00
+2025-06-11 20:23:46,117 - INFO - episode 386 started
+2025-06-11 20:23:52,801 - INFO - episode 386 reward : 20454.6628128222
+2025-06-11 20:23:52,801 - INFO - Episode 386: Total Reward: 20454.66
+2025-06-11 20:23:52,801 - INFO - episode 387 started
+2025-06-11 20:24:00,167 - INFO - episode 387 reward : 6612.927414329401
+2025-06-11 20:24:00,167 - INFO - Episode 387: Total Reward: 6612.93
+2025-06-11 20:24:00,167 - INFO - episode 388 started
+2025-06-11 20:24:07,983 - INFO - episode 388 reward : 25894.541624913298
+2025-06-11 20:24:07,983 - INFO - Episode 388: Total Reward: 25894.54
+2025-06-11 20:24:07,983 - INFO - episode 389 started
+2025-06-11 20:24:14,616 - INFO - episode 389 reward : 22815.555173623397
+2025-06-11 20:24:14,616 - INFO - Episode 389: Total Reward: 22815.56
+2025-06-11 20:24:14,616 - INFO - episode 390 started
+2025-06-11 20:24:21,166 - INFO - episode 390 reward : 12361.7448721882
+2025-06-11 20:24:21,166 - INFO - Episode 390: Total Reward: 12361.74
+2025-06-11 20:24:21,166 - INFO - episode 391 started
+2025-06-11 20:24:27,798 - INFO - episode 391 reward : 30132.9540276447
+2025-06-11 20:24:27,798 - INFO - Episode 391: Total Reward: 30132.95
+2025-06-11 20:24:27,798 - INFO - episode 392 started
+2025-06-11 20:24:33,817 - INFO - episode 392 reward : 25870.871504333
+2025-06-11 20:24:33,817 - INFO - Episode 392: Total Reward: 25870.87
+2025-06-11 20:24:33,817 - INFO - episode 393 started
+2025-06-11 20:24:40,265 - INFO - episode 393 reward : 13430.6060464391
+2025-06-11 20:24:40,266 - INFO - Episode 393: Total Reward: 13430.61
+2025-06-11 20:24:40,266 - INFO - episode 394 started
+2025-06-11 20:24:45,881 - INFO - episode 394 reward : 37047.6481150531
+2025-06-11 20:24:45,881 - INFO - Episode 394: Total Reward: 37047.65
+2025-06-11 20:24:45,881 - INFO - episode 395 started
+2025-06-11 20:24:51,697 - INFO - episode 395 reward : 28763.1238254075
+2025-06-11 20:24:51,698 - INFO - Episode 395: Total Reward: 28763.12
+2025-06-11 20:24:51,698 - INFO - episode 396 started
+2025-06-11 20:24:58,915 - INFO - episode 396 reward : 6779.8313360708
+2025-06-11 20:24:58,915 - INFO - Episode 396: Total Reward: 6779.83
+2025-06-11 20:24:58,915 - INFO - episode 397 started
+2025-06-11 20:25:05,980 - INFO - episode 397 reward : 28379.7148905153
+2025-06-11 20:25:05,980 - INFO - Episode 397: Total Reward: 28379.71
+2025-06-11 20:25:05,980 - INFO - episode 398 started
+2025-06-11 20:25:12,815 - INFO - episode 398 reward : 21415.9518802936
+2025-06-11 20:25:12,815 - INFO - Episode 398: Total Reward: 21415.95
+2025-06-11 20:25:12,815 - INFO - episode 399 started
+2025-06-11 20:25:18,898 - INFO - episode 399 reward : 17491.20230252
+2025-06-11 20:25:18,898 - INFO - Saving model as '64_400'...
+2025-06-11 20:25:18,911 - INFO - Model saved to 'model/model_1f/64_400'
+2025-06-11 20:25:18,912 - INFO - Episode 399: Total Reward: 17491.20
+2025-06-11 20:25:18,912 - INFO - episode 400 started
+2025-06-11 20:25:24,831 - INFO - episode 400 reward : 34901.9348997105
+2025-06-11 20:25:24,831 - INFO - Episode 400: Total Reward: 34901.93
+2025-06-11 20:25:24,831 - INFO - episode 401 started
+2025-06-11 20:25:31,281 - INFO - episode 401 reward : 22883.736912211098
+2025-06-11 20:25:31,281 - INFO - Episode 401: Total Reward: 22883.74
+2025-06-11 20:25:31,281 - INFO - episode 402 started
+2025-06-11 20:25:38,431 - INFO - episode 402 reward : 7723.430830442099
+2025-06-11 20:25:38,431 - INFO - Episode 402: Total Reward: 7723.43
+2025-06-11 20:25:38,431 - INFO - episode 403 started
+2025-06-11 20:25:44,829 - INFO - episode 403 reward : 32110.5358614891
+2025-06-11 20:25:44,830 - INFO - Episode 403: Total Reward: 32110.54
+2025-06-11 20:25:44,830 - INFO - episode 404 started
+2025-06-11 20:25:50,929 - INFO - episode 404 reward : 24969.642424849302
+2025-06-11 20:25:50,929 - INFO - Episode 404: Total Reward: 24969.64
+2025-06-11 20:25:50,929 - INFO - episode 405 started
+2025-06-11 20:25:56,812 - INFO - episode 405 reward : 20062.135565602803
+2025-06-11 20:25:56,813 - INFO - Episode 405: Total Reward: 20062.14
+2025-06-11 20:25:56,813 - INFO - episode 406 started
+2025-06-11 20:26:02,045 - INFO - episode 406 reward : 39589.1951737668
+2025-06-11 20:26:02,045 - INFO - Episode 406: Total Reward: 39589.20
+2025-06-11 20:26:02,045 - INFO - episode 407 started
+2025-06-11 20:26:09,929 - INFO - episode 407 reward : 14482.2218299897
+2025-06-11 20:26:09,929 - INFO - Episode 407: Total Reward: 14482.22
+2025-06-11 20:26:09,929 - INFO - episode 408 started
+2025-06-11 20:26:15,961 - INFO - episode 408 reward : 26204.3271128431
+2025-06-11 20:26:15,961 - INFO - Episode 408: Total Reward: 26204.33
+2025-06-11 20:26:15,961 - INFO - episode 409 started
+2025-06-11 20:26:23,148 - INFO - episode 409 reward : 4631.163349417
+2025-06-11 20:26:23,148 - INFO - Episode 409: Total Reward: 4631.16
+2025-06-11 20:26:23,148 - INFO - episode 410 started
+2025-06-11 20:26:29,097 - INFO - episode 410 reward : 34727.4306010245
+2025-06-11 20:26:29,097 - INFO - Episode 410: Total Reward: 34727.43
+2025-06-11 20:26:29,097 - INFO - episode 411 started
+2025-06-11 20:26:35,030 - INFO - episode 411 reward : 28551.8755446445
+2025-06-11 20:26:35,031 - INFO - Episode 411: Total Reward: 28551.88
+2025-06-11 20:26:35,031 - INFO - episode 412 started
+2025-06-11 20:26:42,482 - INFO - episode 412 reward : 2993.1262309711
+2025-06-11 20:26:42,482 - INFO - Episode 412: Total Reward: 2993.13
+2025-06-11 20:26:42,482 - INFO - episode 413 started
+2025-06-11 20:26:48,798 - INFO - episode 413 reward : 33586.028989006096
+2025-06-11 20:26:48,798 - INFO - Episode 413: Total Reward: 33586.03
+2025-06-11 20:26:48,798 - INFO - episode 414 started
+2025-06-11 20:26:55,880 - INFO - episode 414 reward : 18299.0154421959
+2025-06-11 20:26:55,880 - INFO - Episode 414: Total Reward: 18299.02
+2025-06-11 20:26:55,880 - INFO - episode 415 started
+2025-06-11 20:27:02,297 - INFO - episode 415 reward : 15318.3065899619
+2025-06-11 20:27:02,297 - INFO - Episode 415: Total Reward: 15318.31
+2025-06-11 20:27:02,297 - INFO - episode 416 started
+2025-06-11 20:27:08,263 - INFO - episode 416 reward : 34548.495409050796
+2025-06-11 20:27:08,263 - INFO - Episode 416: Total Reward: 34548.50
+2025-06-11 20:27:08,263 - INFO - episode 417 started
+2025-06-11 20:27:14,746 - INFO - episode 417 reward : 23561.6710502044
+2025-06-11 20:27:14,747 - INFO - Episode 417: Total Reward: 23561.67
+2025-06-11 20:27:14,747 - INFO - episode 418 started
+2025-06-11 20:27:20,814 - INFO - episode 418 reward : 15272.0637759505
+2025-06-11 20:27:20,814 - INFO - Episode 418: Total Reward: 15272.06
+2025-06-11 20:27:20,814 - INFO - episode 419 started
+2025-06-11 20:27:26,028 - INFO - episode 419 reward : 40342.181693867504
+2025-06-11 20:27:26,028 - INFO - Episode 419: Total Reward: 40342.18
+2025-06-11 20:27:26,028 - INFO - episode 420 started
+2025-06-11 20:27:33,728 - INFO - episode 420 reward : 15264.5808488156
+2025-06-11 20:27:33,728 - INFO - Episode 420: Total Reward: 15264.58
+2025-06-11 20:27:33,728 - INFO - episode 421 started
+2025-06-11 20:27:41,179 - INFO - episode 421 reward : 3480.9427950559
+2025-06-11 20:27:41,179 - INFO - Episode 421: Total Reward: 3480.94
+2025-06-11 20:27:41,179 - INFO - episode 422 started
+2025-06-11 20:27:47,112 - INFO - episode 422 reward : 35056.6337324261
+2025-06-11 20:27:47,112 - INFO - Episode 422: Total Reward: 35056.63
+2025-06-11 20:27:47,112 - INFO - episode 423 started
+2025-06-11 20:27:54,029 - INFO - episode 423 reward : 19487.6078071856
+2025-06-11 20:27:54,030 - INFO - Episode 423: Total Reward: 19487.61
+2025-06-11 20:27:54,030 - INFO - episode 424 started
+2025-06-11 20:28:02,544 - INFO - episode 424 reward : -5398.943113792799
+2025-06-11 20:28:02,544 - INFO - Episode 424: Total Reward: -5398.94
+2025-06-11 20:28:02,544 - INFO - episode 425 started
+2025-06-11 20:28:08,994 - INFO - episode 425 reward : 32459.8692971056
+2025-06-11 20:28:08,994 - INFO - Episode 425: Total Reward: 32459.87
+2025-06-11 20:28:08,994 - INFO - episode 426 started
+2025-06-11 20:28:15,060 - INFO - episode 426 reward : 25169.3185790824
+2025-06-11 20:28:15,060 - INFO - Episode 426: Total Reward: 25169.32
+2025-06-11 20:28:15,060 - INFO - episode 427 started
+2025-06-11 20:28:21,677 - INFO - episode 427 reward : 12653.7402509005
+2025-06-11 20:28:21,678 - INFO - Episode 427: Total Reward: 12653.74
+2025-06-11 20:28:21,678 - INFO - episode 428 started
+2025-06-11 20:28:27,759 - INFO - episode 428 reward : 34291.9484092976
+2025-06-11 20:28:27,760 - INFO - Episode 428: Total Reward: 34291.95
+2025-06-11 20:28:27,760 - INFO - episode 429 started
+2025-06-11 20:28:34,227 - INFO - episode 429 reward : 22078.351578609603
+2025-06-11 20:28:34,227 - INFO - Episode 429: Total Reward: 22078.35
+2025-06-11 20:28:34,227 - INFO - episode 430 started
+2025-06-11 20:28:40,377 - INFO - episode 430 reward : 15944.9664670525
+2025-06-11 20:28:40,377 - INFO - Episode 430: Total Reward: 15944.97
+2025-06-11 20:28:40,377 - INFO - episode 431 started
+2025-06-11 20:28:45,626 - INFO - episode 431 reward : 39851.5025333827
+2025-06-11 20:28:45,626 - INFO - Episode 431: Total Reward: 39851.50
+2025-06-11 20:28:45,626 - INFO - episode 432 started
+2025-06-11 20:28:52,176 - INFO - episode 432 reward : 23026.9413814679
+2025-06-11 20:28:52,176 - INFO - Episode 432: Total Reward: 23026.94
+2025-06-11 20:28:52,176 - INFO - episode 433 started
+2025-06-11 20:29:00,609 - INFO - episode 433 reward : -1288.8519794027998
+2025-06-11 20:29:00,609 - INFO - Episode 433: Total Reward: -1288.85
+2025-06-11 20:29:00,609 - INFO - episode 434 started
+2025-06-11 20:29:05,074 - INFO - episode 434 reward : 46270.5906420562
+2025-06-11 20:29:05,075 - INFO - Episode 434: Total Reward: 46270.59
+2025-06-11 20:29:05,075 - INFO - episode 435 started
+2025-06-11 20:29:11,141 - INFO - episode 435 reward : 26187.814481791298
+2025-06-11 20:29:11,141 - INFO - Episode 435: Total Reward: 26187.81
+2025-06-11 20:29:11,142 - INFO - episode 436 started
+2025-06-11 20:29:17,558 - INFO - episode 436 reward : 11101.390008009
+2025-06-11 20:29:17,558 - INFO - Episode 436: Total Reward: 11101.39
+2025-06-11 20:29:17,558 - INFO - episode 437 started
+2025-06-11 20:29:24,107 - INFO - episode 437 reward : 31590.0126004624
+2025-06-11 20:29:24,107 - INFO - Episode 437: Total Reward: 31590.01
+2025-06-11 20:29:24,107 - INFO - episode 438 started
+2025-06-11 20:29:31,007 - INFO - episode 438 reward : 19869.3092722067
+2025-06-11 20:29:31,007 - INFO - Episode 438: Total Reward: 19869.31
+2025-06-11 20:29:31,007 - INFO - episode 439 started
+2025-06-11 20:29:37,691 - INFO - episode 439 reward : 13013.3916268594
+2025-06-11 20:29:37,692 - INFO - Episode 439: Total Reward: 13013.39
+2025-06-11 20:29:37,692 - INFO - episode 440 started
+2025-06-11 20:29:43,907 - INFO - episode 440 reward : 33345.859512208204
+2025-06-11 20:29:43,907 - INFO - Episode 440: Total Reward: 33345.86
+2025-06-11 20:29:43,907 - INFO - episode 441 started
+2025-06-11 20:29:51,673 - INFO - episode 441 reward : 12029.2672379699
+2025-06-11 20:29:51,673 - INFO - Episode 441: Total Reward: 12029.27
+2025-06-11 20:29:51,673 - INFO - episode 442 started
+2025-06-11 20:30:00,058 - INFO - episode 442 reward : -15162.3995200954
+2025-06-11 20:30:00,058 - INFO - Episode 442: Total Reward: -15162.40
+2025-06-11 20:30:00,058 - INFO - episode 443 started
+2025-06-11 20:30:05,422 - INFO - episode 443 reward : 39112.156099894695
+2025-06-11 20:30:05,422 - INFO - Episode 443: Total Reward: 39112.16
+2025-06-11 20:30:05,422 - INFO - episode 444 started
+2025-06-11 20:30:12,772 - INFO - episode 444 reward : 16027.946840820301
+2025-06-11 20:30:12,772 - INFO - Episode 444: Total Reward: 16027.95
+2025-06-11 20:30:12,772 - INFO - episode 445 started
+2025-06-11 20:30:20,690 - INFO - episode 445 reward : -681.2049688105017
+2025-06-11 20:30:20,690 - INFO - Episode 445: Total Reward: -681.20
+2025-06-11 20:30:20,691 - INFO - episode 446 started
+2025-06-11 20:30:26,871 - INFO - episode 446 reward : 33472.7949633469
+2025-06-11 20:30:26,871 - INFO - Episode 446: Total Reward: 33472.79
+2025-06-11 20:30:26,871 - INFO - episode 447 started
+2025-06-11 20:30:32,655 - INFO - episode 447 reward : 28152.948271624202
+2025-06-11 20:30:32,655 - INFO - Episode 447: Total Reward: 28152.95
+2025-06-11 20:30:32,655 - INFO - episode 448 started
+2025-06-11 20:30:38,472 - INFO - episode 448 reward : 16693.1238254089
+2025-06-11 20:30:38,472 - INFO - Episode 448: Total Reward: 16693.12
+2025-06-11 20:30:38,473 - INFO - episode 449 started
+2025-06-11 20:30:46,287 - INFO - episode 449 reward : 25589.2348292772
+2025-06-11 20:30:46,287 - INFO - Episode 449: Total Reward: 25589.23
+2025-06-11 20:30:46,287 - INFO - episode 450 started
+2025-06-11 20:30:52,821 - INFO - episode 450 reward : 20764.3410719756
+2025-06-11 20:30:52,821 - INFO - Episode 450: Total Reward: 20764.34
+2025-06-11 20:30:52,821 - INFO - episode 451 started
+2025-06-11 20:31:00,504 - INFO - episode 451 reward : 1211.763851936401
+2025-06-11 20:31:00,505 - INFO - Episode 451: Total Reward: 1211.76
+2025-06-11 20:31:00,505 - INFO - episode 452 started
+2025-06-11 20:31:06,571 - INFO - episode 452 reward : 33577.824503017
+2025-06-11 20:31:06,571 - INFO - Episode 452: Total Reward: 33577.82
+2025-06-11 20:31:06,571 - INFO - episode 453 started
+2025-06-11 20:31:13,137 - INFO - episode 453 reward : 20351.3009138626
+2025-06-11 20:31:13,137 - INFO - Episode 453: Total Reward: 20351.30
+2025-06-11 20:31:13,137 - INFO - episode 454 started
+2025-06-11 20:31:19,287 - INFO - episode 454 reward : 18220.2952444941
+2025-06-11 20:31:19,287 - INFO - Episode 454: Total Reward: 18220.30
+2025-06-11 20:31:19,288 - INFO - episode 455 started
+2025-06-11 20:31:24,573 - INFO - episode 455 reward : 39158.9140853312
+2025-06-11 20:31:24,573 - INFO - Episode 455: Total Reward: 39158.91
+2025-06-11 20:31:24,573 - INFO - episode 456 started
+2025-06-11 20:31:30,654 - INFO - episode 456 reward : 24280.3897104825
+2025-06-11 20:31:30,654 - INFO - Episode 456: Total Reward: 24280.39
+2025-06-11 20:31:30,654 - INFO - episode 457 started
+2025-06-11 20:31:36,921 - INFO - episode 457 reward : 15249.2479694307
+2025-06-11 20:31:36,921 - INFO - Episode 457: Total Reward: 15249.25
+2025-06-11 20:31:36,921 - INFO - episode 458 started
+2025-06-11 20:31:44,053 - INFO - episode 458 reward : 28348.8496291583
+2025-06-11 20:31:44,053 - INFO - Episode 458: Total Reward: 28348.85
+2025-06-11 20:31:44,053 - INFO - episode 459 started
+2025-06-11 20:31:49,186 - INFO - episode 459 reward : 40723.9735531236
+2025-06-11 20:31:49,186 - INFO - Episode 459: Total Reward: 40723.97
+2025-06-11 20:31:49,186 - INFO - episode 460 started
+2025-06-11 20:31:55,088 - INFO - episode 460 reward : 27144.8279253356
+2025-06-11 20:31:55,088 - INFO - Episode 460: Total Reward: 27144.83
+2025-06-11 20:31:55,088 - INFO - episode 461 started
+2025-06-11 20:32:03,338 - INFO - episode 461 reward : -99.92145998809974
+2025-06-11 20:32:03,338 - INFO - Episode 461: Total Reward: -99.92
+2025-06-11 20:32:03,338 - INFO - episode 462 started
+2025-06-11 20:32:09,504 - INFO - episode 462 reward : 32695.801690633398
+2025-06-11 20:32:09,504 - INFO - Episode 462: Total Reward: 32695.80
+2025-06-11 20:32:09,504 - INFO - episode 463 started
+2025-06-11 20:32:17,604 - INFO - episode 463 reward : 12543.3062519051
+2025-06-11 20:32:17,604 - INFO - Episode 463: Total Reward: 12543.31
+2025-06-11 20:32:17,604 - INFO - episode 464 started
+2025-06-11 20:32:26,703 - INFO - episode 464 reward : -3933.1478902528997
+2025-06-11 20:32:26,703 - INFO - Episode 464: Total Reward: -3933.15
+2025-06-11 20:32:26,703 - INFO - episode 465 started
+2025-06-11 20:32:32,953 - INFO - episode 465 reward : 33273.3596428391
+2025-06-11 20:32:32,953 - INFO - Episode 465: Total Reward: 33273.36
+2025-06-11 20:32:32,953 - INFO - episode 466 started
+2025-06-11 20:32:39,586 - INFO - episode 466 reward : 21391.6482230821
+2025-06-11 20:32:39,586 - INFO - Episode 466: Total Reward: 21391.65
+2025-06-11 20:32:39,586 - INFO - episode 467 started
+2025-06-11 20:32:45,519 - INFO - episode 467 reward : 20157.633732428803
+2025-06-11 20:32:45,519 - INFO - Episode 467: Total Reward: 20157.63
+2025-06-11 20:32:45,519 - INFO - episode 468 started
+2025-06-11 20:32:51,636 - INFO - episode 468 reward : 33827.748267375995
+2025-06-11 20:32:51,636 - INFO - Episode 468: Total Reward: 33827.75
+2025-06-11 20:32:51,636 - INFO - episode 469 started
+2025-06-11 20:33:06,685 - INFO - episode 469 reward : -32160.0
+2025-06-11 20:33:06,685 - INFO - Episode 469: Total Reward: -32160.00
+2025-06-11 20:33:06,685 - INFO - episode 470 started
+2025-06-11 20:33:13,835 - INFO - episode 470 reward : 7461.430830442099
+2025-06-11 20:33:13,835 - INFO - Episode 470: Total Reward: 7461.43
+2025-06-11 20:33:13,835 - INFO - episode 471 started
+2025-06-11 20:33:18,784 - INFO - episode 471 reward : 43030.6034140627
+2025-06-11 20:33:18,784 - INFO - Episode 471: Total Reward: 43030.60
+2025-06-11 20:33:18,784 - INFO - episode 472 started
+2025-06-11 20:33:24,751 - INFO - episode 472 reward : 26891.800203739098
+2025-06-11 20:33:24,751 - INFO - Episode 472: Total Reward: 26891.80
+2025-06-11 20:33:24,751 - INFO - episode 473 started
+2025-06-11 20:33:31,635 - INFO - episode 473 reward : 6862.4003830702
+2025-06-11 20:33:31,635 - INFO - Episode 473: Total Reward: 6862.40
+2025-06-11 20:33:31,635 - INFO - episode 474 started
+2025-06-11 20:33:37,451 - INFO - episode 474 reward : 36554.1166019527
+2025-06-11 20:33:37,451 - INFO - Episode 474: Total Reward: 36554.12
+2025-06-11 20:33:37,451 - INFO - episode 475 started
+2025-06-11 20:33:52,267 - INFO - episode 475 reward : -14166.906535560769
+2025-06-11 20:33:52,267 - INFO - Episode 475: Total Reward: -14166.91
+2025-06-11 20:33:52,267 - INFO - episode 476 started
+2025-06-11 20:34:02,451 - INFO - episode 476 reward : -11137.869593094401
+2025-06-11 20:34:02,451 - INFO - Episode 476: Total Reward: -11137.87
+2025-06-11 20:34:02,451 - INFO - episode 477 started
+2025-06-11 20:34:08,832 - INFO - episode 477 reward : 32954.8715343161
+2025-06-11 20:34:08,832 - INFO - Episode 477: Total Reward: 32954.87
+2025-06-11 20:34:08,832 - INFO - episode 478 started
+2025-06-11 20:34:23,883 - INFO - episode 478 reward : -24051.0
+2025-06-11 20:34:23,883 - INFO - Episode 478: Total Reward: -24051.00
+2025-06-11 20:34:23,883 - INFO - episode 479 started
+2025-06-11 20:34:30,699 - INFO - episode 479 reward : 9018.8072266911
+2025-06-11 20:34:30,699 - INFO - Episode 479: Total Reward: 9018.81
+2025-06-11 20:34:30,699 - INFO - episode 480 started
+2025-06-11 20:34:37,198 - INFO - episode 480 reward : 31343.7998022416
+2025-06-11 20:34:37,198 - INFO - Episode 480: Total Reward: 31343.80
+2025-06-11 20:34:37,198 - INFO - episode 481 started
+2025-06-11 20:34:43,047 - INFO - episode 481 reward : 27631.519404186198
+2025-06-11 20:34:43,047 - INFO - Episode 481: Total Reward: 27631.52
+2025-06-11 20:34:43,047 - INFO - episode 482 started
+2025-06-11 20:34:48,548 - INFO - episode 482 reward : 23232.7712889032
+2025-06-11 20:34:48,548 - INFO - Episode 482: Total Reward: 23232.77
+2025-06-11 20:34:48,548 - INFO - episode 483 started
+2025-06-11 20:34:53,247 - INFO - episode 483 reward : 44429.9931937957
+2025-06-11 20:34:53,247 - INFO - Episode 483: Total Reward: 44429.99
+2025-06-11 20:34:53,247 - INFO - episode 484 started
+2025-06-11 20:35:07,480 - INFO - episode 484 reward : -9544.534765875182
+2025-06-11 20:35:07,480 - INFO - Episode 484: Total Reward: -9544.53
+2025-06-11 20:35:07,480 - INFO - episode 485 started
+2025-06-11 20:35:14,781 - INFO - episode 485 reward : 6441.037872495401
+2025-06-11 20:35:14,781 - INFO - Episode 485: Total Reward: 6441.04
+2025-06-11 20:35:14,781 - INFO - episode 486 started
+2025-06-11 20:35:21,130 - INFO - episode 486 reward : 32590.795939203
+2025-06-11 20:35:21,130 - INFO - Episode 486: Total Reward: 32590.80
+2025-06-11 20:35:21,130 - INFO - episode 487 started
+2025-06-11 20:35:28,147 - INFO - episode 487 reward : 20197.712590616902
+2025-06-11 20:35:28,147 - INFO - Episode 487: Total Reward: 20197.71
+2025-06-11 20:35:28,147 - INFO - episode 488 started
+2025-06-11 20:35:33,934 - INFO - episode 488 reward : 19730.0489321478
+2025-06-11 20:35:33,934 - INFO - Episode 488: Total Reward: 19730.05
+2025-06-11 20:35:33,934 - INFO - episode 489 started
+2025-06-11 20:35:41,650 - INFO - episode 489 reward : 26028.8714580916
+2025-06-11 20:35:41,650 - INFO - Episode 489: Total Reward: 26028.87
+2025-06-11 20:35:41,650 - INFO - episode 490 started
+2025-06-11 20:35:46,967 - INFO - episode 490 reward : 31885.0119419356
+2025-06-11 20:35:46,967 - INFO - Episode 490: Total Reward: 31885.01
+2025-06-11 20:35:46,967 - INFO - episode 491 started
+2025-06-11 20:35:55,217 - INFO - episode 491 reward : -2320.4733894658
+2025-06-11 20:35:55,217 - INFO - Episode 491: Total Reward: -2320.47
+2025-06-11 20:35:55,217 - INFO - episode 492 started
+2025-06-11 20:36:00,765 - INFO - episode 492 reward : 37474.611185261194
+2025-06-11 20:36:00,765 - INFO - Episode 492: Total Reward: 37474.61
+2025-06-11 20:36:00,765 - INFO - episode 493 started
+2025-06-11 20:36:07,065 - INFO - episode 493 reward : 23075.831102083597
+2025-06-11 20:36:07,065 - INFO - Episode 493: Total Reward: 23075.83
+2025-06-11 20:36:07,065 - INFO - episode 494 started
+2025-06-11 20:36:18,766 - INFO - episode 494 reward : -27300.802063615272
+2025-06-11 20:36:18,766 - INFO - Episode 494: Total Reward: -27300.80
+2025-06-11 20:36:18,766 - INFO - episode 495 started
+2025-06-11 20:36:24,731 - INFO - episode 495 reward : 34438.8002037391
+2025-06-11 20:36:24,731 - INFO - Episode 495: Total Reward: 34438.80
+2025-06-11 20:36:24,731 - INFO - episode 496 started
+2025-06-11 20:36:39,781 - INFO - episode 496 reward : -31691.0
+2025-06-11 20:36:39,781 - INFO - Episode 496: Total Reward: -31691.00
+2025-06-11 20:36:39,781 - INFO - episode 497 started
+2025-06-11 20:36:47,098 - INFO - episode 497 reward : 3743.779277464
+2025-06-11 20:36:47,098 - INFO - Episode 497: Total Reward: 3743.78
+2025-06-11 20:36:47,099 - INFO - episode 498 started
+2025-06-11 20:36:53,663 - INFO - episode 498 reward : 30450.0444172323
+2025-06-11 20:36:53,663 - INFO - Episode 498: Total Reward: 30450.04
+2025-06-11 20:36:53,663 - INFO - episode 499 started
+2025-06-11 20:36:59,448 - INFO - episode 499 reward : 28434.9870988404
+2025-06-11 20:36:59,448 - INFO - Saving model as '64_500'...
+2025-06-11 20:36:59,460 - INFO - Model saved to 'model/model_1f/64_500'
+2025-06-11 20:36:59,460 - INFO - Episode 499: Total Reward: 28434.99
+2025-06-11 20:36:59,460 - INFO - episode 500 started
+2025-06-11 20:37:07,530 - INFO - episode 500 reward : -839.511145193801
+2025-06-11 20:37:07,530 - INFO - Episode 500: Total Reward: -839.51
+2025-06-11 20:37:07,530 - INFO - episode 501 started
+2025-06-11 20:37:13,196 - INFO - episode 501 reward : 36894.3075720279
+2025-06-11 20:37:13,196 - INFO - Episode 501: Total Reward: 36894.31
+2025-06-11 20:37:13,196 - INFO - episode 502 started
+2025-06-11 20:37:20,796 - INFO - episode 502 reward : 17540.0560791209
+2025-06-11 20:37:20,796 - INFO - Episode 502: Total Reward: 17540.06
+2025-06-11 20:37:20,796 - INFO - episode 503 started
+2025-06-11 20:37:35,862 - INFO - episode 503 reward : -62120.0
+2025-06-11 20:37:35,862 - INFO - Episode 503: Total Reward: -62120.00
+2025-06-11 20:37:35,862 - INFO - episode 504 started
+2025-06-11 20:37:42,494 - INFO - episode 504 reward : 30216.555173623397
+2025-06-11 20:37:42,494 - INFO - Episode 504: Total Reward: 30216.56
+2025-06-11 20:37:42,494 - INFO - episode 505 started
+2025-06-11 20:37:48,262 - INFO - episode 505 reward : 27392.3660314599
+2025-06-11 20:37:48,262 - INFO - Episode 505: Total Reward: 27392.37
+2025-06-11 20:37:48,262 - INFO - episode 506 started
+2025-06-11 20:38:03,311 - INFO - episode 506 reward : -50464.0
+2025-06-11 20:38:03,311 - INFO - Episode 506: Total Reward: -50464.00
+2025-06-11 20:38:03,311 - INFO - episode 507 started
+2025-06-11 20:38:08,744 - INFO - episode 507 reward : 38245.191933745504
+2025-06-11 20:38:08,744 - INFO - Episode 507: Total Reward: 38245.19
+2025-06-11 20:38:08,744 - INFO - episode 508 started
+2025-06-11 20:38:15,860 - INFO - episode 508 reward : 19239.5923747283
+2025-06-11 20:38:15,860 - INFO - Episode 508: Total Reward: 19239.59
+2025-06-11 20:38:15,860 - INFO - episode 509 started
+2025-06-11 20:38:24,461 - INFO - episode 509 reward : -5564.8556529122
+2025-06-11 20:38:24,461 - INFO - Episode 509: Total Reward: -5564.86
+2025-06-11 20:38:24,461 - INFO - episode 510 started
+2025-06-11 20:38:32,460 - INFO - episode 510 reward : 3361.3924285168996
+2025-06-11 20:38:32,460 - INFO - Episode 510: Total Reward: 3361.39
+2025-06-11 20:38:32,460 - INFO - episode 511 started
+2025-06-11 20:38:38,526 - INFO - episode 511 reward : 34326.6500328241
+2025-06-11 20:38:38,526 - INFO - Episode 511: Total Reward: 34326.65
+2025-06-11 20:38:38,526 - INFO - episode 512 started
+2025-06-11 20:38:53,577 - INFO - episode 512 reward : -37607.0
+2025-06-11 20:38:53,577 - INFO - Episode 512: Total Reward: -37607.00
+2025-06-11 20:38:53,577 - INFO - episode 513 started
+2025-06-11 20:39:08,627 - INFO - episode 513 reward : -82600.0
+2025-06-11 20:39:08,627 - INFO - Episode 513: Total Reward: -82600.00
+2025-06-11 20:39:08,628 - INFO - episode 514 started
+2025-06-11 20:39:16,758 - INFO - episode 514 reward : 24633.2688476345
+2025-06-11 20:39:16,758 - INFO - Episode 514: Total Reward: 24633.27
+2025-06-11 20:39:16,758 - INFO - episode 515 started
+2025-06-11 20:39:31,810 - INFO - episode 515 reward : -57604.0
+2025-06-11 20:39:31,810 - INFO - Episode 515: Total Reward: -57604.00
+2025-06-11 20:39:31,810 - INFO - episode 516 started
+2025-06-11 20:39:46,877 - INFO - episode 516 reward : -92174.0
+2025-06-11 20:39:46,877 - INFO - Episode 516: Total Reward: -92174.00
+2025-06-11 20:39:46,877 - INFO - episode 517 started
+2025-06-11 20:40:01,942 - INFO - episode 517 reward : -12225.0
+2025-06-11 20:40:01,942 - INFO - Episode 517: Total Reward: -12225.00
+2025-06-11 20:40:01,942 - INFO - episode 518 started
+2025-06-11 20:40:08,976 - INFO - episode 518 reward : 18186.0660300388
+2025-06-11 20:40:08,976 - INFO - Episode 518: Total Reward: 18186.07
+2025-06-11 20:40:08,976 - INFO - episode 519 started
+2025-06-11 20:40:24,026 - INFO - episode 519 reward : -69709.0
+2025-06-11 20:40:24,026 - INFO - Episode 519: Total Reward: -69709.00
+2025-06-11 20:40:24,026 - INFO - episode 520 started
+2025-06-11 20:40:32,559 - INFO - episode 520 reward : 23285.5988573648
+2025-06-11 20:40:32,560 - INFO - Episode 520: Total Reward: 23285.60
+2025-06-11 20:40:32,560 - INFO - episode 521 started
+2025-06-11 20:40:39,014 - INFO - episode 521 reward : 23825.606046439098
+2025-06-11 20:40:39,015 - INFO - Episode 521: Total Reward: 23825.61
+2025-06-11 20:40:39,015 - INFO - episode 522 started
+2025-06-11 20:40:54,064 - INFO - episode 522 reward : -68097.0
+2025-06-11 20:40:54,064 - INFO - Episode 522: Total Reward: -68097.00
+2025-06-11 20:40:54,064 - INFO - episode 523 started
+2025-06-11 20:41:09,113 - INFO - episode 523 reward : -22370.0
+2025-06-11 20:41:09,113 - INFO - Episode 523: Total Reward: -22370.00
+2025-06-11 20:41:09,113 - INFO - episode 524 started
+2025-06-11 20:41:16,495 - INFO - episode 524 reward : 15542.0061898586
+2025-06-11 20:41:16,496 - INFO - Episode 524: Total Reward: 15542.01
+2025-06-11 20:41:16,496 - INFO - episode 525 started
+2025-06-11 20:41:31,545 - INFO - episode 525 reward : -70939.0
+2025-06-11 20:41:31,545 - INFO - Episode 525: Total Reward: -70939.00
+2025-06-11 20:41:31,545 - INFO - episode 526 started
+2025-06-11 20:41:46,594 - INFO - episode 526 reward : -11072.0
+2025-06-11 20:41:46,594 - INFO - Episode 526: Total Reward: -11072.00
+2025-06-11 20:41:46,594 - INFO - episode 527 started
+2025-06-11 20:41:52,577 - INFO - episode 527 reward : 27122.4364548
+2025-06-11 20:41:52,577 - INFO - Episode 527: Total Reward: 27122.44
+2025-06-11 20:41:52,577 - INFO - episode 528 started
+2025-06-11 20:42:07,629 - INFO - episode 528 reward : -93802.0
+2025-06-11 20:42:07,629 - INFO - Episode 528: Total Reward: -93802.00
+2025-06-11 20:42:07,629 - INFO - episode 529 started
+2025-06-11 20:42:22,676 - INFO - episode 529 reward : -28798.0
+2025-06-11 20:42:22,676 - INFO - Episode 529: Total Reward: -28798.00
+2025-06-11 20:42:22,676 - INFO - episode 530 started
+2025-06-11 20:42:37,727 - INFO - episode 530 reward : -39444.0
+2025-06-11 20:42:37,727 - INFO - Episode 530: Total Reward: -39444.00
+2025-06-11 20:42:37,727 - INFO - episode 531 started
+2025-06-11 20:42:52,777 - INFO - episode 531 reward : -68187.0
+2025-06-11 20:42:52,777 - INFO - Episode 531: Total Reward: -68187.00
+2025-06-11 20:42:52,777 - INFO - episode 532 started
+2025-06-11 20:43:07,824 - INFO - episode 532 reward : -23945.0
+2025-06-11 20:43:07,824 - INFO - Episode 532: Total Reward: -23945.00
+2025-06-11 20:43:07,825 - INFO - episode 533 started
+2025-06-11 20:43:22,875 - INFO - episode 533 reward : -56716.0
+2025-06-11 20:43:22,875 - INFO - Episode 533: Total Reward: -56716.00
+2025-06-11 20:43:22,875 - INFO - episode 534 started
+2025-06-11 20:43:37,923 - INFO - episode 534 reward : -83021.0
+2025-06-11 20:43:37,923 - INFO - Episode 534: Total Reward: -83021.00
+2025-06-11 20:43:37,923 - INFO - episode 535 started
+2025-06-11 20:43:43,973 - INFO - episode 535 reward : 34814.7055697892
+2025-06-11 20:43:43,973 - INFO - Episode 535: Total Reward: 34814.71
+2025-06-11 20:43:43,973 - INFO - episode 536 started
+2025-06-11 20:43:59,023 - INFO - episode 536 reward : -30081.0
+2025-06-11 20:43:59,023 - INFO - Episode 536: Total Reward: -30081.00
+2025-06-11 20:43:59,023 - INFO - episode 537 started
+2025-06-11 20:44:14,072 - INFO - episode 537 reward : -78218.0
+2025-06-11 20:44:14,072 - INFO - Episode 537: Total Reward: -78218.00
+2025-06-11 20:44:14,072 - INFO - episode 538 started
+2025-06-11 20:44:29,137 - INFO - episode 538 reward : -19172.0
+2025-06-11 20:44:29,138 - INFO - Episode 538: Total Reward: -19172.00
+2025-06-11 20:44:29,138 - INFO - episode 539 started
+2025-06-11 20:44:44,188 - INFO - episode 539 reward : -61746.0
+2025-06-11 20:44:44,188 - INFO - Episode 539: Total Reward: -61746.00
+2025-06-11 20:44:44,188 - INFO - episode 540 started
+2025-06-11 20:44:59,241 - INFO - episode 540 reward : -86679.0
+2025-06-11 20:44:59,241 - INFO - Episode 540: Total Reward: -86679.00
+2025-06-11 20:44:59,241 - INFO - episode 541 started
+2025-06-11 20:45:05,222 - INFO - episode 541 reward : 34683.7617858062
+2025-06-11 20:45:05,222 - INFO - Episode 541: Total Reward: 34683.76
+2025-06-11 20:45:05,222 - INFO - episode 542 started
+2025-06-11 20:45:20,272 - INFO - episode 542 reward : -58546.0
+2025-06-11 20:45:20,272 - INFO - Episode 542: Total Reward: -58546.00
+2025-06-11 20:45:20,272 - INFO - episode 543 started
+2025-06-11 20:45:27,338 - INFO - episode 543 reward : 5938.766388374199
+2025-06-11 20:45:27,339 - INFO - Episode 543: Total Reward: 5938.77
+2025-06-11 20:45:27,339 - INFO - episode 544 started
+2025-06-11 20:45:42,404 - INFO - episode 544 reward : -11089.0
+2025-06-11 20:45:42,404 - INFO - Episode 544: Total Reward: -11089.00
+2025-06-11 20:45:42,404 - INFO - episode 545 started
+2025-06-11 20:45:57,470 - INFO - episode 545 reward : -52462.0
+2025-06-11 20:45:57,470 - INFO - Episode 545: Total Reward: -52462.00
+2025-06-11 20:45:57,470 - INFO - episode 546 started
+2025-06-11 20:46:12,520 - INFO - episode 546 reward : -79585.0
+2025-06-11 20:46:12,520 - INFO - Episode 546: Total Reward: -79585.00
+2025-06-11 20:46:12,520 - INFO - episode 547 started
+2025-06-11 20:46:27,568 - INFO - episode 547 reward : -14327.0
+2025-06-11 20:46:27,568 - INFO - Episode 547: Total Reward: -14327.00
+2025-06-11 20:46:27,568 - INFO - episode 548 started
+2025-06-11 20:46:42,618 - INFO - episode 548 reward : -61413.0
+2025-06-11 20:46:42,619 - INFO - Episode 548: Total Reward: -61413.00
+2025-06-11 20:46:42,619 - INFO - episode 549 started
+2025-06-11 20:46:57,667 - INFO - episode 549 reward : -90871.0
+2025-06-11 20:46:57,668 - INFO - Episode 549: Total Reward: -90871.00
+2025-06-11 20:46:57,668 - INFO - episode 550 started
+2025-06-11 20:47:12,732 - INFO - episode 550 reward : -12836.0
+2025-06-11 20:47:12,732 - INFO - Episode 550: Total Reward: -12836.00
+2025-06-11 20:47:12,732 - INFO - episode 551 started
+2025-06-11 20:47:18,799 - INFO - episode 551 reward : 24711.0637759492
+2025-06-11 20:47:18,799 - INFO - Episode 551: Total Reward: 24711.06
+2025-06-11 20:47:18,799 - INFO - episode 552 started
+2025-06-11 20:47:33,850 - INFO - episode 552 reward : -81307.0
+2025-06-11 20:47:33,850 - INFO - Episode 552: Total Reward: -81307.00
+2025-06-11 20:47:33,850 - INFO - episode 553 started
+2025-06-11 20:47:39,766 - INFO - episode 553 reward : 34446.727441170195
+2025-06-11 20:47:39,766 - INFO - Episode 553: Total Reward: 34446.73
+2025-06-11 20:47:39,766 - INFO - episode 554 started
+2025-06-11 20:47:54,815 - INFO - episode 554 reward : -32272.0
+2025-06-11 20:47:54,815 - INFO - Episode 554: Total Reward: -32272.00
+2025-06-11 20:47:54,815 - INFO - episode 555 started
+2025-06-11 20:48:09,883 - INFO - episode 555 reward : -95486.0
+2025-06-11 20:48:09,883 - INFO - Episode 555: Total Reward: -95486.00
+2025-06-11 20:48:09,883 - INFO - episode 556 started
+2025-06-11 20:48:24,930 - INFO - episode 556 reward : -15980.0
+2025-06-11 20:48:24,930 - INFO - Episode 556: Total Reward: -15980.00
+2025-06-11 20:48:24,930 - INFO - episode 557 started
+2025-06-11 20:48:39,983 - INFO - episode 557 reward : -77717.0
+2025-06-11 20:48:39,983 - INFO - Episode 557: Total Reward: -77717.00
+2025-06-11 20:48:39,983 - INFO - episode 558 started
+2025-06-11 20:48:55,040 - INFO - episode 558 reward : -94256.0
+2025-06-11 20:48:55,041 - INFO - Episode 558: Total Reward: -94256.00
+2025-06-11 20:48:55,041 - INFO - episode 559 started
+2025-06-11 20:49:10,090 - INFO - episode 559 reward : -28497.0
+2025-06-11 20:49:10,090 - INFO - Episode 559: Total Reward: -28497.00
+2025-06-11 20:49:10,090 - INFO - episode 560 started
+2025-06-11 20:49:25,140 - INFO - episode 560 reward : -40816.0
+2025-06-11 20:49:25,140 - INFO - Episode 560: Total Reward: -40816.00
+2025-06-11 20:49:25,141 - INFO - episode 561 started
+2025-06-11 20:49:32,538 - INFO - episode 561 reward : 16167.3313976158
+2025-06-11 20:49:32,538 - INFO - Episode 561: Total Reward: 16167.33
+2025-06-11 20:49:32,538 - INFO - episode 562 started
+2025-06-11 20:49:47,611 - INFO - episode 562 reward : -76994.0
+2025-06-11 20:49:47,612 - INFO - Episode 562: Total Reward: -76994.00
+2025-06-11 20:49:47,612 - INFO - episode 563 started
+2025-06-11 20:49:54,742 - INFO - episode 563 reward : 27619.8025050274
+2025-06-11 20:49:54,742 - INFO - Episode 563: Total Reward: 27619.80
+2025-06-11 20:49:54,742 - INFO - episode 564 started
+2025-06-11 20:50:09,792 - INFO - episode 564 reward : -59182.0
+2025-06-11 20:50:09,792 - INFO - Episode 564: Total Reward: -59182.00
+2025-06-11 20:50:09,792 - INFO - episode 565 started
+2025-06-11 20:50:24,859 - INFO - episode 565 reward : -82187.0
+2025-06-11 20:50:24,859 - INFO - Episode 565: Total Reward: -82187.00
+2025-06-11 20:50:24,859 - INFO - episode 566 started
+2025-06-11 20:50:39,924 - INFO - episode 566 reward : -22317.0
+2025-06-11 20:50:39,924 - INFO - Episode 566: Total Reward: -22317.00
+2025-06-11 20:50:39,924 - INFO - episode 567 started
+2025-06-11 20:50:47,889 - INFO - episode 567 reward : 13600.4347403704
+2025-06-11 20:50:47,890 - INFO - Episode 567: Total Reward: 13600.43
+2025-06-11 20:50:47,890 - INFO - episode 568 started
+2025-06-11 20:51:02,942 - INFO - episode 568 reward : -100410.0
+2025-06-11 20:51:02,942 - INFO - Episode 568: Total Reward: -100410.00
+2025-06-11 20:51:02,942 - INFO - episode 569 started
+2025-06-11 20:51:18,006 - INFO - episode 569 reward : -16753.0
+2025-06-11 20:51:18,006 - INFO - Episode 569: Total Reward: -16753.00
+2025-06-11 20:51:18,006 - INFO - episode 570 started
+2025-06-11 20:51:33,055 - INFO - episode 570 reward : -64615.0
+2025-06-11 20:51:33,056 - INFO - Episode 570: Total Reward: -64615.00
+2025-06-11 20:51:33,056 - INFO - episode 571 started
+2025-06-11 20:51:48,105 - INFO - episode 571 reward : -88498.0
+2025-06-11 20:51:48,105 - INFO - Episode 571: Total Reward: -88498.00
+2025-06-11 20:51:48,105 - INFO - episode 572 started
+2025-06-11 20:52:03,171 - INFO - episode 572 reward : -17111.0
+2025-06-11 20:52:03,171 - INFO - Episode 572: Total Reward: -17111.00
+2025-06-11 20:52:03,171 - INFO - episode 573 started
+2025-06-11 20:52:18,220 - INFO - episode 573 reward : -57253.0
+2025-06-11 20:52:18,220 - INFO - Episode 573: Total Reward: -57253.00
+2025-06-11 20:52:18,220 - INFO - episode 574 started
+2025-06-11 20:52:33,270 - INFO - episode 574 reward : -80494.0
+2025-06-11 20:52:33,270 - INFO - Episode 574: Total Reward: -80494.00
+2025-06-11 20:52:33,270 - INFO - episode 575 started
+2025-06-11 20:52:40,751 - INFO - episode 575 reward : 27843.3368869285
+2025-06-11 20:52:40,751 - INFO - Episode 575: Total Reward: 27843.34
+2025-06-11 20:52:40,751 - INFO - episode 576 started
+2025-06-11 20:52:48,618 - INFO - episode 576 reward : 12408.237002854801
+2025-06-11 20:52:48,618 - INFO - Episode 576: Total Reward: 12408.24
+2025-06-11 20:52:48,618 - INFO - episode 577 started
+2025-06-11 20:53:03,668 - INFO - episode 577 reward : -98199.0
+2025-06-11 20:53:03,668 - INFO - Episode 577: Total Reward: -98199.00
+2025-06-11 20:53:03,668 - INFO - episode 578 started
+2025-06-11 20:53:18,717 - INFO - episode 578 reward : -11881.0
+2025-06-11 20:53:18,717 - INFO - Episode 578: Total Reward: -11881.00
+2025-06-11 20:53:18,717 - INFO - episode 579 started
+2025-06-11 20:53:33,768 - INFO - episode 579 reward : -74246.0
+2025-06-11 20:53:33,768 - INFO - Episode 579: Total Reward: -74246.00
+2025-06-11 20:53:33,768 - INFO - episode 580 started
+2025-06-11 20:53:48,816 - INFO - episode 580 reward : -93107.0
+2025-06-11 20:53:48,816 - INFO - Episode 580: Total Reward: -93107.00
+2025-06-11 20:53:48,816 - INFO - episode 581 started
+2025-06-11 20:54:03,865 - INFO - episode 581 reward : -17686.0
+2025-06-11 20:54:03,865 - INFO - Episode 581: Total Reward: -17686.00
+2025-06-11 20:54:03,865 - INFO - episode 582 started
+2025-06-11 20:54:18,914 - INFO - episode 582 reward : -58207.0
+2025-06-11 20:54:18,914 - INFO - Episode 582: Total Reward: -58207.00
+2025-06-11 20:54:18,914 - INFO - episode 583 started
+2025-06-11 20:54:33,964 - INFO - episode 583 reward : -104462.0
+2025-06-11 20:54:33,964 - INFO - Episode 583: Total Reward: -104462.00
+2025-06-11 20:54:33,964 - INFO - episode 584 started
+2025-06-11 20:54:49,030 - INFO - episode 584 reward : -22146.0
+2025-06-11 20:54:49,030 - INFO - Episode 584: Total Reward: -22146.00
+2025-06-11 20:54:49,030 - INFO - episode 585 started
+2025-06-11 20:55:04,079 - INFO - episode 585 reward : -53392.0
+2025-06-11 20:55:04,079 - INFO - Episode 585: Total Reward: -53392.00
+2025-06-11 20:55:04,079 - INFO - episode 586 started
+2025-06-11 20:55:19,129 - INFO - episode 586 reward : -86655.0
+2025-06-11 20:55:19,130 - INFO - Episode 586: Total Reward: -86655.00
+2025-06-11 20:55:19,130 - INFO - episode 587 started
+2025-06-11 20:55:34,194 - INFO - episode 587 reward : -13836.0
+2025-06-11 20:55:34,195 - INFO - Episode 587: Total Reward: -13836.00
+2025-06-11 20:55:34,195 - INFO - episode 588 started
+2025-06-11 20:55:49,245 - INFO - episode 588 reward : -57117.0
+2025-06-11 20:55:49,245 - INFO - Episode 588: Total Reward: -57117.00
+2025-06-11 20:55:49,245 - INFO - episode 589 started
+2025-06-11 20:56:04,294 - INFO - episode 589 reward : -79452.0
+2025-06-11 20:56:04,294 - INFO - Episode 589: Total Reward: -79452.00
+2025-06-11 20:56:04,294 - INFO - episode 590 started
+2025-06-11 20:56:11,993 - INFO - episode 590 reward : 24700.8066026099
+2025-06-11 20:56:11,994 - INFO - Episode 590: Total Reward: 24700.81
+2025-06-11 20:56:11,994 - INFO - episode 591 started
+2025-06-11 20:56:27,043 - INFO - episode 591 reward : -46324.0
+2025-06-11 20:56:27,043 - INFO - Episode 591: Total Reward: -46324.00
+2025-06-11 20:56:27,043 - INFO - episode 592 started
+2025-06-11 20:56:42,094 - INFO - episode 592 reward : -112376.0
+2025-06-11 20:56:42,094 - INFO - Episode 592: Total Reward: -112376.00
+2025-06-11 20:56:42,094 - INFO - episode 593 started
+2025-06-11 20:56:49,226 - INFO - episode 593 reward : 28741.8255063959
+2025-06-11 20:56:49,226 - INFO - Episode 593: Total Reward: 28741.83
+2025-06-11 20:56:49,226 - INFO - episode 594 started
+2025-06-11 20:57:04,292 - INFO - episode 594 reward : -54154.0
+2025-06-11 20:57:04,292 - INFO - Episode 594: Total Reward: -54154.00
+2025-06-11 20:57:04,292 - INFO - episode 595 started
+2025-06-11 20:57:19,358 - INFO - episode 595 reward : -120450.0
+2025-06-11 20:57:19,358 - INFO - Episode 595: Total Reward: -120450.00
+2025-06-11 20:57:19,359 - INFO - episode 596 started
+2025-06-11 20:57:34,408 - INFO - episode 596 reward : -20049.0
+2025-06-11 20:57:34,408 - INFO - Episode 596: Total Reward: -20049.00
+2025-06-11 20:57:34,408 - INFO - episode 597 started
+2025-06-11 20:57:49,457 - INFO - episode 597 reward : -59978.0
+2025-06-11 20:57:49,457 - INFO - Episode 597: Total Reward: -59978.00
+2025-06-11 20:57:49,457 - INFO - episode 598 started
+2025-06-11 20:58:04,524 - INFO - episode 598 reward : -67687.0
+2025-06-11 20:58:04,524 - INFO - Episode 598: Total Reward: -67687.00
+2025-06-11 20:58:04,524 - INFO - episode 599 started
+2025-06-11 20:58:16,055 - INFO - episode 599 reward : 6453.177820520941
+2025-06-11 20:58:16,056 - INFO - Saving model as '64_600'...
+2025-06-11 20:58:16,059 - INFO - Model saved to 'model/model_1f/64_600'
+2025-06-11 20:58:16,059 - INFO - Episode 599: Total Reward: 6453.18
+2025-06-11 20:58:16,059 - INFO - episode 600 started
+2025-06-11 20:58:31,105 - INFO - episode 600 reward : -61988.0
+2025-06-11 20:58:31,105 - INFO - Episode 600: Total Reward: -61988.00
+2025-06-11 20:58:31,105 - INFO - episode 601 started
+2025-06-11 20:58:46,155 - INFO - episode 601 reward : -76808.0
+2025-06-11 20:58:46,156 - INFO - Episode 601: Total Reward: -76808.00
+2025-06-11 20:58:46,156 - INFO - episode 602 started
+2025-06-11 20:59:01,205 - INFO - episode 602 reward : -12722.0
+2025-06-11 20:59:01,205 - INFO - Episode 602: Total Reward: -12722.00
+2025-06-11 20:59:01,205 - INFO - episode 603 started
+2025-06-11 20:59:16,253 - INFO - episode 603 reward : -42704.0
+2025-06-11 20:59:16,253 - INFO - Episode 603: Total Reward: -42704.00
+2025-06-11 20:59:16,261 - INFO - episode 604 started
+2025-06-11 20:59:31,303 - INFO - episode 604 reward : -87360.0
+2025-06-11 20:59:31,303 - INFO - Episode 604: Total Reward: -87360.00
+2025-06-11 20:59:31,303 - INFO - episode 605 started
+2025-06-11 20:59:46,368 - INFO - episode 605 reward : -12796.0
+2025-06-11 20:59:46,368 - INFO - Episode 605: Total Reward: -12796.00
+2025-06-11 20:59:46,368 - INFO - episode 606 started
+2025-06-11 21:00:01,419 - INFO - episode 606 reward : -60406.0
+2025-06-11 21:00:01,419 - INFO - Episode 606: Total Reward: -60406.00
+2025-06-11 21:00:01,420 - INFO - episode 607 started
+2025-06-11 21:00:16,469 - INFO - episode 607 reward : -107337.0
+2025-06-11 21:00:16,469 - INFO - Episode 607: Total Reward: -107337.00
+2025-06-11 21:00:16,469 - INFO - episode 608 started
+2025-06-11 21:00:31,519 - INFO - episode 608 reward : -12946.0
+2025-06-11 21:00:31,519 - INFO - Episode 608: Total Reward: -12946.00
+2025-06-11 21:00:31,519 - INFO - episode 609 started
+2025-06-11 21:00:46,569 - INFO - episode 609 reward : -30175.0
+2025-06-11 21:00:46,569 - INFO - Episode 609: Total Reward: -30175.00
+2025-06-11 21:00:46,569 - INFO - episode 610 started
+2025-06-11 21:01:01,636 - INFO - episode 610 reward : -80771.0
+2025-06-11 21:01:01,637 - INFO - Episode 610: Total Reward: -80771.00
+2025-06-11 21:01:01,637 - INFO - episode 611 started
+2025-06-11 21:01:07,784 - INFO - episode 611 reward : 32582.6864320998
+2025-06-11 21:01:07,784 - INFO - Episode 611: Total Reward: 32582.69
+2025-06-11 21:01:07,784 - INFO - episode 612 started
+2025-06-11 21:01:22,833 - INFO - episode 612 reward : -38240.0
+2025-06-11 21:01:22,833 - INFO - Episode 612: Total Reward: -38240.00
+2025-06-11 21:01:22,833 - INFO - episode 613 started
+2025-06-11 21:01:37,884 - INFO - episode 613 reward : -87806.0
+2025-06-11 21:01:37,884 - INFO - Episode 613: Total Reward: -87806.00
+2025-06-11 21:01:37,884 - INFO - episode 614 started
+2025-06-11 21:01:52,950 - INFO - episode 614 reward : -16712.0
+2025-06-11 21:01:52,950 - INFO - Episode 614: Total Reward: -16712.00
+2025-06-11 21:01:52,950 - INFO - episode 615 started
+2025-06-11 21:02:08,014 - INFO - episode 615 reward : -42388.0
+2025-06-11 21:02:08,015 - INFO - Episode 615: Total Reward: -42388.00
+2025-06-11 21:02:08,015 - INFO - episode 616 started
+2025-06-11 21:02:23,065 - INFO - episode 616 reward : -104813.0
+2025-06-11 21:02:23,065 - INFO - Episode 616: Total Reward: -104813.00
+2025-06-11 21:02:23,065 - INFO - episode 617 started
+2025-06-11 21:02:31,831 - INFO - episode 617 reward : 20552.3443122175
+2025-06-11 21:02:31,831 - INFO - Episode 617: Total Reward: 20552.34
+2025-06-11 21:02:31,831 - INFO - episode 618 started
+2025-06-11 21:02:46,897 - INFO - episode 618 reward : -49260.0
+2025-06-11 21:02:46,897 - INFO - Episode 618: Total Reward: -49260.00
+2025-06-11 21:02:46,897 - INFO - episode 619 started
+2025-06-11 21:03:01,964 - INFO - episode 619 reward : -105257.0
+2025-06-11 21:03:01,964 - INFO - Episode 619: Total Reward: -105257.00
+2025-06-11 21:03:01,964 - INFO - episode 620 started
+2025-06-11 21:03:09,095 - INFO - episode 620 reward : 27995.8420523726
+2025-06-11 21:03:09,095 - INFO - Episode 620: Total Reward: 27995.84
+2025-06-11 21:03:09,095 - INFO - episode 621 started
+2025-06-11 21:03:18,096 - INFO - episode 621 reward : 6430.203110485199
+2025-06-11 21:03:18,096 - INFO - Episode 621: Total Reward: 6430.20
+2025-06-11 21:03:18,096 - INFO - episode 622 started
+2025-06-11 21:03:33,162 - INFO - episode 622 reward : -66176.0
+2025-06-11 21:03:33,162 - INFO - Episode 622: Total Reward: -66176.00
+2025-06-11 21:03:33,162 - INFO - episode 623 started
+2025-06-11 21:03:48,210 - INFO - episode 623 reward : -15772.0
+2025-06-11 21:03:48,210 - INFO - Episode 623: Total Reward: -15772.00
+2025-06-11 21:03:48,210 - INFO - episode 624 started
+2025-06-11 21:04:03,261 - INFO - episode 624 reward : -54509.0
+2025-06-11 21:04:03,261 - INFO - Episode 624: Total Reward: -54509.00
+2025-06-11 21:04:03,261 - INFO - episode 625 started
+2025-06-11 21:04:18,328 - INFO - episode 625 reward : -81590.0
+2025-06-11 21:04:18,328 - INFO - Episode 625: Total Reward: -81590.00
+2025-06-11 21:04:18,328 - INFO - episode 626 started
+2025-06-11 21:04:33,393 - INFO - episode 626 reward : -14096.0
+2025-06-11 21:04:33,393 - INFO - Episode 626: Total Reward: -14096.00
+2025-06-11 21:04:33,393 - INFO - episode 627 started
+2025-06-11 21:04:48,443 - INFO - episode 627 reward : -63168.0
+2025-06-11 21:04:48,443 - INFO - Episode 627: Total Reward: -63168.00
+2025-06-11 21:04:48,443 - INFO - episode 628 started
+2025-06-11 21:05:03,492 - INFO - episode 628 reward : -99474.0
+2025-06-11 21:05:03,492 - INFO - Episode 628: Total Reward: -99474.00
+2025-06-11 21:05:03,493 - INFO - episode 629 started
+2025-06-11 21:05:18,557 - INFO - episode 629 reward : -28235.0
+2025-06-11 21:05:18,557 - INFO - Episode 629: Total Reward: -28235.00
+2025-06-11 21:05:18,557 - INFO - episode 630 started
+2025-06-11 21:05:33,607 - INFO - episode 630 reward : -32808.0
+2025-06-11 21:05:33,607 - INFO - Episode 630: Total Reward: -32808.00
+2025-06-11 21:05:33,607 - INFO - episode 631 started
+2025-06-11 21:05:48,675 - INFO - episode 631 reward : -83363.0
+2025-06-11 21:05:48,675 - INFO - Episode 631: Total Reward: -83363.00
+2025-06-11 21:05:48,675 - INFO - episode 632 started
+2025-06-11 21:06:03,740 - INFO - episode 632 reward : -21861.0
+2025-06-11 21:06:03,740 - INFO - Episode 632: Total Reward: -21861.00
+2025-06-11 21:06:03,740 - INFO - episode 633 started
+2025-06-11 21:06:18,790 - INFO - episode 633 reward : -45296.0
+2025-06-11 21:06:18,790 - INFO - Episode 633: Total Reward: -45296.00
+2025-06-11 21:06:18,790 - INFO - episode 634 started
+2025-06-11 21:06:33,856 - INFO - episode 634 reward : -80408.0
+2025-06-11 21:06:33,856 - INFO - Episode 634: Total Reward: -80408.00
+2025-06-11 21:06:33,857 - INFO - episode 635 started
+2025-06-11 21:06:48,905 - INFO - episode 635 reward : -27268.0
+2025-06-11 21:06:48,905 - INFO - Episode 635: Total Reward: -27268.00
+2025-06-11 21:06:48,905 - INFO - episode 636 started
+2025-06-11 21:07:03,954 - INFO - episode 636 reward : -50861.0
+2025-06-11 21:07:03,954 - INFO - Episode 636: Total Reward: -50861.00
+2025-06-11 21:07:03,954 - INFO - episode 637 started
+2025-06-11 21:07:19,004 - INFO - episode 637 reward : -91114.0
+2025-06-11 21:07:19,004 - INFO - Episode 637: Total Reward: -91114.00
+2025-06-11 21:07:19,004 - INFO - episode 638 started
+2025-06-11 21:07:34,070 - INFO - episode 638 reward : -16943.0
+2025-06-11 21:07:34,070 - INFO - Episode 638: Total Reward: -16943.00
+2025-06-11 21:07:34,070 - INFO - episode 639 started
+2025-06-11 21:07:40,970 - INFO - episode 639 reward : 19268.6888406856
+2025-06-11 21:07:40,970 - INFO - Episode 639: Total Reward: 19268.69
+2025-06-11 21:07:40,970 - INFO - episode 640 started
+2025-06-11 21:07:56,019 - INFO - episode 640 reward : -99155.0
+2025-06-11 21:07:56,019 - INFO - Episode 640: Total Reward: -99155.00
+2025-06-11 21:07:56,019 - INFO - episode 641 started
+2025-06-11 21:08:04,084 - INFO - episode 641 reward : 23090.6992217497
+2025-06-11 21:08:04,084 - INFO - Episode 641: Total Reward: 23090.70
+2025-06-11 21:08:04,084 - INFO - episode 642 started
+2025-06-11 21:08:19,134 - INFO - episode 642 reward : -40817.0
+2025-06-11 21:08:19,135 - INFO - Episode 642: Total Reward: -40817.00
+2025-06-11 21:08:19,135 - INFO - episode 643 started
+2025-06-11 21:08:34,200 - INFO - episode 643 reward : -107164.0
+2025-06-11 21:08:34,200 - INFO - Episode 643: Total Reward: -107164.00
+2025-06-11 21:08:34,200 - INFO - episode 644 started
+2025-06-11 21:08:40,967 - INFO - episode 644 reward : 30381.0357732392
+2025-06-11 21:08:40,967 - INFO - Episode 644: Total Reward: 30381.04
+2025-06-11 21:08:40,967 - INFO - episode 645 started
+2025-06-11 21:08:56,017 - INFO - episode 645 reward : -37688.0
+2025-06-11 21:08:56,017 - INFO - Episode 645: Total Reward: -37688.00
+2025-06-11 21:08:56,017 - INFO - episode 646 started
+2025-06-11 21:09:11,083 - INFO - episode 646 reward : -104038.0
+2025-06-11 21:09:11,083 - INFO - Episode 646: Total Reward: -104038.00
+2025-06-11 21:09:11,083 - INFO - episode 647 started
+2025-06-11 21:09:26,132 - INFO - episode 647 reward : -15336.0
+2025-06-11 21:09:26,132 - INFO - Episode 647: Total Reward: -15336.00
+2025-06-11 21:09:26,132 - INFO - episode 648 started
+2025-06-11 21:09:41,183 - INFO - episode 648 reward : -47157.0
+2025-06-11 21:09:41,183 - INFO - Episode 648: Total Reward: -47157.00
+2025-06-11 21:09:41,183 - INFO - episode 649 started
+2025-06-11 21:09:56,249 - INFO - episode 649 reward : -87879.0
+2025-06-11 21:09:56,249 - INFO - Episode 649: Total Reward: -87879.00
+2025-06-11 21:09:56,249 - INFO - episode 650 started
+2025-06-11 21:10:05,031 - INFO - episode 650 reward : 19765.390162110598
+2025-06-11 21:10:05,031 - INFO - Episode 650: Total Reward: 19765.39
+2025-06-11 21:10:05,031 - INFO - episode 651 started
+2025-06-11 21:10:20,080 - INFO - episode 651 reward : -44864.0
+2025-06-11 21:10:20,080 - INFO - Episode 651: Total Reward: -44864.00
+2025-06-11 21:10:20,080 - INFO - episode 652 started
+2025-06-11 21:10:35,130 - INFO - episode 652 reward : -101078.0
+2025-06-11 21:10:35,130 - INFO - Episode 652: Total Reward: -101078.00
+2025-06-11 21:10:35,130 - INFO - episode 653 started
+2025-06-11 21:10:50,179 - INFO - episode 653 reward : -12610.0
+2025-06-11 21:10:50,179 - INFO - Episode 653: Total Reward: -12610.00
+2025-06-11 21:10:50,179 - INFO - episode 654 started
+2025-06-11 21:11:05,245 - INFO - episode 654 reward : -69017.0
+2025-06-11 21:11:05,245 - INFO - Episode 654: Total Reward: -69017.00
+2025-06-11 21:11:05,245 - INFO - episode 655 started
+2025-06-11 21:11:20,312 - INFO - episode 655 reward : -98809.0
+2025-06-11 21:11:20,312 - INFO - Episode 655: Total Reward: -98809.00
+2025-06-11 21:11:20,312 - INFO - episode 656 started
+2025-06-11 21:11:35,361 - INFO - episode 656 reward : -17070.0
+2025-06-11 21:11:35,361 - INFO - Episode 656: Total Reward: -17070.00
+2025-06-11 21:11:35,361 - INFO - episode 657 started
+2025-06-11 21:11:50,410 - INFO - episode 657 reward : -57737.0
+2025-06-11 21:11:50,410 - INFO - Episode 657: Total Reward: -57737.00
+2025-06-11 21:11:50,410 - INFO - episode 658 started
+2025-06-11 21:12:05,477 - INFO - episode 658 reward : -89712.0
+2025-06-11 21:12:05,477 - INFO - Episode 658: Total Reward: -89712.00
+2025-06-11 21:12:05,477 - INFO - episode 659 started
+2025-06-11 21:12:20,542 - INFO - episode 659 reward : -19628.0
+2025-06-11 21:12:20,542 - INFO - Episode 659: Total Reward: -19628.00
+2025-06-11 21:12:20,542 - INFO - episode 660 started
+2025-06-11 21:12:35,609 - INFO - episode 660 reward : -39285.0
+2025-06-11 21:12:35,610 - INFO - Episode 660: Total Reward: -39285.00
+2025-06-11 21:12:35,610 - INFO - episode 661 started
+2025-06-11 21:12:50,677 - INFO - episode 661 reward : -115040.0
+2025-06-11 21:12:50,677 - INFO - Episode 661: Total Reward: -115040.00
+2025-06-11 21:12:50,677 - INFO - episode 662 started
+2025-06-11 21:13:05,741 - INFO - episode 662 reward : -78669.0
+2025-06-11 21:13:05,742 - INFO - Episode 662: Total Reward: -78669.00
+2025-06-11 21:13:05,742 - INFO - episode 663 started
+2025-06-11 21:13:20,808 - INFO - episode 663 reward : -10963.0
+2025-06-11 21:13:20,808 - INFO - Episode 663: Total Reward: -10963.00
+2025-06-11 21:13:20,808 - INFO - episode 664 started
+2025-06-11 21:13:34,258 - INFO - episode 664 reward : -14718.63933255814
+2025-06-11 21:13:34,258 - INFO - Episode 664: Total Reward: -14718.64
+2025-06-11 21:13:34,258 - INFO - episode 665 started
+2025-06-11 21:13:49,324 - INFO - episode 665 reward : -62718.0
+2025-06-11 21:13:49,325 - INFO - Episode 665: Total Reward: -62718.00
+2025-06-11 21:13:49,325 - INFO - episode 666 started
+2025-06-11 21:14:04,389 - INFO - episode 666 reward : -17041.0
+2025-06-11 21:14:04,390 - INFO - Episode 666: Total Reward: -17041.00
+2025-06-11 21:14:04,390 - INFO - episode 667 started
+2025-06-11 21:14:16,107 - INFO - episode 667 reward : -6993.83813886805
+2025-06-11 21:14:16,107 - INFO - Episode 667: Total Reward: -6993.84
+2025-06-11 21:14:16,107 - INFO - episode 668 started
+2025-06-11 21:14:31,174 - INFO - episode 668 reward : -117170.0
+2025-06-11 21:14:31,174 - INFO - Episode 668: Total Reward: -117170.00
+2025-06-11 21:14:31,174 - INFO - episode 669 started
+2025-06-11 21:14:41,389 - INFO - episode 669 reward : 16179.03180687839
+2025-06-11 21:14:41,389 - INFO - Episode 669: Total Reward: 16179.03
+2025-06-11 21:14:41,389 - INFO - episode 670 started
+2025-06-11 21:14:56,440 - INFO - episode 670 reward : -59634.0
+2025-06-11 21:14:56,440 - INFO - Episode 670: Total Reward: -59634.00
+2025-06-11 21:14:56,440 - INFO - episode 671 started
+2025-06-11 21:15:11,507 - INFO - episode 671 reward : -61041.0
+2025-06-11 21:15:11,507 - INFO - Episode 671: Total Reward: -61041.00
+2025-06-11 21:15:11,507 - INFO - episode 672 started
+2025-06-11 21:15:26,571 - INFO - episode 672 reward : -6959.0
+2025-06-11 21:15:26,571 - INFO - Episode 672: Total Reward: -6959.00
+2025-06-11 21:15:26,571 - INFO - episode 673 started
+2025-06-11 21:15:41,622 - INFO - episode 673 reward : -84705.0
+2025-06-11 21:15:41,622 - INFO - Episode 673: Total Reward: -84705.00
+2025-06-11 21:15:41,622 - INFO - episode 674 started
+2025-06-11 21:15:56,671 - INFO - episode 674 reward : -74797.0
+2025-06-11 21:15:56,671 - INFO - Episode 674: Total Reward: -74797.00
+2025-06-11 21:15:56,671 - INFO - episode 675 started
+2025-06-11 21:16:11,719 - INFO - episode 675 reward : -11100.0
+2025-06-11 21:16:11,719 - INFO - Episode 675: Total Reward: -11100.00
+2025-06-11 21:16:11,719 - INFO - episode 676 started
+2025-06-11 21:16:18,786 - INFO - episode 676 reward : 19668.7663883762
+2025-06-11 21:16:18,786 - INFO - Episode 676: Total Reward: 19668.77
+2025-06-11 21:16:18,786 - INFO - episode 677 started
+2025-06-11 21:16:33,853 - INFO - episode 677 reward : -71257.0
+2025-06-11 21:16:33,854 - INFO - Episode 677: Total Reward: -71257.00
+2025-06-11 21:16:33,854 - INFO - episode 678 started
+2025-06-11 21:16:48,918 - INFO - episode 678 reward : -21462.0
+2025-06-11 21:16:48,918 - INFO - Episode 678: Total Reward: -21462.00
+2025-06-11 21:16:48,918 - INFO - episode 679 started
+2025-06-11 21:17:03,966 - INFO - episode 679 reward : -80045.0
+2025-06-11 21:17:03,967 - INFO - Episode 679: Total Reward: -80045.00
+2025-06-11 21:17:03,967 - INFO - episode 680 started
+2025-06-11 21:17:19,034 - INFO - episode 680 reward : -74391.0
+2025-06-11 21:17:19,035 - INFO - Episode 680: Total Reward: -74391.00
+2025-06-11 21:17:19,035 - INFO - episode 681 started
+2025-06-11 21:17:34,099 - INFO - episode 681 reward : -9643.0
+2025-06-11 21:17:34,099 - INFO - Episode 681: Total Reward: -9643.00
+2025-06-11 21:17:34,099 - INFO - episode 682 started
+2025-06-11 21:17:49,149 - INFO - episode 682 reward : -86351.0
+2025-06-11 21:17:49,149 - INFO - Episode 682: Total Reward: -86351.00
+2025-06-11 21:17:49,149 - INFO - episode 683 started
+2025-06-11 21:18:04,199 - INFO - episode 683 reward : -105044.0
+2025-06-11 21:18:04,199 - INFO - Episode 683: Total Reward: -105044.00
+2025-06-11 21:18:04,199 - INFO - episode 684 started
+2025-06-11 21:18:19,265 - INFO - episode 684 reward : -13239.0
+2025-06-11 21:18:19,265 - INFO - Episode 684: Total Reward: -13239.00
+2025-06-11 21:18:19,265 - INFO - episode 685 started
+2025-06-11 21:18:34,332 - INFO - episode 685 reward : -34756.0
+2025-06-11 21:18:34,332 - INFO - Episode 685: Total Reward: -34756.00
+2025-06-11 21:18:34,332 - INFO - episode 686 started
+2025-06-11 21:18:49,397 - INFO - episode 686 reward : -75895.0
+2025-06-11 21:18:49,398 - INFO - Episode 686: Total Reward: -75895.00
+2025-06-11 21:18:49,398 - INFO - episode 687 started
+2025-06-11 21:19:00,846 - INFO - episode 687 reward : 10894.33495875163
+2025-06-11 21:19:00,846 - INFO - Episode 687: Total Reward: 10894.33
+2025-06-11 21:19:00,846 - INFO - episode 688 started
+2025-06-11 21:19:15,896 - INFO - episode 688 reward : -33083.0
+2025-06-11 21:19:15,896 - INFO - Episode 688: Total Reward: -33083.00
+2025-06-11 21:19:15,896 - INFO - episode 689 started
+2025-06-11 21:19:30,963 - INFO - episode 689 reward : -99472.0
+2025-06-11 21:19:30,963 - INFO - Episode 689: Total Reward: -99472.00
+2025-06-11 21:19:30,963 - INFO - episode 690 started
+2025-06-11 21:19:46,028 - INFO - episode 690 reward : -9150.0
+2025-06-11 21:19:46,029 - INFO - Episode 690: Total Reward: -9150.00
+2025-06-11 21:19:46,029 - INFO - episode 691 started
+2025-06-11 21:19:54,261 - INFO - episode 691 reward : 10170.6192400283
+2025-06-11 21:19:54,261 - INFO - Episode 691: Total Reward: 10170.62
+2025-06-11 21:19:54,261 - INFO - episode 692 started
+2025-06-11 21:20:03,961 - INFO - episode 692 reward : -18993.8348191684
+2025-06-11 21:20:03,961 - INFO - Episode 692: Total Reward: -18993.83
+2025-06-11 21:20:03,961 - INFO - episode 693 started
+2025-06-11 21:20:19,027 - INFO - episode 693 reward : -12498.0
+2025-06-11 21:20:19,028 - INFO - Episode 693: Total Reward: -12498.00
+2025-06-11 21:20:19,028 - INFO - episode 694 started
+2025-06-11 21:20:26,927 - INFO - episode 694 reward : 12823.1792944638
+2025-06-11 21:20:26,927 - INFO - Episode 694: Total Reward: 12823.18
+2025-06-11 21:20:26,927 - INFO - episode 695 started
+2025-06-11 21:20:41,977 - INFO - episode 695 reward : -84599.0
+2025-06-11 21:20:41,977 - INFO - Episode 695: Total Reward: -84599.00
+2025-06-11 21:20:41,977 - INFO - episode 696 started
+2025-06-11 21:20:51,176 - INFO - episode 696 reward : 15511.461686410099
+2025-06-11 21:20:51,176 - INFO - Episode 696: Total Reward: 15511.46
+2025-06-11 21:20:51,176 - INFO - episode 697 started
+2025-06-11 21:21:06,242 - INFO - episode 697 reward : -74460.0
+2025-06-11 21:21:06,242 - INFO - Episode 697: Total Reward: -74460.00
+2025-06-11 21:21:06,242 - INFO - episode 698 started
+2025-06-11 21:21:21,310 - INFO - episode 698 reward : -148870.0
+2025-06-11 21:21:21,310 - INFO - Episode 698: Total Reward: -148870.00
+2025-06-11 21:21:21,310 - INFO - episode 699 started
+2025-06-11 21:21:36,373 - INFO - episode 699 reward : -21925.0
+2025-06-11 21:21:36,374 - INFO - Saving model as '64_700'...
+2025-06-11 21:21:36,377 - INFO - Model saved to 'model/model_1f/64_700'
+2025-06-11 21:21:36,377 - INFO - Episode 699: Total Reward: -21925.00
+2025-06-11 21:21:36,377 - INFO - episode 700 started
+2025-06-11 21:21:51,441 - INFO - episode 700 reward : -38477.0
+2025-06-11 21:21:51,441 - INFO - Episode 700: Total Reward: -38477.00
+2025-06-11 21:21:51,441 - INFO - episode 701 started
+2025-06-11 21:22:06,508 - INFO - episode 701 reward : -116036.0
+2025-06-11 21:22:06,508 - INFO - Episode 701: Total Reward: -116036.00
+2025-06-11 21:22:06,508 - INFO - episode 702 started
+2025-06-11 21:22:13,440 - INFO - episode 702 reward : 28561.7270388207
+2025-06-11 21:22:13,441 - INFO - Episode 702: Total Reward: 28561.73
+2025-06-11 21:22:13,441 - INFO - episode 703 started
+2025-06-11 21:22:28,504 - INFO - episode 703 reward : -84926.0
+2025-06-11 21:22:28,504 - INFO - Episode 703: Total Reward: -84926.00
+2025-06-11 21:22:28,504 - INFO - episode 704 started
+2025-06-11 21:22:43,555 - INFO - episode 704 reward : -63245.0
+2025-06-11 21:22:43,555 - INFO - Episode 704: Total Reward: -63245.00
+2025-06-11 21:22:43,555 - INFO - episode 705 started
+2025-06-11 21:22:58,604 - INFO - episode 705 reward : -21887.0
+2025-06-11 21:22:58,604 - INFO - Episode 705: Total Reward: -21887.00
+2025-06-11 21:22:58,604 - INFO - episode 706 started
+2025-06-11 21:23:13,654 - INFO - episode 706 reward : -35458.0
+2025-06-11 21:23:13,654 - INFO - Episode 706: Total Reward: -35458.00
+2025-06-11 21:23:13,654 - INFO - episode 707 started
+2025-06-11 21:23:28,721 - INFO - episode 707 reward : -108377.0
+2025-06-11 21:23:28,721 - INFO - Episode 707: Total Reward: -108377.00
+2025-06-11 21:23:28,721 - INFO - episode 708 started
+2025-06-11 21:23:43,785 - INFO - episode 708 reward : -12219.0
+2025-06-11 21:23:43,785 - INFO - Episode 708: Total Reward: -12219.00
+2025-06-11 21:23:43,785 - INFO - episode 709 started
+2025-06-11 21:23:58,852 - INFO - episode 709 reward : -46347.0
+2025-06-11 21:23:58,852 - INFO - Episode 709: Total Reward: -46347.00
+2025-06-11 21:23:58,852 - INFO - episode 710 started
+2025-06-11 21:24:13,919 - INFO - episode 710 reward : -64841.0
+2025-06-11 21:24:13,919 - INFO - Episode 710: Total Reward: -64841.00
+2025-06-11 21:24:13,919 - INFO - episode 711 started
+2025-06-11 21:24:28,966 - INFO - episode 711 reward : -22508.0
+2025-06-11 21:24:28,967 - INFO - Episode 711: Total Reward: -22508.00
+2025-06-11 21:24:28,967 - INFO - episode 712 started
+2025-06-11 21:24:36,967 - INFO - episode 712 reward : 10965.2351385168
+2025-06-11 21:24:36,967 - INFO - Episode 712: Total Reward: 10965.24
+2025-06-11 21:24:36,967 - INFO - episode 713 started
+2025-06-11 21:24:52,034 - INFO - episode 713 reward : -108997.0
+2025-06-11 21:24:52,034 - INFO - Episode 713: Total Reward: -108997.00
+2025-06-11 21:24:52,034 - INFO - episode 714 started
+2025-06-11 21:25:07,083 - INFO - episode 714 reward : -18520.0
+2025-06-11 21:25:07,083 - INFO - Episode 714: Total Reward: -18520.00
+2025-06-11 21:25:07,083 - INFO - episode 715 started
+2025-06-11 21:25:22,132 - INFO - episode 715 reward : -35519.0
+2025-06-11 21:25:22,132 - INFO - Episode 715: Total Reward: -35519.00
+2025-06-11 21:25:22,132 - INFO - episode 716 started
+2025-06-11 21:25:37,198 - INFO - episode 716 reward : -78923.0
+2025-06-11 21:25:37,198 - INFO - Episode 716: Total Reward: -78923.00
+2025-06-11 21:25:37,198 - INFO - episode 717 started
+2025-06-11 21:25:52,247 - INFO - episode 717 reward : -13576.0
+2025-06-11 21:25:52,247 - INFO - Episode 717: Total Reward: -13576.00
+2025-06-11 21:25:52,247 - INFO - episode 718 started
+2025-06-11 21:25:59,831 - INFO - episode 718 reward : 14237.6791686029
+2025-06-11 21:25:59,831 - INFO - Episode 718: Total Reward: 14237.68
+2025-06-11 21:25:59,831 - INFO - episode 719 started
+2025-06-11 21:26:14,897 - INFO - episode 719 reward : -67189.0
+2025-06-11 21:26:14,897 - INFO - Episode 719: Total Reward: -67189.00
+2025-06-11 21:26:14,897 - INFO - episode 720 started
+2025-06-11 21:26:29,946 - INFO - episode 720 reward : -12671.0
+2025-06-11 21:26:29,946 - INFO - Episode 720: Total Reward: -12671.00
+2025-06-11 21:26:29,946 - INFO - episode 721 started
+2025-06-11 21:26:44,996 - INFO - episode 721 reward : -41408.0
+2025-06-11 21:26:44,996 - INFO - Episode 721: Total Reward: -41408.00
+2025-06-11 21:26:44,996 - INFO - episode 722 started
+2025-06-11 21:26:59,747 - INFO - episode 722 reward : -60417.878566718864
+2025-06-11 21:26:59,748 - INFO - Episode 722: Total Reward: -60417.88
+2025-06-11 21:26:59,748 - INFO - episode 723 started
+2025-06-11 21:27:14,812 - INFO - episode 723 reward : -14653.0
+2025-06-11 21:27:14,812 - INFO - Episode 723: Total Reward: -14653.00
+2025-06-11 21:27:14,812 - INFO - episode 724 started
+2025-06-11 21:27:29,863 - INFO - episode 724 reward : -38954.0
+2025-06-11 21:27:29,863 - INFO - Episode 724: Total Reward: -38954.00
+2025-06-11 21:27:29,863 - INFO - episode 725 started
+2025-06-11 21:27:44,930 - INFO - episode 725 reward : -74966.0
+2025-06-11 21:27:44,930 - INFO - Episode 725: Total Reward: -74966.00
+2025-06-11 21:27:44,930 - INFO - episode 726 started
+2025-06-11 21:27:59,995 - INFO - episode 726 reward : -13827.0
+2025-06-11 21:27:59,995 - INFO - Episode 726: Total Reward: -13827.00
+2025-06-11 21:27:59,995 - INFO - episode 727 started
+2025-06-11 21:28:11,028 - INFO - episode 727 reward : -590.11048479897
+2025-06-11 21:28:11,028 - INFO - Episode 727: Total Reward: -590.11
+2025-06-11 21:28:11,028 - INFO - episode 728 started
+2025-06-11 21:28:26,094 - INFO - episode 728 reward : -110861.0
+2025-06-11 21:28:26,094 - INFO - Episode 728: Total Reward: -110861.00
+2025-06-11 21:28:26,094 - INFO - episode 729 started
+2025-06-11 21:28:41,160 - INFO - episode 729 reward : -8969.0
+2025-06-11 21:28:41,160 - INFO - Episode 729: Total Reward: -8969.00
+2025-06-11 21:28:41,160 - INFO - episode 730 started
+2025-06-11 21:28:56,227 - INFO - episode 730 reward : -44197.0
+2025-06-11 21:28:56,227 - INFO - Episode 730: Total Reward: -44197.00
+2025-06-11 21:28:56,227 - INFO - episode 731 started
+2025-06-11 21:29:11,293 - INFO - episode 731 reward : -63762.0
+2025-06-11 21:29:11,293 - INFO - Episode 731: Total Reward: -63762.00
+2025-06-11 21:29:11,293 - INFO - episode 732 started
+2025-06-11 21:29:18,108 - INFO - episode 732 reward : 29563.1632004383
+2025-06-11 21:29:18,108 - INFO - Episode 732: Total Reward: 29563.16
+2025-06-11 21:29:18,108 - INFO - episode 733 started
+2025-06-11 21:29:30,174 - INFO - episode 733 reward : -11023.66658998325
+2025-06-11 21:29:30,174 - INFO - Episode 733: Total Reward: -11023.67
+2025-06-11 21:29:30,174 - INFO - episode 734 started
+2025-06-11 21:29:45,241 - INFO - episode 734 reward : -104109.0
+2025-06-11 21:29:45,241 - INFO - Episode 734: Total Reward: -104109.00
+2025-06-11 21:29:45,241 - INFO - episode 735 started
+2025-06-11 21:30:00,307 - INFO - episode 735 reward : -20683.0
+2025-06-11 21:30:00,307 - INFO - Episode 735: Total Reward: -20683.00
+2025-06-11 21:30:00,307 - INFO - episode 736 started
+2025-06-11 21:30:15,357 - INFO - episode 736 reward : -38089.0
+2025-06-11 21:30:15,357 - INFO - Episode 736: Total Reward: -38089.00
+2025-06-11 21:30:15,357 - INFO - episode 737 started
+2025-06-11 21:30:30,423 - INFO - episode 737 reward : -73390.0
+2025-06-11 21:30:30,423 - INFO - Episode 737: Total Reward: -73390.00
+2025-06-11 21:30:30,423 - INFO - episode 738 started
+2025-06-11 21:30:45,488 - INFO - episode 738 reward : -17195.0
+2025-06-11 21:30:45,488 - INFO - Episode 738: Total Reward: -17195.00
+2025-06-11 21:30:45,488 - INFO - episode 739 started
+2025-06-11 21:31:00,537 - INFO - episode 739 reward : -48233.0
+2025-06-11 21:31:00,537 - INFO - Episode 739: Total Reward: -48233.00
+2025-06-11 21:31:00,537 - INFO - episode 740 started
+2025-06-11 21:31:15,587 - INFO - episode 740 reward : -102895.0
+2025-06-11 21:31:15,587 - INFO - Episode 740: Total Reward: -102895.00
+2025-06-11 21:31:15,587 - INFO - episode 741 started
+2025-06-11 21:31:30,653 - INFO - episode 741 reward : -21646.0
+2025-06-11 21:31:30,653 - INFO - Episode 741: Total Reward: -21646.00
+2025-06-11 21:31:30,653 - INFO - episode 742 started
+2025-06-11 21:31:45,703 - INFO - episode 742 reward : -37529.0
+2025-06-11 21:31:45,703 - INFO - Episode 742: Total Reward: -37529.00
+2025-06-11 21:31:45,703 - INFO - episode 743 started
+2025-06-11 21:32:00,752 - INFO - episode 743 reward : -70772.0
+2025-06-11 21:32:00,752 - INFO - Episode 743: Total Reward: -70772.00
+2025-06-11 21:32:00,752 - INFO - episode 744 started
+2025-06-11 21:32:15,801 - INFO - episode 744 reward : -20221.0
+2025-06-11 21:32:15,802 - INFO - Episode 744: Total Reward: -20221.00
+2025-06-11 21:32:15,802 - INFO - episode 745 started
+2025-06-11 21:32:30,851 - INFO - episode 745 reward : -43612.0
+2025-06-11 21:32:30,851 - INFO - Episode 745: Total Reward: -43612.00
+2025-06-11 21:32:30,851 - INFO - episode 746 started
+2025-06-11 21:32:45,234 - INFO - episode 746 reward : -39596.45244533322
+2025-06-11 21:32:45,234 - INFO - Episode 746: Total Reward: -39596.45
+2025-06-11 21:32:45,234 - INFO - episode 747 started
+2025-06-11 21:33:00,283 - INFO - episode 747 reward : -12180.0
+2025-06-11 21:33:00,283 - INFO - Episode 747: Total Reward: -12180.00
+2025-06-11 21:33:00,283 - INFO - episode 748 started
+2025-06-11 21:33:09,400 - INFO - episode 748 reward : 7995.372644966201
+2025-06-11 21:33:09,400 - INFO - Episode 748: Total Reward: 7995.37
+2025-06-11 21:33:09,400 - INFO - episode 749 started
+2025-06-11 21:33:24,467 - INFO - episode 749 reward : -66224.0
+2025-06-11 21:33:24,467 - INFO - Episode 749: Total Reward: -66224.00
+2025-06-11 21:33:24,467 - INFO - episode 750 started
+2025-06-11 21:33:34,215 - INFO - episode 750 reward : 12016.4578007995
+2025-06-11 21:33:34,215 - INFO - Episode 750: Total Reward: 12016.46
+2025-06-11 21:33:34,215 - INFO - episode 751 started
+2025-06-11 21:33:49,264 - INFO - episode 751 reward : -40309.0
+2025-06-11 21:33:49,264 - INFO - Episode 751: Total Reward: -40309.00
+2025-06-11 21:33:49,272 - INFO - episode 752 started
+2025-06-11 21:34:04,314 - INFO - episode 752 reward : -148025.0
+2025-06-11 21:34:04,314 - INFO - Episode 752: Total Reward: -148025.00
+2025-06-11 21:34:04,314 - INFO - episode 753 started
+2025-06-11 21:34:11,247 - INFO - episode 753 reward : 28443.1917405628
+2025-06-11 21:34:11,248 - INFO - Episode 753: Total Reward: 28443.19
+2025-06-11 21:34:11,248 - INFO - episode 754 started
+2025-06-11 21:34:26,314 - INFO - episode 754 reward : -56567.0
+2025-06-11 21:34:26,314 - INFO - Episode 754: Total Reward: -56567.00
+2025-06-11 21:34:26,314 - INFO - episode 755 started
+2025-06-11 21:34:41,362 - INFO - episode 755 reward : -78972.0
+2025-06-11 21:34:41,362 - INFO - Episode 755: Total Reward: -78972.00
+2025-06-11 21:34:41,362 - INFO - episode 756 started
+2025-06-11 21:34:56,411 - INFO - episode 756 reward : -22537.0
+2025-06-11 21:34:56,411 - INFO - Episode 756: Total Reward: -22537.00
+2025-06-11 21:34:56,411 - INFO - episode 757 started
+2025-06-11 21:35:11,461 - INFO - episode 757 reward : -33702.0
+2025-06-11 21:35:11,461 - INFO - Episode 757: Total Reward: -33702.00
+2025-06-11 21:35:11,461 - INFO - episode 758 started
+2025-06-11 21:35:26,511 - INFO - episode 758 reward : -70811.0
+2025-06-11 21:35:26,511 - INFO - Episode 758: Total Reward: -70811.00
+2025-06-11 21:35:26,511 - INFO - episode 759 started
+2025-06-11 21:35:41,577 - INFO - episode 759 reward : -22868.0
+2025-06-11 21:35:41,577 - INFO - Episode 759: Total Reward: -22868.00
+2025-06-11 21:35:41,577 - INFO - episode 760 started
+2025-06-11 21:35:56,627 - INFO - episode 760 reward : -36410.0
+2025-06-11 21:35:56,627 - INFO - Episode 760: Total Reward: -36410.00
+2025-06-11 21:35:56,627 - INFO - episode 761 started
+2025-06-11 21:36:11,694 - INFO - episode 761 reward : -67647.0
+2025-06-11 21:36:11,694 - INFO - Episode 761: Total Reward: -67647.00
+2025-06-11 21:36:11,694 - INFO - episode 762 started
+2025-06-11 21:36:26,741 - INFO - episode 762 reward : -28127.0
+2025-06-11 21:36:26,741 - INFO - Episode 762: Total Reward: -28127.00
+2025-06-11 21:36:26,741 - INFO - episode 763 started
+2025-06-11 21:36:41,790 - INFO - episode 763 reward : -22281.0
+2025-06-11 21:36:41,790 - INFO - Episode 763: Total Reward: -22281.00
+2025-06-11 21:36:41,790 - INFO - episode 764 started
+2025-06-11 21:36:50,442 - INFO - episode 764 reward : 4548.780218848
+2025-06-11 21:36:50,442 - INFO - Episode 764: Total Reward: 4548.78
+2025-06-11 21:36:50,442 - INFO - episode 765 started
+2025-06-11 21:36:58,742 - INFO - episode 765 reward : -9348.3648973158
+2025-06-11 21:36:58,742 - INFO - Episode 765: Total Reward: -9348.36
+2025-06-11 21:36:58,742 - INFO - episode 766 started
+2025-06-11 21:37:07,040 - INFO - episode 766 reward : 21556.961939745102
+2025-06-11 21:37:07,040 - INFO - Episode 766: Total Reward: 21556.96
+2025-06-11 21:37:07,040 - INFO - episode 767 started
+2025-06-11 21:37:15,972 - INFO - episode 767 reward : 3918.8836361517006
+2025-06-11 21:37:15,972 - INFO - Episode 767: Total Reward: 3918.88
+2025-06-11 21:37:15,972 - INFO - episode 768 started
+2025-06-11 21:37:28,039 - INFO - episode 768 reward : -48948.666589983884
+2025-06-11 21:37:28,039 - INFO - Episode 768: Total Reward: -48948.67
+2025-06-11 21:37:28,039 - INFO - episode 769 started
+2025-06-11 21:37:35,272 - INFO - episode 769 reward : 27250.0519381512
+2025-06-11 21:37:35,273 - INFO - Episode 769: Total Reward: 27250.05
+2025-06-11 21:37:35,273 - INFO - episode 770 started
+2025-06-11 21:37:43,489 - INFO - episode 770 reward : 7030.871399715001
+2025-06-11 21:37:43,489 - INFO - Episode 770: Total Reward: 7030.87
+2025-06-11 21:37:43,489 - INFO - episode 771 started
+2025-06-11 21:37:54,590 - INFO - episode 771 reward : -40397.44024846278
+2025-06-11 21:37:54,590 - INFO - Episode 771: Total Reward: -40397.44
+2025-06-11 21:37:54,590 - INFO - episode 772 started
+2025-06-11 21:38:01,823 - INFO - episode 772 reward : 27140.7819707045
+2025-06-11 21:38:01,823 - INFO - Episode 772: Total Reward: 27140.78
+2025-06-11 21:38:01,823 - INFO - episode 773 started
+2025-06-11 21:38:11,122 - INFO - episode 773 reward : -3408.5433839650996
+2025-06-11 21:38:11,122 - INFO - Episode 773: Total Reward: -3408.54
+2025-06-11 21:38:11,122 - INFO - episode 774 started
+2025-06-11 21:38:21,439 - INFO - episode 774 reward : -33112.00423187481
+2025-06-11 21:38:21,439 - INFO - Episode 774: Total Reward: -33112.00
+2025-06-11 21:38:21,439 - INFO - episode 775 started
+2025-06-11 21:38:28,704 - INFO - episode 775 reward : 27255.7836521582
+2025-06-11 21:38:28,704 - INFO - Episode 775: Total Reward: 27255.78
+2025-06-11 21:38:28,704 - INFO - episode 776 started
+2025-06-11 21:38:38,321 - INFO - episode 776 reward : -5616.5268038298
+2025-06-11 21:38:38,322 - INFO - Episode 776: Total Reward: -5616.53
+2025-06-11 21:38:38,322 - INFO - episode 777 started
+2025-06-11 21:38:49,022 - INFO - episode 777 reward : -36337.38194353839
+2025-06-11 21:38:49,022 - INFO - Episode 777: Total Reward: -36337.38
+2025-06-11 21:38:49,022 - INFO - episode 778 started
+2025-06-11 21:38:57,354 - INFO - episode 778 reward : 23580.2044177873
+2025-06-11 21:38:57,354 - INFO - Episode 778: Total Reward: 23580.20
+2025-06-11 21:38:57,354 - INFO - episode 779 started
+2025-06-11 21:39:05,254 - INFO - episode 779 reward : 8472.7038186477
+2025-06-11 21:39:05,254 - INFO - Episode 779: Total Reward: 8472.70
+2025-06-11 21:39:05,254 - INFO - episode 780 started
+2025-06-11 21:39:14,170 - INFO - episode 780 reward : -16258.5761962656
+2025-06-11 21:39:14,170 - INFO - Episode 780: Total Reward: -16258.58
+2025-06-11 21:39:14,170 - INFO - episode 781 started
+2025-06-11 21:39:21,186 - INFO - episode 781 reward : 27814.8223745338
+2025-06-11 21:39:21,186 - INFO - Episode 781: Total Reward: 27814.82
+2025-06-11 21:39:21,186 - INFO - episode 782 started
+2025-06-11 21:39:29,669 - INFO - episode 782 reward : 3272.8837195214
+2025-06-11 21:39:29,669 - INFO - Episode 782: Total Reward: 3272.88
+2025-06-11 21:39:29,669 - INFO - episode 783 started
+2025-06-11 21:39:39,970 - INFO - episode 783 reward : -33078.859224847285
+2025-06-11 21:39:39,970 - INFO - Episode 783: Total Reward: -33078.86
+2025-06-11 21:39:39,970 - INFO - episode 784 started
+2025-06-11 21:39:48,368 - INFO - episode 784 reward : 21928.038960605598
+2025-06-11 21:39:48,368 - INFO - Episode 784: Total Reward: 21928.04
+2025-06-11 21:39:48,368 - INFO - episode 785 started
+2025-06-11 21:39:56,569 - INFO - episode 785 reward : 8324.8274796501
+2025-06-11 21:39:56,569 - INFO - Episode 785: Total Reward: 8324.83
+2025-06-11 21:39:56,569 - INFO - episode 786 started
+2025-06-11 21:40:06,419 - INFO - episode 786 reward : -29938.469304592196
+2025-06-11 21:40:06,419 - INFO - Episode 786: Total Reward: -29938.47
+2025-06-11 21:40:06,419 - INFO - episode 787 started
+2025-06-11 21:40:15,167 - INFO - episode 787 reward : 20663.7684879608
+2025-06-11 21:40:15,168 - INFO - Episode 787: Total Reward: 20663.77
+2025-06-11 21:40:15,168 - INFO - episode 788 started
+2025-06-11 21:40:23,451 - INFO - episode 788 reward : 6894.5086674714
+2025-06-11 21:40:23,451 - INFO - Episode 788: Total Reward: 6894.51
+2025-06-11 21:40:23,451 - INFO - episode 789 started
+2025-06-11 21:40:32,402 - INFO - episode 789 reward : -13642.0307494489
+2025-06-11 21:40:32,402 - INFO - Episode 789: Total Reward: -13642.03
+2025-06-11 21:40:32,402 - INFO - episode 790 started
+2025-06-11 21:40:41,267 - INFO - episode 790 reward : 20589.4764722888
+2025-06-11 21:40:41,267 - INFO - Episode 790: Total Reward: 20589.48
+2025-06-11 21:40:41,267 - INFO - episode 791 started
+2025-06-11 21:40:54,783 - INFO - episode 791 reward : -27827.24425251018
+2025-06-11 21:40:54,783 - INFO - Episode 791: Total Reward: -27827.24
+2025-06-11 21:40:54,783 - INFO - episode 792 started
+2025-06-11 21:41:05,633 - INFO - episode 792 reward : -35244.033335730266
+2025-06-11 21:41:05,633 - INFO - Episode 792: Total Reward: -35244.03
+2025-06-11 21:41:05,633 - INFO - episode 793 started
+2025-06-11 21:41:14,182 - INFO - episode 793 reward : 22056.4053236576
+2025-06-11 21:41:14,182 - INFO - Episode 793: Total Reward: 22056.41
+2025-06-11 21:41:14,182 - INFO - episode 794 started
+2025-06-11 21:41:21,898 - INFO - episode 794 reward : 12676.6602341324
+2025-06-11 21:41:21,899 - INFO - Episode 794: Total Reward: 12676.66
+2025-06-11 21:41:21,899 - INFO - episode 795 started
+2025-06-11 21:41:34,117 - INFO - episode 795 reward : -49480.237324426635
+2025-06-11 21:41:34,117 - INFO - Episode 795: Total Reward: -49480.24
+2025-06-11 21:41:34,117 - INFO - episode 796 started
+2025-06-11 21:41:41,598 - INFO - episode 796 reward : 25634.3368869252
+2025-06-11 21:41:41,598 - INFO - Episode 796: Total Reward: 25634.34
+2025-06-11 21:41:41,598 - INFO - episode 797 started
+2025-06-11 21:41:54,231 - INFO - episode 797 reward : -17998.52303939761
+2025-06-11 21:41:54,231 - INFO - Episode 797: Total Reward: -17998.52
+2025-06-11 21:41:54,231 - INFO - episode 798 started
+2025-06-11 21:42:02,398 - INFO - episode 798 reward : -7799.073553479102
+2025-06-11 21:42:02,398 - INFO - Episode 798: Total Reward: -7799.07
+2025-06-11 21:42:02,398 - INFO - episode 799 started
+2025-06-11 21:42:11,963 - INFO - episode 799 reward : 18283.3901401381
+2025-06-11 21:42:11,963 - INFO - Saving model as '64_800'...
+2025-06-11 21:42:11,966 - INFO - Model saved to 'model/model_1f/64_800'
+2025-06-11 21:42:11,966 - INFO - Episode 799: Total Reward: 18283.39
+2025-06-11 21:42:11,966 - INFO - episode 800 started
+2025-06-11 21:42:20,412 - INFO - episode 800 reward : 5913.234360869701
+2025-06-11 21:42:20,413 - INFO - Episode 800: Total Reward: 5913.23
+2025-06-11 21:42:20,413 - INFO - episode 801 started
+2025-06-11 21:42:29,981 - INFO - episode 801 reward : -27633.0139093573
+2025-06-11 21:42:29,982 - INFO - Episode 801: Total Reward: -27633.01
+2025-06-11 21:42:29,982 - INFO - episode 802 started
+2025-06-11 21:42:38,995 - INFO - episode 802 reward : 21501.1402681232
+2025-06-11 21:42:38,995 - INFO - Episode 802: Total Reward: 21501.14
+2025-06-11 21:42:38,995 - INFO - episode 803 started
+2025-06-11 21:42:46,611 - INFO - episode 803 reward : 11282.7005350825
+2025-06-11 21:42:46,611 - INFO - Episode 803: Total Reward: 11282.70
+2025-06-11 21:42:46,611 - INFO - episode 804 started
+2025-06-11 21:42:56,462 - INFO - episode 804 reward : -31468.469304592196
+2025-06-11 21:42:56,462 - INFO - Episode 804: Total Reward: -31468.47
+2025-06-11 21:42:56,462 - INFO - episode 805 started
+2025-06-11 21:43:04,911 - INFO - episode 805 reward : 22027.0624352424
+2025-06-11 21:43:04,911 - INFO - Episode 805: Total Reward: 22027.06
+2025-06-11 21:43:04,911 - INFO - episode 806 started
+2025-06-11 21:43:12,511 - INFO - episode 806 reward : 11740.809691279399
+2025-06-11 21:43:12,511 - INFO - Episode 806: Total Reward: 11740.81
+2025-06-11 21:43:12,511 - INFO - episode 807 started
+2025-06-11 21:43:22,427 - INFO - episode 807 reward : -29135.8458643629
+2025-06-11 21:43:22,428 - INFO - Episode 807: Total Reward: -29135.85
+2025-06-11 21:43:22,428 - INFO - episode 808 started
+2025-06-11 21:43:32,194 - INFO - episode 808 reward : 18338.3380575584
+2025-06-11 21:43:32,194 - INFO - Episode 808: Total Reward: 18338.34
+2025-06-11 21:43:32,194 - INFO - episode 809 started
+2025-06-11 21:43:41,394 - INFO - episode 809 reward : 87.88818281740168
+2025-06-11 21:43:41,394 - INFO - Episode 809: Total Reward: 87.89
+2025-06-11 21:43:41,394 - INFO - episode 810 started
+2025-06-11 21:43:56,443 - INFO - episode 810 reward : -114778.0
+2025-06-11 21:43:56,443 - INFO - Episode 810: Total Reward: -114778.00
+2025-06-11 21:43:56,443 - INFO - episode 811 started
+2025-06-11 21:44:03,609 - INFO - episode 811 reward : 26412.245681269298
+2025-06-11 21:44:03,609 - INFO - Episode 811: Total Reward: 26412.25
+2025-06-11 21:44:03,609 - INFO - episode 812 started
+2025-06-11 21:44:18,659 - INFO - episode 812 reward : -49876.0
+2025-06-11 21:44:18,659 - INFO - Episode 812: Total Reward: -49876.00
+2025-06-11 21:44:18,659 - INFO - episode 813 started
+2025-06-11 21:44:29,492 - INFO - episode 813 reward : -41045.60096754347
+2025-06-11 21:44:29,492 - INFO - Episode 813: Total Reward: -41045.60
+2025-06-11 21:44:29,492 - INFO - episode 814 started
+2025-06-11 21:44:36,424 - INFO - episode 814 reward : 29496.0916458481
+2025-06-11 21:44:36,424 - INFO - Episode 814: Total Reward: 29496.09
+2025-06-11 21:44:36,424 - INFO - episode 815 started
+2025-06-11 21:44:44,192 - INFO - episode 815 reward : 10714.6230328126
+2025-06-11 21:44:44,192 - INFO - Episode 815: Total Reward: 10714.62
+2025-06-11 21:44:44,192 - INFO - episode 816 started
+2025-06-11 21:44:56,357 - INFO - episode 816 reward : -51326.507747710864
+2025-06-11 21:44:56,358 - INFO - Episode 816: Total Reward: -51326.51
+2025-06-11 21:44:56,358 - INFO - episode 817 started
+2025-06-11 21:45:04,956 - INFO - episode 817 reward : 20362.2362108572
+2025-06-11 21:45:04,956 - INFO - Episode 817: Total Reward: 20362.24
+2025-06-11 21:45:04,956 - INFO - episode 818 started
+2025-06-11 21:45:12,106 - INFO - episode 818 reward : 14945.413725905999
+2025-06-11 21:45:12,107 - INFO - Episode 818: Total Reward: 14945.41
+2025-06-11 21:45:12,107 - INFO - episode 819 started
+2025-06-11 21:45:21,390 - INFO - episode 819 reward : -21563.814805869697
+2025-06-11 21:45:21,390 - INFO - Episode 819: Total Reward: -21563.81
+2025-06-11 21:45:21,390 - INFO - episode 820 started
+2025-06-11 21:45:29,106 - INFO - episode 820 reward : 25906.2654039014
+2025-06-11 21:45:29,107 - INFO - Episode 820: Total Reward: 25906.27
+2025-06-11 21:45:29,107 - INFO - episode 821 started
+2025-06-11 21:45:36,922 - INFO - episode 821 reward : 11221.4671165624
+2025-06-11 21:45:36,922 - INFO - Episode 821: Total Reward: 11221.47
+2025-06-11 21:45:36,922 - INFO - episode 822 started
+2025-06-11 21:45:47,272 - INFO - episode 822 reward : -34394.639727667905
+2025-06-11 21:45:47,272 - INFO - Episode 822: Total Reward: -34394.64
+2025-06-11 21:45:47,272 - INFO - episode 823 started
+2025-06-11 21:45:54,204 - INFO - episode 823 reward : 29196.981778292502
+2025-06-11 21:45:54,204 - INFO - Episode 823: Total Reward: 29196.98
+2025-06-11 21:45:54,204 - INFO - episode 824 started
+2025-06-11 21:46:03,755 - INFO - episode 824 reward : -1065.5946314504
+2025-06-11 21:46:03,755 - INFO - Episode 824: Total Reward: -1065.59
+2025-06-11 21:46:03,755 - INFO - episode 825 started
+2025-06-11 21:46:14,654 - INFO - episode 825 reward : -40164.087802728536
+2025-06-11 21:46:14,654 - INFO - Episode 825: Total Reward: -40164.09
+2025-06-11 21:46:14,654 - INFO - episode 826 started
+2025-06-11 21:46:22,753 - INFO - episode 826 reward : 23760.0790681844
+2025-06-11 21:46:22,753 - INFO - Episode 826: Total Reward: 23760.08
+2025-06-11 21:46:22,753 - INFO - episode 827 started
+2025-06-11 21:46:30,605 - INFO - episode 827 reward : 9897.2214916394
+2025-06-11 21:46:30,605 - INFO - Episode 827: Total Reward: 9897.22
+2025-06-11 21:46:30,605 - INFO - episode 828 started
+2025-06-11 21:46:41,587 - INFO - episode 828 reward : -43164.796115004705
+2025-06-11 21:46:41,588 - INFO - Episode 828: Total Reward: -43164.80
+2025-06-11 21:46:41,588 - INFO - episode 829 started
+2025-06-11 21:46:48,536 - INFO - episode 829 reward : 28165.8882191115
+2025-06-11 21:46:48,536 - INFO - Episode 829: Total Reward: 28165.89
+2025-06-11 21:46:48,536 - INFO - episode 830 started
+2025-06-11 21:46:59,617 - INFO - episode 830 reward : -13296.609838468738
+2025-06-11 21:46:59,618 - INFO - Episode 830: Total Reward: -13296.61
+2025-06-11 21:46:59,618 - INFO - episode 831 started
+2025-06-11 21:47:08,068 - INFO - episode 831 reward : -12964.1766506817
+2025-06-11 21:47:08,069 - INFO - Episode 831: Total Reward: -12964.18
+2025-06-11 21:47:08,069 - INFO - episode 832 started
+2025-06-11 21:47:16,734 - INFO - episode 832 reward : 22495.4257466481
+2025-06-11 21:47:16,735 - INFO - Episode 832: Total Reward: 22495.43
+2025-06-11 21:47:16,735 - INFO - episode 833 started
+2025-06-11 21:47:25,685 - INFO - episode 833 reward : 1391.2267672654998
+2025-06-11 21:47:25,685 - INFO - Episode 833: Total Reward: 1391.23
+2025-06-11 21:47:25,685 - INFO - episode 834 started
+2025-06-11 21:47:37,084 - INFO - episode 834 reward : -45062.80753550624
+2025-06-11 21:47:37,084 - INFO - Episode 834: Total Reward: -45062.81
+2025-06-11 21:47:37,085 - INFO - episode 835 started
+2025-06-11 21:47:44,317 - INFO - episode 835 reward : 27381.7819707063
+2025-06-11 21:47:44,317 - INFO - Episode 835: Total Reward: 27381.78
+2025-06-11 21:47:44,317 - INFO - episode 836 started
+2025-06-11 21:47:54,266 - INFO - episode 836 reward : -7884.368637121999
+2025-06-11 21:47:54,266 - INFO - Episode 836: Total Reward: -7884.37
+2025-06-11 21:47:54,266 - INFO - episode 837 started
+2025-06-11 21:48:03,051 - INFO - episode 837 reward : -17962.2268734517
+2025-06-11 21:48:03,051 - INFO - Episode 837: Total Reward: -17962.23
+2025-06-11 21:48:03,051 - INFO - episode 838 started
+2025-06-11 21:48:12,966 - INFO - episode 838 reward : 16468.1778492255
+2025-06-11 21:48:12,966 - INFO - Episode 838: Total Reward: 16468.18
+2025-06-11 21:48:12,966 - INFO - episode 839 started
+2025-06-11 21:48:22,149 - INFO - episode 839 reward : -2372.733532215101
+2025-06-11 21:48:22,149 - INFO - Episode 839: Total Reward: -2372.73
+2025-06-11 21:48:22,149 - INFO - episode 840 started
+2025-06-11 21:48:32,052 - INFO - episode 840 reward : -31491.953576681997
+2025-06-11 21:48:32,052 - INFO - Episode 840: Total Reward: -31491.95
+2025-06-11 21:48:32,052 - INFO - episode 841 started
+2025-06-11 21:48:40,482 - INFO - episode 841 reward : 22724.607764125998
+2025-06-11 21:48:40,482 - INFO - Episode 841: Total Reward: 22724.61
+2025-06-11 21:48:40,482 - INFO - episode 842 started
+2025-06-11 21:48:47,447 - INFO - episode 842 reward : 16817.8248180197
+2025-06-11 21:48:47,447 - INFO - Episode 842: Total Reward: 16817.82
+2025-06-11 21:48:47,447 - INFO - episode 843 started
+2025-06-11 21:48:58,164 - INFO - episode 843 reward : -40014.626480141196
+2025-06-11 21:48:58,164 - INFO - Episode 843: Total Reward: -40014.63
+2025-06-11 21:48:58,164 - INFO - episode 844 started
+2025-06-11 21:49:05,663 - INFO - episode 844 reward : 26911.6823059833
+2025-06-11 21:49:05,663 - INFO - Episode 844: Total Reward: 26911.68
+2025-06-11 21:49:05,663 - INFO - episode 845 started
+2025-06-11 21:49:13,346 - INFO - episode 845 reward : 8582.055777328402
+2025-06-11 21:49:13,346 - INFO - Episode 845: Total Reward: 8582.06
+2025-06-11 21:49:13,346 - INFO - episode 846 started
+2025-06-11 21:49:22,399 - INFO - episode 846 reward : -18994.653739558802
+2025-06-11 21:49:22,400 - INFO - Episode 846: Total Reward: -18994.65
+2025-06-11 21:49:22,400 - INFO - episode 847 started
+2025-06-11 21:49:30,115 - INFO - episode 847 reward : 24485.9663573678
+2025-06-11 21:49:30,115 - INFO - Episode 847: Total Reward: 24485.97
+2025-06-11 21:49:30,115 - INFO - episode 848 started
+2025-06-11 21:49:39,099 - INFO - episode 848 reward : 2613.1306342462995
+2025-06-11 21:49:39,099 - INFO - Episode 848: Total Reward: 2613.13
+2025-06-11 21:49:39,099 - INFO - episode 849 started
+2025-06-11 21:49:47,566 - INFO - episode 849 reward : -9680.512188864903
+2025-06-11 21:49:47,567 - INFO - Episode 849: Total Reward: -9680.51
+2025-06-11 21:49:47,567 - INFO - episode 850 started
+2025-06-11 21:49:55,948 - INFO - episode 850 reward : 22627.087980985198
+2025-06-11 21:49:55,948 - INFO - Episode 850: Total Reward: 22627.09
+2025-06-11 21:49:55,948 - INFO - episode 851 started
+2025-06-11 21:50:03,963 - INFO - episode 851 reward : 7606.107453324899
+2025-06-11 21:50:03,963 - INFO - Episode 851: Total Reward: 7606.11
+2025-06-11 21:50:03,963 - INFO - episode 852 started
+2025-06-11 21:50:14,265 - INFO - episode 852 reward : -34909.65870202402
+2025-06-11 21:50:14,265 - INFO - Episode 852: Total Reward: -34909.66
+2025-06-11 21:50:14,265 - INFO - episode 853 started
+2025-06-11 21:50:21,430 - INFO - episode 853 reward : 27659.245681269298
+2025-06-11 21:50:21,430 - INFO - Episode 853: Total Reward: 27659.25
+2025-06-11 21:50:21,430 - INFO - episode 854 started
+2025-06-11 21:50:29,463 - INFO - episode 854 reward : 8275.4877954876
+2025-06-11 21:50:29,463 - INFO - Episode 854: Total Reward: 8275.49
+2025-06-11 21:50:29,463 - INFO - episode 855 started
+2025-06-11 21:50:37,813 - INFO - episode 855 reward : -8708.2410391827
+2025-06-11 21:50:37,813 - INFO - Episode 855: Total Reward: -8708.24
+2025-06-11 21:50:37,813 - INFO - episode 856 started
+2025-06-11 21:50:47,230 - INFO - episode 856 reward : 19243.938074594902
+2025-06-11 21:50:47,230 - INFO - Episode 856: Total Reward: 19243.94
+2025-06-11 21:50:47,230 - INFO - episode 857 started
+2025-06-11 21:50:57,146 - INFO - episode 857 reward : -2501.8221507745
+2025-06-11 21:50:57,146 - INFO - Episode 857: Total Reward: -2501.82
+2025-06-11 21:50:57,146 - INFO - episode 858 started
+2025-06-11 21:51:07,845 - INFO - episode 858 reward : -38136.50317459768
+2025-06-11 21:51:07,845 - INFO - Episode 858: Total Reward: -38136.50
+2025-06-11 21:51:07,845 - INFO - episode 859 started
+2025-06-11 21:51:15,960 - INFO - episode 859 reward : 24631.2957809987
+2025-06-11 21:51:15,960 - INFO - Episode 859: Total Reward: 24631.30
+2025-06-11 21:51:15,960 - INFO - episode 860 started
+2025-06-11 21:51:27,594 - INFO - episode 860 reward : -20229.689906557753
+2025-06-11 21:51:27,594 - INFO - Episode 860: Total Reward: -20229.69
+2025-06-11 21:51:27,594 - INFO - episode 861 started
+2025-06-11 21:51:37,328 - INFO - episode 861 reward : -26643.6016111305
+2025-06-11 21:51:37,328 - INFO - Episode 861: Total Reward: -26643.60
+2025-06-11 21:51:37,328 - INFO - episode 862 started
+2025-06-11 21:51:44,659 - INFO - episode 862 reward : 26824.2356566887
+2025-06-11 21:51:44,659 - INFO - Episode 862: Total Reward: 26824.24
+2025-06-11 21:51:44,659 - INFO - episode 863 started
+2025-06-11 21:51:52,944 - INFO - episode 863 reward : 5424.5651895481005
+2025-06-11 21:51:52,944 - INFO - Episode 863: Total Reward: 5424.57
+2025-06-11 21:51:52,944 - INFO - episode 864 started
+2025-06-11 21:52:02,259 - INFO - episode 864 reward : -2166.6416395706
+2025-06-11 21:52:02,259 - INFO - Episode 864: Total Reward: -2166.64
+2025-06-11 21:52:02,259 - INFO - episode 865 started
+2025-06-11 21:52:17,317 - INFO - episode 865 reward : -95383.0
+2025-06-11 21:52:17,317 - INFO - Episode 865: Total Reward: -95383.00
+2025-06-11 21:52:17,317 - INFO - episode 866 started
+2025-06-11 21:52:32,383 - INFO - episode 866 reward : -15705.0
+2025-06-11 21:52:32,383 - INFO - Episode 866: Total Reward: -15705.00
+2025-06-11 21:52:32,383 - INFO - episode 867 started
+2025-06-11 21:52:47,432 - INFO - episode 867 reward : -42821.0
+2025-06-11 21:52:47,432 - INFO - Episode 867: Total Reward: -42821.00
+2025-06-11 21:52:47,432 - INFO - episode 868 started
+2025-06-11 21:53:02,499 - INFO - episode 868 reward : -91730.0
+2025-06-11 21:53:02,499 - INFO - Episode 868: Total Reward: -91730.00
+2025-06-11 21:53:02,499 - INFO - episode 869 started
+2025-06-11 21:53:17,564 - INFO - episode 869 reward : -7632.0
+2025-06-11 21:53:17,564 - INFO - Episode 869: Total Reward: -7632.00
+2025-06-11 21:53:17,564 - INFO - episode 870 started
+2025-06-11 21:53:32,629 - INFO - episode 870 reward : -57756.0
+2025-06-11 21:53:32,629 - INFO - Episode 870: Total Reward: -57756.00
+2025-06-11 21:53:32,629 - INFO - episode 871 started
+2025-06-11 21:53:47,698 - INFO - episode 871 reward : -104443.0
+2025-06-11 21:53:47,698 - INFO - Episode 871: Total Reward: -104443.00
+2025-06-11 21:53:47,698 - INFO - episode 872 started
+2025-06-11 21:53:55,196 - INFO - episode 872 reward : 24546.0780660836
+2025-06-11 21:53:55,196 - INFO - Episode 872: Total Reward: 24546.08
+2025-06-11 21:53:55,196 - INFO - episode 873 started
+2025-06-11 21:54:10,247 - INFO - episode 873 reward : -51233.0
+2025-06-11 21:54:10,247 - INFO - Episode 873: Total Reward: -51233.00
+2025-06-11 21:54:10,247 - INFO - episode 874 started
+2025-06-11 21:54:25,313 - INFO - episode 874 reward : -86961.0
+2025-06-11 21:54:25,313 - INFO - Episode 874: Total Reward: -86961.00
+2025-06-11 21:54:25,313 - INFO - episode 875 started
+2025-06-11 21:54:40,378 - INFO - episode 875 reward : -13215.0
+2025-06-11 21:54:40,378 - INFO - Episode 875: Total Reward: -13215.00
+2025-06-11 21:54:40,378 - INFO - episode 876 started
+2025-06-11 21:54:55,427 - INFO - episode 876 reward : -61940.0
+2025-06-11 21:54:55,427 - INFO - Episode 876: Total Reward: -61940.00
+2025-06-11 21:54:55,427 - INFO - episode 877 started
+2025-06-11 21:55:10,478 - INFO - episode 877 reward : -105558.0
+2025-06-11 21:55:10,479 - INFO - Episode 877: Total Reward: -105558.00
+2025-06-11 21:55:10,479 - INFO - episode 878 started
+2025-06-11 21:55:25,541 - INFO - episode 878 reward : -13720.0
+2025-06-11 21:55:25,542 - INFO - Episode 878: Total Reward: -13720.00
+2025-06-11 21:55:25,542 - INFO - episode 879 started
+2025-06-11 21:55:40,592 - INFO - episode 879 reward : -40641.0
+2025-06-11 21:55:40,592 - INFO - Episode 879: Total Reward: -40641.00
+2025-06-11 21:55:40,592 - INFO - episode 880 started
+2025-06-11 21:55:55,642 - INFO - episode 880 reward : -91635.0
+2025-06-11 21:55:55,642 - INFO - Episode 880: Total Reward: -91635.00
+2025-06-11 21:55:55,642 - INFO - episode 881 started
+2025-06-11 21:56:10,707 - INFO - episode 881 reward : -20526.0
+2025-06-11 21:56:10,707 - INFO - Episode 881: Total Reward: -20526.00
+2025-06-11 21:56:10,707 - INFO - episode 882 started
+2025-06-11 21:56:25,774 - INFO - episode 882 reward : -58949.0
+2025-06-11 21:56:25,774 - INFO - Episode 882: Total Reward: -58949.00
+2025-06-11 21:56:25,774 - INFO - episode 883 started
+2025-06-11 21:56:40,825 - INFO - episode 883 reward : -79878.0
+2025-06-11 21:56:40,825 - INFO - Episode 883: Total Reward: -79878.00
+2025-06-11 21:56:40,825 - INFO - episode 884 started
+2025-06-11 21:56:48,724 - INFO - episode 884 reward : 25350.5567172755
+2025-06-11 21:56:48,724 - INFO - Episode 884: Total Reward: 25350.56
+2025-06-11 21:56:48,724 - INFO - episode 885 started
+2025-06-11 21:57:03,791 - INFO - episode 885 reward : -66454.0
+2025-06-11 21:57:03,791 - INFO - Episode 885: Total Reward: -66454.00
+2025-06-11 21:57:03,791 - INFO - episode 886 started
+2025-06-11 21:57:18,844 - INFO - episode 886 reward : -101578.0
+2025-06-11 21:57:18,844 - INFO - Episode 886: Total Reward: -101578.00
+2025-06-11 21:57:18,844 - INFO - episode 887 started
+2025-06-11 21:57:33,908 - INFO - episode 887 reward : -17515.0
+2025-06-11 21:57:33,908 - INFO - Episode 887: Total Reward: -17515.00
+2025-06-11 21:57:33,908 - INFO - episode 888 started
+2025-06-11 21:57:48,975 - INFO - episode 888 reward : -41986.0
+2025-06-11 21:57:48,975 - INFO - Episode 888: Total Reward: -41986.00
+2025-06-11 21:57:48,975 - INFO - episode 889 started
+2025-06-11 21:58:04,042 - INFO - episode 889 reward : -109650.0
+2025-06-11 21:58:04,043 - INFO - Episode 889: Total Reward: -109650.00
+2025-06-11 21:58:04,043 - INFO - episode 890 started
+2025-06-11 21:58:11,274 - INFO - episode 890 reward : 27882.577879621902
+2025-06-11 21:58:11,274 - INFO - Episode 890: Total Reward: 27882.58
+2025-06-11 21:58:11,274 - INFO - episode 891 started
+2025-06-11 21:58:26,340 - INFO - episode 891 reward : -53974.0
+2025-06-11 21:58:26,340 - INFO - Episode 891: Total Reward: -53974.00
+2025-06-11 21:58:26,340 - INFO - episode 892 started
+2025-06-11 21:58:41,407 - INFO - episode 892 reward : -105289.0
+2025-06-11 21:58:41,407 - INFO - Episode 892: Total Reward: -105289.00
+2025-06-11 21:58:41,407 - INFO - episode 893 started
+2025-06-11 21:58:47,106 - INFO - episode 893 reward : 35767.8905630223
+2025-06-11 21:58:47,106 - INFO - Episode 893: Total Reward: 35767.89
+2025-06-11 21:58:47,106 - INFO - episode 894 started
+2025-06-11 21:59:02,156 - INFO - episode 894 reward : -56247.0
+2025-06-11 21:59:02,156 - INFO - Episode 894: Total Reward: -56247.00
+2025-06-11 21:59:02,156 - INFO - episode 895 started
+2025-06-11 21:59:17,223 - INFO - episode 895 reward : -92862.0
+2025-06-11 21:59:17,223 - INFO - Episode 895: Total Reward: -92862.00
+2025-06-11 21:59:17,223 - INFO - episode 896 started
+2025-06-11 21:59:23,606 - INFO - episode 896 reward : 33286.3103755266
+2025-06-11 21:59:23,606 - INFO - Episode 896: Total Reward: 33286.31
+2025-06-11 21:59:23,606 - INFO - episode 897 started
+2025-06-11 21:59:38,672 - INFO - episode 897 reward : -45951.0
+2025-06-11 21:59:38,672 - INFO - Episode 897: Total Reward: -45951.00
+2025-06-11 21:59:38,672 - INFO - episode 898 started
+2025-06-11 21:59:53,723 - INFO - episode 898 reward : -91385.0
+2025-06-11 21:59:53,723 - INFO - Episode 898: Total Reward: -91385.00
+2025-06-11 21:59:53,723 - INFO - episode 899 started
+2025-06-11 22:00:08,788 - INFO - episode 899 reward : -15408.0
+2025-06-11 22:00:08,788 - INFO - Saving model as '64_900'...
+2025-06-11 22:00:08,791 - INFO - Model saved to 'model/model_1f/64_900'
+2025-06-11 22:00:08,791 - INFO - Episode 899: Total Reward: -15408.00
+2025-06-11 22:00:08,791 - INFO - episode 900 started
+2025-06-11 22:00:23,853 - INFO - episode 900 reward : -50356.0
+2025-06-11 22:00:23,853 - INFO - Episode 900: Total Reward: -50356.00
+2025-06-11 22:00:23,853 - INFO - episode 901 started
+2025-06-11 22:00:38,920 - INFO - episode 901 reward : -100210.0
+2025-06-11 22:00:38,920 - INFO - Episode 901: Total Reward: -100210.00
+2025-06-11 22:00:38,920 - INFO - episode 902 started
+2025-06-11 22:00:53,985 - INFO - episode 902 reward : -16226.0
+2025-06-11 22:00:53,985 - INFO - Episode 902: Total Reward: -16226.00
+2025-06-11 22:00:53,985 - INFO - episode 903 started
+2025-06-11 22:01:09,053 - INFO - episode 903 reward : -54376.0
+2025-06-11 22:01:09,053 - INFO - Episode 903: Total Reward: -54376.00
+2025-06-11 22:01:09,053 - INFO - episode 904 started
+2025-06-11 22:01:24,120 - INFO - episode 904 reward : -95676.0
+2025-06-11 22:01:24,120 - INFO - Episode 904: Total Reward: -95676.00
+2025-06-11 22:01:24,120 - INFO - episode 905 started
+2025-06-11 22:01:39,185 - INFO - episode 905 reward : -16338.0
+2025-06-11 22:01:39,185 - INFO - Episode 905: Total Reward: -16338.00
+2025-06-11 22:01:39,186 - INFO - episode 906 started
+2025-06-11 22:01:54,251 - INFO - episode 906 reward : -64671.0
+2025-06-11 22:01:54,251 - INFO - Episode 906: Total Reward: -64671.00
+2025-06-11 22:01:54,251 - INFO - episode 907 started
+2025-06-11 22:02:09,318 - INFO - episode 907 reward : -80378.0
+2025-06-11 22:02:09,318 - INFO - Episode 907: Total Reward: -80378.00
+2025-06-11 22:02:09,318 - INFO - episode 908 started
+2025-06-11 22:02:24,383 - INFO - episode 908 reward : -15877.0
+2025-06-11 22:02:24,383 - INFO - Episode 908: Total Reward: -15877.00
+2025-06-11 22:02:24,383 - INFO - episode 909 started
+2025-06-11 22:02:39,433 - INFO - episode 909 reward : -54927.0
+2025-06-11 22:02:39,433 - INFO - Episode 909: Total Reward: -54927.00
+2025-06-11 22:02:39,433 - INFO - episode 910 started
+2025-06-11 22:02:54,499 - INFO - episode 910 reward : -87370.0
+2025-06-11 22:02:54,500 - INFO - Episode 910: Total Reward: -87370.00
+2025-06-11 22:02:54,500 - INFO - episode 911 started
+2025-06-11 22:03:02,315 - INFO - episode 911 reward : 25014.849271118997
+2025-06-11 22:03:02,315 - INFO - Episode 911: Total Reward: 25014.85
+2025-06-11 22:03:02,315 - INFO - episode 912 started
+2025-06-11 22:03:17,382 - INFO - episode 912 reward : -40850.0
+2025-06-11 22:03:17,382 - INFO - Episode 912: Total Reward: -40850.00
+2025-06-11 22:03:17,382 - INFO - episode 913 started
+2025-06-11 22:03:32,432 - INFO - episode 913 reward : -112135.0
+2025-06-11 22:03:32,433 - INFO - Episode 913: Total Reward: -112135.00
+2025-06-11 22:03:32,433 - INFO - episode 914 started
+2025-06-11 22:03:47,497 - INFO - episode 914 reward : -11305.0
+2025-06-11 22:03:47,497 - INFO - Episode 914: Total Reward: -11305.00
+2025-06-11 22:03:47,497 - INFO - episode 915 started
+2025-06-11 22:04:02,562 - INFO - episode 915 reward : -49415.0
+2025-06-11 22:04:02,562 - INFO - Episode 915: Total Reward: -49415.00
+2025-06-11 22:04:02,562 - INFO - episode 916 started
+2025-06-11 22:04:17,630 - INFO - episode 916 reward : -107672.0
+2025-06-11 22:04:17,630 - INFO - Episode 916: Total Reward: -107672.00
+2025-06-11 22:04:17,630 - INFO - episode 917 started
+2025-06-11 22:04:32,694 - INFO - episode 917 reward : -16414.0
+2025-06-11 22:04:32,694 - INFO - Episode 917: Total Reward: -16414.00
+2025-06-11 22:04:32,694 - INFO - episode 918 started
+2025-06-11 22:04:47,744 - INFO - episode 918 reward : -58704.0
+2025-06-11 22:04:47,744 - INFO - Episode 918: Total Reward: -58704.00
+2025-06-11 22:04:47,744 - INFO - episode 919 started
+2025-06-11 22:05:02,810 - INFO - episode 919 reward : -103330.0
+2025-06-11 22:05:02,811 - INFO - Episode 919: Total Reward: -103330.00
+2025-06-11 22:05:02,811 - INFO - episode 920 started
+2025-06-11 22:05:10,210 - INFO - episode 920 reward : 26439.1827300647
+2025-06-11 22:05:10,211 - INFO - Episode 920: Total Reward: 26439.18
+2025-06-11 22:05:10,211 - INFO - episode 921 started
+2025-06-11 22:05:25,276 - INFO - episode 921 reward : -50765.0
+2025-06-11 22:05:25,276 - INFO - Episode 921: Total Reward: -50765.00
+2025-06-11 22:05:25,276 - INFO - episode 922 started
+2025-06-11 22:05:40,343 - INFO - episode 922 reward : -91930.0
+2025-06-11 22:05:40,343 - INFO - Episode 922: Total Reward: -91930.00
+2025-06-11 22:05:40,343 - INFO - episode 923 started
+2025-06-11 22:05:47,042 - INFO - episode 923 reward : 28873.8440224625
+2025-06-11 22:05:47,042 - INFO - Episode 923: Total Reward: 28873.84
+2025-06-11 22:05:47,042 - INFO - episode 924 started
+2025-06-11 22:06:02,109 - INFO - episode 924 reward : -50275.0
+2025-06-11 22:06:02,109 - INFO - Episode 924: Total Reward: -50275.00
+2025-06-11 22:06:02,109 - INFO - episode 925 started
+2025-06-11 22:06:17,158 - INFO - episode 925 reward : -91844.0
+2025-06-11 22:06:17,159 - INFO - Episode 925: Total Reward: -91844.00
+2025-06-11 22:06:17,159 - INFO - episode 926 started
+2025-06-11 22:06:25,107 - INFO - episode 926 reward : 23530.8705969602
+2025-06-11 22:06:25,107 - INFO - Episode 926: Total Reward: 23530.87
+2025-06-11 22:06:25,107 - INFO - episode 927 started
+2025-06-11 22:06:40,156 - INFO - episode 927 reward : -64983.0
+2025-06-11 22:06:40,156 - INFO - Episode 927: Total Reward: -64983.00
+2025-06-11 22:06:40,156 - INFO - episode 928 started
+2025-06-11 22:06:55,224 - INFO - episode 928 reward : -96191.0
+2025-06-11 22:06:55,224 - INFO - Episode 928: Total Reward: -96191.00
+2025-06-11 22:06:55,224 - INFO - episode 929 started
+2025-06-11 22:07:10,287 - INFO - episode 929 reward : -8610.0
+2025-06-11 22:07:10,288 - INFO - Episode 929: Total Reward: -8610.00
+2025-06-11 22:07:10,288 - INFO - episode 930 started
+2025-06-11 22:07:25,337 - INFO - episode 930 reward : -51255.0
+2025-06-11 22:07:25,338 - INFO - Episode 930: Total Reward: -51255.00
+2025-06-11 22:07:25,338 - INFO - episode 931 started
+2025-06-11 22:07:40,387 - INFO - episode 931 reward : -124942.0
+2025-06-11 22:07:40,387 - INFO - Episode 931: Total Reward: -124942.00
+2025-06-11 22:07:40,387 - INFO - episode 932 started
+2025-06-11 22:07:47,153 - INFO - episode 932 reward : 29765.6134803577
+2025-06-11 22:07:47,153 - INFO - Episode 932: Total Reward: 29765.61
+2025-06-11 22:07:47,153 - INFO - episode 933 started
+2025-06-11 22:08:02,204 - INFO - episode 933 reward : -45055.0
+2025-06-11 22:08:02,204 - INFO - Episode 933: Total Reward: -45055.00
+2025-06-11 22:08:02,204 - INFO - episode 934 started
+2025-06-11 22:08:17,254 - INFO - episode 934 reward : -105326.0
+2025-06-11 22:08:17,254 - INFO - Episode 934: Total Reward: -105326.00
+2025-06-11 22:08:17,254 - INFO - episode 935 started
+2025-06-11 22:08:22,871 - INFO - episode 935 reward : 36408.8730692896
+2025-06-11 22:08:22,871 - INFO - Episode 935: Total Reward: 36408.87
+2025-06-11 22:08:22,871 - INFO - episode 936 started
+2025-06-11 22:08:37,937 - INFO - episode 936 reward : -56745.0
+2025-06-11 22:08:37,937 - INFO - Episode 936: Total Reward: -56745.00
+2025-06-11 22:08:37,937 - INFO - episode 937 started
+2025-06-11 22:08:52,986 - INFO - episode 937 reward : -99213.0
+2025-06-11 22:08:52,987 - INFO - Episode 937: Total Reward: -99213.00
+2025-06-11 22:08:52,987 - INFO - episode 938 started
+2025-06-11 22:09:08,052 - INFO - episode 938 reward : -17256.0
+2025-06-11 22:09:08,052 - INFO - Episode 938: Total Reward: -17256.00
+2025-06-11 22:09:08,052 - INFO - episode 939 started
+2025-06-11 22:09:23,102 - INFO - episode 939 reward : -49469.0
+2025-06-11 22:09:23,102 - INFO - Episode 939: Total Reward: -49469.00
+2025-06-11 22:09:23,102 - INFO - episode 940 started
+2025-06-11 22:09:38,153 - INFO - episode 940 reward : -100890.0
+2025-06-11 22:09:38,153 - INFO - Episode 940: Total Reward: -100890.00
+2025-06-11 22:09:38,153 - INFO - episode 941 started
+2025-06-11 22:09:47,402 - INFO - episode 941 reward : 20812.0824138745
+2025-06-11 22:09:47,402 - INFO - Episode 941: Total Reward: 20812.08
+2025-06-11 22:09:47,403 - INFO - episode 942 started
+2025-06-11 22:10:02,469 - INFO - episode 942 reward : -52071.0
+2025-06-11 22:10:02,469 - INFO - Episode 942: Total Reward: -52071.00
+2025-06-11 22:10:02,469 - INFO - episode 943 started
+2025-06-11 22:10:17,520 - INFO - episode 943 reward : -95827.0
+2025-06-11 22:10:17,520 - INFO - Episode 943: Total Reward: -95827.00
+2025-06-11 22:10:17,520 - INFO - episode 944 started
+2025-06-11 22:10:24,402 - INFO - episode 944 reward : 29466.400383068198
+2025-06-11 22:10:24,402 - INFO - Episode 944: Total Reward: 29466.40
+2025-06-11 22:10:24,402 - INFO - episode 945 started
+2025-06-11 22:10:39,468 - INFO - episode 945 reward : -50387.0
+2025-06-11 22:10:39,469 - INFO - Episode 945: Total Reward: -50387.00
+2025-06-11 22:10:39,469 - INFO - episode 946 started
+2025-06-11 22:10:54,536 - INFO - episode 946 reward : -91103.0
+2025-06-11 22:10:54,536 - INFO - Episode 946: Total Reward: -91103.00
+2025-06-11 22:10:54,536 - INFO - episode 947 started
+2025-06-11 22:11:09,601 - INFO - episode 947 reward : -12394.0
+2025-06-11 22:11:09,601 - INFO - Episode 947: Total Reward: -12394.00
+2025-06-11 22:11:09,601 - INFO - episode 948 started
+2025-06-11 22:11:24,650 - INFO - episode 948 reward : -55235.0
+2025-06-11 22:11:24,650 - INFO - Episode 948: Total Reward: -55235.00
+2025-06-11 22:11:24,650 - INFO - episode 949 started
+2025-06-11 22:11:39,717 - INFO - episode 949 reward : -90103.0
+2025-06-11 22:11:39,717 - INFO - Episode 949: Total Reward: -90103.00
+2025-06-11 22:11:39,717 - INFO - episode 950 started
+2025-06-11 22:11:46,016 - INFO - episode 950 reward : 32921.5980532955
+2025-06-11 22:11:46,016 - INFO - Episode 950: Total Reward: 32921.60
+2025-06-11 22:11:46,016 - INFO - episode 951 started
+2025-06-11 22:12:01,081 - INFO - episode 951 reward : -73429.0
+2025-06-11 22:12:01,082 - INFO - Episode 951: Total Reward: -73429.00
+2025-06-11 22:12:01,082 - INFO - episode 952 started
+2025-06-11 22:12:16,132 - INFO - episode 952 reward : -100044.0
+2025-06-11 22:12:16,132 - INFO - Episode 952: Total Reward: -100044.00
+2025-06-11 22:12:16,132 - INFO - episode 953 started
+2025-06-11 22:12:23,081 - INFO - episode 953 reward : 29024.271619065803
+2025-06-11 22:12:23,081 - INFO - Episode 953: Total Reward: 29024.27
+2025-06-11 22:12:23,081 - INFO - episode 954 started
+2025-06-11 22:12:38,147 - INFO - episode 954 reward : -65991.0
+2025-06-11 22:12:38,147 - INFO - Episode 954: Total Reward: -65991.00
+2025-06-11 22:12:38,147 - INFO - episode 955 started
+2025-06-11 22:12:53,198 - INFO - episode 955 reward : -96049.0
+2025-06-11 22:12:53,198 - INFO - Episode 955: Total Reward: -96049.00
+2025-06-11 22:12:53,198 - INFO - episode 956 started
+2025-06-11 22:13:08,262 - INFO - episode 956 reward : -19312.0
+2025-06-11 22:13:08,262 - INFO - Episode 956: Total Reward: -19312.00
+2025-06-11 22:13:08,262 - INFO - episode 957 started
+2025-06-11 22:13:23,329 - INFO - episode 957 reward : -40911.0
+2025-06-11 22:13:23,329 - INFO - Episode 957: Total Reward: -40911.00
+2025-06-11 22:13:23,329 - INFO - episode 958 started
+2025-06-11 22:13:38,395 - INFO - episode 958 reward : -97881.0
+2025-06-11 22:13:38,395 - INFO - Episode 958: Total Reward: -97881.00
+2025-06-11 22:13:38,395 - INFO - episode 959 started
+2025-06-11 22:13:45,628 - INFO - episode 959 reward : 27479.7819707081
+2025-06-11 22:13:45,628 - INFO - Episode 959: Total Reward: 27479.78
+2025-06-11 22:13:45,628 - INFO - episode 960 started
+2025-06-11 22:14:00,678 - INFO - episode 960 reward : -46006.0
+2025-06-11 22:14:00,678 - INFO - Episode 960: Total Reward: -46006.00
+2025-06-11 22:14:00,678 - INFO - episode 961 started
+2025-06-11 22:14:15,729 - INFO - episode 961 reward : -76106.0
+2025-06-11 22:14:15,729 - INFO - Episode 961: Total Reward: -76106.00
+2025-06-11 22:14:15,729 - INFO - episode 962 started
+2025-06-11 22:14:30,793 - INFO - episode 962 reward : -19248.0
+2025-06-11 22:14:30,794 - INFO - Episode 962: Total Reward: -19248.00
+2025-06-11 22:14:30,794 - INFO - episode 963 started
+2025-06-11 22:14:45,859 - INFO - episode 963 reward : -49899.0
+2025-06-11 22:14:45,859 - INFO - Episode 963: Total Reward: -49899.00
+2025-06-11 22:14:45,859 - INFO - episode 964 started
+2025-06-11 22:15:00,910 - INFO - episode 964 reward : -93631.0
+2025-06-11 22:15:00,910 - INFO - Episode 964: Total Reward: -93631.00
+2025-06-11 22:15:00,910 - INFO - episode 965 started
+2025-06-11 22:15:15,975 - INFO - episode 965 reward : -98934.0
+2025-06-11 22:15:15,975 - INFO - Episode 965: Total Reward: -98934.00
+2025-06-11 22:15:15,975 - INFO - episode 966 started
+2025-06-11 22:15:22,408 - INFO - episode 966 reward : 32552.719376163
+2025-06-11 22:15:22,408 - INFO - Episode 966: Total Reward: 32552.72
+2025-06-11 22:15:22,408 - INFO - episode 967 started
+2025-06-11 22:15:28,858 - INFO - episode 967 reward : 12645.1650215921
+2025-06-11 22:15:28,858 - INFO - Episode 967: Total Reward: 12645.17
+2025-06-11 22:15:28,858 - INFO - episode 968 started
+2025-06-11 22:15:37,624 - INFO - episode 968 reward : 21212.3443122151
+2025-06-11 22:15:37,624 - INFO - Episode 968: Total Reward: 21212.34
+2025-06-11 22:15:37,624 - INFO - episode 969 started
+2025-06-11 22:15:52,674 - INFO - episode 969 reward : -72661.0
+2025-06-11 22:15:52,674 - INFO - Episode 969: Total Reward: -72661.00
+2025-06-11 22:15:52,674 - INFO - episode 970 started
+2025-06-11 22:15:59,823 - INFO - episode 970 reward : 27551.387716373
+2025-06-11 22:15:59,823 - INFO - Episode 970: Total Reward: 27551.39
+2025-06-11 22:15:59,823 - INFO - episode 971 started
+2025-06-11 22:16:14,872 - INFO - episode 971 reward : -55182.0
+2025-06-11 22:16:14,873 - INFO - Episode 971: Total Reward: -55182.00
+2025-06-11 22:16:14,873 - INFO - episode 972 started
+2025-06-11 22:16:21,854 - INFO - episode 972 reward : 29401.8815459596
+2025-06-11 22:16:21,854 - INFO - Episode 972: Total Reward: 29401.88
+2025-06-11 22:16:21,854 - INFO - episode 973 started
+2025-06-11 22:16:32,172 - INFO - episode 973 reward : -28451.162201579435
+2025-06-11 22:16:32,173 - INFO - Episode 973: Total Reward: -28451.16
+2025-06-11 22:16:32,173 - INFO - episode 974 started
+2025-06-11 22:16:47,238 - INFO - episode 974 reward : -54560.0
+2025-06-11 22:16:47,238 - INFO - Episode 974: Total Reward: -54560.00
+2025-06-11 22:16:47,238 - INFO - episode 975 started
+2025-06-11 22:17:02,288 - INFO - episode 975 reward : -91409.0
+2025-06-11 22:17:02,288 - INFO - Episode 975: Total Reward: -91409.00
+2025-06-11 22:17:02,288 - INFO - episode 976 started
+2025-06-11 22:17:17,355 - INFO - episode 976 reward : -90605.0
+2025-06-11 22:17:17,355 - INFO - Episode 976: Total Reward: -90605.00
+2025-06-11 22:17:17,355 - INFO - episode 977 started
+2025-06-11 22:17:32,403 - INFO - episode 977 reward : -14846.0
+2025-06-11 22:17:32,403 - INFO - Episode 977: Total Reward: -14846.00
+2025-06-11 22:17:32,403 - INFO - episode 978 started
+2025-06-11 22:17:37,520 - INFO - episode 978 reward : 35681.3329484003
+2025-06-11 22:17:37,520 - INFO - Episode 978: Total Reward: 35681.33
+2025-06-11 22:17:37,520 - INFO - episode 979 started
+2025-06-11 22:17:43,669 - INFO - episode 979 reward : 33019.923867914695
+2025-06-11 22:17:43,670 - INFO - Episode 979: Total Reward: 33019.92
+2025-06-11 22:17:43,670 - INFO - episode 980 started
+2025-06-11 22:17:58,720 - INFO - episode 980 reward : -57470.0
+2025-06-11 22:17:58,720 - INFO - Episode 980: Total Reward: -57470.00
+2025-06-11 22:17:58,720 - INFO - episode 981 started
+2025-06-11 22:18:08,171 - INFO - episode 981 reward : -23669.6089982159
+2025-06-11 22:18:08,171 - INFO - Episode 981: Total Reward: -23669.61
+2025-06-11 22:18:08,171 - INFO - episode 982 started
+2025-06-11 22:18:23,237 - INFO - episode 982 reward : -12705.0
+2025-06-11 22:18:23,237 - INFO - Episode 982: Total Reward: -12705.00
+2025-06-11 22:18:23,237 - INFO - episode 983 started
+2025-06-11 22:18:32,636 - INFO - episode 983 reward : -24792.1799194282
+2025-06-11 22:18:32,636 - INFO - Episode 983: Total Reward: -24792.18
+2025-06-11 22:18:32,636 - INFO - episode 984 started
+2025-06-11 22:18:47,686 - INFO - episode 984 reward : -64554.0
+2025-06-11 22:18:47,686 - INFO - Episode 984: Total Reward: -64554.00
+2025-06-11 22:18:47,686 - INFO - episode 985 started
+2025-06-11 22:18:53,537 - INFO - episode 985 reward : 17618.444297330403
+2025-06-11 22:18:53,537 - INFO - Episode 985: Total Reward: 17618.44
+2025-06-11 22:18:53,537 - INFO - episode 986 started
+2025-06-11 22:19:08,603 - INFO - episode 986 reward : -66396.0
+2025-06-11 22:19:08,603 - INFO - Episode 986: Total Reward: -66396.00
+2025-06-11 22:19:08,603 - INFO - episode 987 started
+2025-06-11 22:19:13,769 - INFO - episode 987 reward : 26797.4704268891
+2025-06-11 22:19:13,769 - INFO - Episode 987: Total Reward: 26797.47
+2025-06-11 22:19:13,769 - INFO - episode 988 started
+2025-06-11 22:19:20,584 - INFO - episode 988 reward : 8638.163200438301
+2025-06-11 22:19:20,585 - INFO - Episode 988: Total Reward: 8638.16
+2025-06-11 22:19:20,585 - INFO - episode 989 started
+2025-06-11 22:19:25,818 - INFO - episode 989 reward : 39891.8926875661
+2025-06-11 22:19:25,818 - INFO - Episode 989: Total Reward: 39891.89
+2025-06-11 22:19:25,818 - INFO - episode 990 started
+2025-06-11 22:19:32,133 - INFO - episode 990 reward : 14762.4832650022
+2025-06-11 22:19:32,133 - INFO - Episode 990: Total Reward: 14762.48
+2025-06-11 22:19:32,133 - INFO - episode 991 started
+2025-06-11 22:19:37,484 - INFO - episode 991 reward : 39657.8689198629
+2025-06-11 22:19:37,484 - INFO - Episode 991: Total Reward: 39657.87
+2025-06-11 22:19:37,484 - INFO - episode 992 started
+2025-06-11 22:19:42,684 - INFO - episode 992 reward : 29216.272922924403
+2025-06-11 22:19:42,684 - INFO - Episode 992: Total Reward: 29216.27
+2025-06-11 22:19:42,684 - INFO - episode 993 started
+2025-06-11 22:19:49,533 - INFO - episode 993 reward : 29503.6161533966
+2025-06-11 22:19:49,533 - INFO - Episode 993: Total Reward: 29503.62
+2025-06-11 22:19:49,533 - INFO - episode 994 started
+2025-06-11 22:20:04,583 - INFO - episode 994 reward : -61750.0
+2025-06-11 22:20:04,583 - INFO - Episode 994: Total Reward: -61750.00
+2025-06-11 22:20:04,583 - INFO - episode 995 started
+2025-06-11 22:20:11,766 - INFO - episode 995 reward : 7885.3955391405
+2025-06-11 22:20:11,766 - INFO - Episode 995: Total Reward: 7885.40
+2025-06-11 22:20:11,766 - INFO - episode 996 started
+2025-06-11 22:20:17,582 - INFO - episode 996 reward : 35887.1114537454
+2025-06-11 22:20:17,582 - INFO - Episode 996: Total Reward: 35887.11
+2025-06-11 22:20:17,583 - INFO - episode 997 started
+2025-06-11 22:20:32,631 - INFO - episode 997 reward : -33746.0
+2025-06-11 22:20:32,631 - INFO - Episode 997: Total Reward: -33746.00
+2025-06-11 22:20:32,631 - INFO - episode 998 started
+2025-06-11 22:20:39,232 - INFO - episode 998 reward : 10288.1800191861
+2025-06-11 22:20:39,232 - INFO - Episode 998: Total Reward: 10288.18
+2025-06-11 22:20:39,232 - INFO - episode 999 started
+2025-06-11 22:20:54,298 - INFO - episode 999 reward : -37770.0
+2025-06-11 22:20:54,298 - INFO - Saving model as '64_1000'...
+2025-06-11 22:20:54,301 - INFO - Model saved to 'model/model_1f/64_1000'
+2025-06-11 22:20:54,302 - INFO - Episode 999: Total Reward: -37770.00
+2025-06-11 22:20:54,302 - INFO - Saving model as '64_1000'...
+2025-06-11 22:20:54,306 - INFO - Model saved to 'model/model_1f/64_1000'
